@@ -1,0 +1,541 @@
+{
+  "search_metadata": {
+    "id": "69d2472f10b5cf778fb8c9f9",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/M0TKkC6O-j6GokYE6pTTHQ/69d2472f10b5cf778fb8c9f9.json",
+    "created_at": "2026-04-05T11:27:43.027Z",
+    "processed_at": "2026-04-05T11:27:43.028Z",
+    "google_hotels_url": "https://www.google.com/_/TravelFrontendUi/data/batchexecute?rpcids=AtySUc&source-path=/travel/search&hl=en&gl=us&rt=c&soc-app=162&soc-platform=1&soc-device=1",
+    "raw_html_file": "https://serpapi.com/searches/M0TKkC6O-j6GokYE6pTTHQ/69d2472f10b5cf778fb8c9f9.html",
+    "prettify_html_file": "https://serpapi.com/searches/M0TKkC6O-j6GokYE6pTTHQ/69d2472f10b5cf778fb8c9f9.prettify",
+    "total_time_taken": {
+      "float": 1.2867438793182373
+    }
+  },
+  "search_parameters": {
+    "engine": "google_hotels",
+    "q": "Beijing",
+    "gl": "us",
+    "hl": "en",
+    "currency": "CNY",
+    "check_in_date": "2026-04-19",
+    "check_out_date": "2026-04-20",
+    "adults": 2,
+    "children": 0,
+    "property_token": "ChoIoMOs6ZTf87jXARoNL2cvMTFjMm54MXF5YhAB"
+  },
+  "type": "hotel",
+  "name": "Weisite Hotel",
+  "property_token": "ChoIoMOs6ZTf87jXARoNL2cvMTFjMm54MXF5YhAB",
+  "address": "V9WV+464, Dashilan W St, Xicheng District, Beijing, China, 100031",
+  "directions": "https://maps.google.com/maps?hl=en&gl=US&um=1&ie=UTF-8&fb=1&sa=X&geocode=KYEtEx-fUvA1MaAhK035znHX&daddr=V9WV%2B464+Weisite+Hotel,+Dashilan+W+St,+Xicheng+District,+Beijing,+China,+100031",
+  "gps_coordinates": {
+    "latitude": 39.8952186,
+    "longitude": 116.3930954
+  },
+  "check_out_time": "12:00 PM",
+  "rate_per_night": {
+    "lowest": "CN¥268",
+    "extracted_lowest": 268,
+    "before_taxes_fees": "CN¥253",
+    "extracted_before_taxes_fees": 253
+  },
+  "total_rate": {
+    "lowest": "CN¥268",
+    "extracted_lowest": 268,
+    "before_taxes_fees": "CN¥253",
+    "extracted_before_taxes_fees": 253
+  },
+  "featured_prices": [
+    {
+      "source": "Vio.com",
+      "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwirmea1zdaTAxW6QkcBHUfBHJYYACICCAEQARoCcXU&co=1&gclid=EAIaIQobChMIq5nmtc3WkwMVukJHAR1HwRyWEAoYASABEgKDy_D_BwE&cid=CAASugHkaHwDfn5Nz2BBQv-e8iDe3980gZ4rQu1H5MbfIVVhV0bWXYoWwNePDCLy4n4x_mowLcuI1nm454VzmAs_0kOXkAVw5yv_23kKKEwge2s7xvpqYi5gF5_4oqxKIKbWld4PGiWifMaf5FYonvHu7REKzGFithXhwbOAVBM22-tGdBgU1pZPoRH8p5L7Xj9e5_E_1vOWQrhInJhmfj-FHaMt0Y5cyg23k9eMks7cXxFO9jTLWIOJL1RYnj0&sig=AOD64_1X6zONY7O1_cNn27eWKMBcrzkHGA&adurl",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/297592521974050080.png",
+      "num_guests": 2,
+      "rate_per_night": {
+        "lowest": "CN¥268",
+        "extracted_lowest": 268,
+        "before_taxes_fees": "CN¥253",
+        "extracted_before_taxes_fees": 253
+      },
+      "total_rate": {
+        "lowest": "CN¥268",
+        "extracted_lowest": 268,
+        "before_taxes_fees": "CN¥253",
+        "extracted_before_taxes_fees": 253
+      },
+      "free_cancellation": true,
+      "free_cancellation_until_date": "Apr 18",
+      "free_cancellation_until_time": "10:00 AM"
+    }
+  ],
+  "prices": [
+    {
+      "source": "Vio.com",
+      "link": "https://www.google.com/travel/clk?pc=AA80Osz6e0cLuvJCpTzl3wrjPAbv13Mjysp75T6kR2uDfZoT4gB_rTG2q0EKjfX3zfZa8dbOFC1PeNjwNBTyH5tvY9bkx0pQogAz3llavgLnWKaxnbZpORGC53vGcJoMkOYlYtRwcWYpQkFRdXHrh-OXp4WG1WD7mwRnFkgBlm4RchI_kA9IF1aWNxaS&pcurl=https://deals.vio.com/?sig%3D73aca13c7f952d2641c156f3e69125e1eb497c325f122828ee5aa8797168b9a12d32303331333438363233%26turl%3Dhttps%253A%252F%252Fwww.vio.com%252FHotel%252FSearch%253FcheckIn%253D2026-04-19%2526checkOut%253D2026-04-20%2526currency%253DCNY%2526forceCurrencyChange%253D1%2526lang%253Den%2526forceLanguageChange%253D1%2526rooms%253D2%253A%2526utm_source%253Dgha%2526utm_medium%253Dcpc%2526hotelId%253D4919215%2526userCountry%253DUS%2526profile%253Dr2d2m73kn8%2526preferredRate%253D267.74%2526deviceType%253Ddesktop%2526label%253Dsrc%25253Dgha%252526cltype%25253Dhotel%252526datype%25253Dselected%252526gsite%25253Dlocaluniversal%252526vf%25253D0%252526ucountry%25253DUS%252526udevice%25253Ddesktop%252526hotel%25253D4919215%252526day%25253D19%252526month%25253D04%252526year%25253D2026%252526los%25253D1%252526price%25253D267.74%252526currency%25253DCNY%252526cid%25253D%252526listid%25253D%252526rateid%25253DUS_D%252526closerateid%25253D%252526promo%25253D0%252526isPrivateRate%25253D0%252526isAudienceUser%25253D0%252526isPaidClick%25253D0%252526%2526cp%253DMm0HoelUE8sCgtsaXludjZjd1YxWRiNvsjOBiAEOOmNuK0IQh0IppHZjd_N3rJrENccINsBKgNVU0QwATigy4vPBkgE&s=AD1XQnl8U6R2vjBeUEY0Vkm8uOMA&ap=1",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/297592521974050080.png",
+      "num_guests": 2,
+      "rate_per_night": {
+        "lowest": "CN¥268",
+        "extracted_lowest": 268,
+        "before_taxes_fees": "CN¥253",
+        "extracted_before_taxes_fees": 253
+      },
+      "total_rate": {
+        "lowest": "CN¥268",
+        "extracted_lowest": 268,
+        "before_taxes_fees": "CN¥253",
+        "extracted_before_taxes_fees": 253
+      },
+      "free_cancellation": true,
+      "free_cancellation_until_date": "Apr 18",
+      "free_cancellation_until_time": "10:00 AM"
+    },
+    {
+      "source": "Etrip.net",
+      "link": "https://www.google.com/travel/clk?pc=AA80Oswn4TTG9ilNYEbrHBPsmRmXOUssFRauJsIxIPJuFJNs16oxoUZLff8pdvQeHVOzHDi7OaAYkc_3QbvLFzBr3ID1SYrvWAw5b_8yhV-5nyVPyW7wYqrBPKiCgg0zsJn7OEqpWr4Mv6-8E0M1lfCVNacLfyYFzfLwWb-llXUc6f5I6E-YeJo&pcurl=https://deals.etrip.net/?sig%3De9cc68956712e1e5d60f579a67e54afadd83f5d631dc9782cc50d47864de2f2c2d32303330363031313335%26turl%3Dhttps%253A%252F%252Fsearch.etrip.net%252FHotel%252FSearch%253FcheckIn%253D2026-04-19%2526checkOut%253D2026-04-20%2526currency%253DCNY%2526forceCurrencyChange%253D1%2526lang%253Den%2526forceLanguageChange%253D1%2526rooms%253D2%253A%2526utm_source%253Dgha%2526utm_medium%253Dcpc%2526hotelId%253D4919215%2526userCountry%253DUS%2526profile%253Dr2d2m73kn8%2526preferredRate%253D267.74%2526label%253Dsrc%25253Dgha%252526cltype%25253Dhotel%252526datype%25253Dselected%252526gsite%25253Dlocaluniversal%252526vf%25253D0%252526ucountry%25253DUS%252526udevice%25253Ddesktop%252526hotel%25253D4919215%252526day%25253D19%252526month%25253D04%252526year%25253D2026%252526los%25253D1%252526price%25253D267.74%252526currency%25253DCNY%252526cid%25253D%252526listid%25253D%252526rateid%25253DUS_D%252526closerateid%25253D%252526promo%25253D0%252526isPrivateRate%25253D0%252526isAudienceUser%25253D0%252526isPaidClick%25253D0%252526%2526cp%253DMm0HoelUE8sCgtsaXludjZjd1YxWRiNvsjOBiAEOOmNuK0IQh0IppHZjd_N3rJrENccINsBKgNVU0QwATigy4vPBkgE&s=AD1XQnkcJgFfciCgstUcdAhI0G6F&ap=1",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/10384618555932340059.png",
+      "num_guests": 2,
+      "rate_per_night": {
+        "lowest": "CN¥268",
+        "extracted_lowest": 268,
+        "before_taxes_fees": "CN¥253",
+        "extracted_before_taxes_fees": 253
+      },
+      "total_rate": {
+        "lowest": "CN¥268",
+        "extracted_lowest": 268,
+        "before_taxes_fees": "CN¥253",
+        "extracted_before_taxes_fees": 253
+      },
+      "free_cancellation": true,
+      "free_cancellation_until_date": "Apr 18",
+      "free_cancellation_until_time": "10:00 AM"
+    },
+    {
+      "source": "goseek.com",
+      "link": "https://www.google.com/travel/clk?pc=AA80OsyHZlyjnVbmrhgl-WrE3QGB_gS1COV8CJyB3MOtzbAJDzHS7FyElvdVjb4baIp5qmjQ-sJohs3lWvQOrv9d5bdfCm8aqfzoCUD-gLHENbmJ4X6lC09aR-muys62Q3ge8gmLT1IbvB7NL5ItWf_Tpfj5NWkcYjRBPMhoaBYmWpr7izxU7RvqgGlIZAanqBYlqg&pcurl=https://deals.goseek.com/?sig%3D34c47a49c3e8320dca5a5dda0da2a460c1bc23afde972e2894a4ff0b6052fb53383131303836353931%26turl%3Dhttps%253A%252F%252Fwww.goseek.com%252FHotel%252FSearch%253FcheckIn%253D2026-04-19%2526checkOut%253D2026-04-20%2526currency%253DCNY%2526forceCurrencyChange%253D1%2526lang%253Den%2526forceLanguageChange%253D1%2526rooms%253D2%253A%2526utm_source%253Dgha%2526utm_medium%253Dcpc%2526hotelId%253D4919215%2526userCountry%253DUS%2526profile%253Dr2d2m73kn8%2526preferredRate%253D267.74%2526deviceType%253Ddesktop%2526label%253Dsrc%25253Dgha%252526cltype%25253Dhotel%252526datype%25253Dselected%252526gsite%25253Dlocaluniversal%252526vf%25253D0%252526ucountry%25253DUS%252526udevice%25253Ddesktop%252526hotel%25253D4919215%252526day%25253D19%252526month%25253D04%252526year%25253D2026%252526los%25253D1%252526price%25253D267.74%252526currency%25253DCNY%252526cid%25253D%252526listid%25253D%252526rateid%25253DUS_D%252526closerateid%25253D%252526promo%25253D0%252526isPrivateRate%25253D0%252526isAudienceUser%25253D0%252526isPaidClick%25253D0%252526%2526cp%253DMm0HoelUE8sCgtsaXludjZjd1YxWRiNvsjOBiAEOOmNuK0IQh0IppHZjd_N3rJrENccINsBKgNVU0QwATigy4vPBkgE&s=AD1XQnk0nq-yg15eqiBb5MMDPGgl&ap=1",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/4bb2e6d3-77b1-4306-8c69-5a97ce95ce39.png",
+      "num_guests": 2,
+      "rate_per_night": {
+        "lowest": "CN¥268",
+        "extracted_lowest": 268,
+        "before_taxes_fees": "CN¥253",
+        "extracted_before_taxes_fees": 253
+      },
+      "total_rate": {
+        "lowest": "CN¥268",
+        "extracted_lowest": 268,
+        "before_taxes_fees": "CN¥253",
+        "extracted_before_taxes_fees": 253
+      },
+      "free_cancellation": true,
+      "free_cancellation_until_date": "Apr 18",
+      "free_cancellation_until_time": "10:00 AM"
+    }
+  ],
+  "nearby_places": [
+    {
+      "category": "Point of interest",
+      "name": "Forbidden City",
+      "link": "https://www.google.com/search?q=Forbidden+City&stick=H4sIAAAAAAAAAONgFmJQ4tDP1TfIMkgy0lLMTrbSz8lPTizJzM-DM6wSS0qKEpNBzGIAr9hM_zEAAAA#fpstate=trskp&trifp=kpq%253DForbidden%252BCity%2526skpm%253D/m/0j0b2%2526t%253Dd",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQs3tiozzzN9ljCHmiLuAk_fzilgj31Yk_Gg1tYvgFa4wEVdHAQ",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "21 min"
+        }
+      ],
+      "rating": 4.6,
+      "reviews": 2542,
+      "description": "Completed in 1420, this palace complex with 980 buildings features a museum with art & artifacts.",
+      "gps_coordinates": {
+        "latitude": 39.9168038,
+        "longitude": 116.39716209999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Temple of Heaven",
+      "link": "https://www.google.com/search?q=Temple+of+Heaven&stick=H4sIAAAAAAAAAONgFmJQ4tDP1TfIMjO20FLMTrbSz8lPTizJzM-DM6wSS0qKEpNBzGIAM_ngVDEAAAA#fpstate=trskp&trifp=kpq%253DTemple%252Bof%252BHeaven%2526skpm%253D/m/0j638%2526t%253Dd",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPx68Zb0lo1IP08TwdLN4mA0qUx_WoXeK2qtec2LFlzmWUz6ac",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "10 min"
+        }
+      ],
+      "rating": 4.6,
+      "reviews": 3396,
+      "description": "Renowned temple complex from 1420 featuring distinctive circular buildings set in a popular park.",
+      "gps_coordinates": {
+        "latitude": 39.8821803,
+        "longitude": 116.40660559999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Tiananmen Square",
+      "link": "https://www.google.com/search?q=Tiananmen+Square&stick=H4sIAAAAAAAAAONgFmJQ4tDP1TdINjEz1lLMTrbSz8lPTizJzM-DM6wSS0qKEpNBzGIA5NMxOTEAAAA#fpstate=trskp&trifp=kpq%253DTiananmen%252BSquare%2526skpm%253D/m/0c463%2526t%253Dd",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3E2Pv13jfzHwujP_Yf_j5iWCQeFHDU-siKtYZIjq2VN9rorbX",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "14 min"
+        }
+      ],
+      "rating": 4.4,
+      "reviews": 6570,
+      "description": "Historic, sprawling city square & cultural center, featuring a 37m-tall obelisk.",
+      "gps_coordinates": {
+        "latitude": 39.9054895,
+        "longitude": 116.39763169999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "National Museum of China",
+      "link": "https://www.google.com/search?q=National+Museum+of+China&stick=H4sIAAAAAAAAAONgFmJQ4tTP1TdINiksjNdSzE620s_JT04syczPgzOsEktKihKTQcxiAABIywMyAAAA#fpstate=trskp&trifp=kpq%253DNational%252BMuseum%252Bof%252BChina%2526skpm%253D/m/0c4qq_%2526t%253Dd",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnNFZu-UkyTXE9X1u7ufpvJX6Xr_iJdxG-_3rLrohyFwDLCAbJ",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "11 min"
+        }
+      ],
+      "rating": 4.3,
+      "reviews": 517,
+      "description": "Free, massive (2.2 million-sq.-ft.) museum of Chinese history & art with more than 1 million relics.",
+      "gps_coordinates": {
+        "latitude": 39.9050945,
+        "longitude": 116.4015829
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "The Palace Museum",
+      "link": "https://www.google.com/search?q=The+Palace+Museum&stick=H4sIAAAAAAAAAONgFmJQ4tLP1Tcwqow3zjLTUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgAi4To_MwAAAA#fpstate=trskp&trifp=kpq%253DThe%252BPalace%252BMuseum%2526skpm%253D/m/02y_3j6%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwerswEqspPyUdJsTOA10AdXLN-5HxFrIPx42BmOj1Vr65FoPmEdwRdVCC5SB3fOpvacWyqoVUmLI802Q5vlrs6vD6q85E5LoeKIlBBGHt7vwckL2iaMOSVJ2Mja6Ch3efVBruIno=w160-h157-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "21 min"
+        }
+      ],
+      "rating": 4.6,
+      "reviews": 16479,
+      "description": "Massive palace complex & museum featuring tours, art exhibits & restaurants.",
+      "gps_coordinates": {
+        "latitude": 39.916344699999996,
+        "longitude": 116.3971546
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Beihai Park",
+      "link": "https://www.google.com/search?q=Beihai+Park&stick=H4sIAAAAAAAAAONgFmJQ4tTP1TcwyTbMKtNSzE620s_JT04syczPgzOsEktKihKTQcxiAJ5llh0yAAAA#fpstate=trskp&trifp=kpq%253DBeihai%252BPark%2526skpm%253D/m/04k1jv%2526t%253Dd",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQIhk64ZEGK8FrUP0nPa-SWlAjMUfwN4Y-vVDxlh-nAZLbBZ7Cy",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "20 min"
+        }
+      ],
+      "rating": 4.5,
+      "reviews": 1673,
+      "description": "First opened to the public in 1925, this 69-hectare former imperial park features a massive lake.",
+      "gps_coordinates": {
+        "latitude": 39.925447399999996,
+        "longitude": 116.38926389999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Jingshan Park",
+      "link": "https://www.google.com/search?q=Jingshan+Park&stick=H4sIAAAAAAAAAONgFmJQ4tTP1TcwKkwry9ZSzE620s_JT04syczPgzOsEktKihKTQcxiAHvaKgsyAAAA#fpstate=trskp&trifp=kpq%253DJingshan%252BPark%2526skpm%253D/m/02qfvk%2526t%253Dd",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3bhj2D1bOBKuXt1DUHdA9vWsqDjbjcL151tjho6BJ6FDfy2N1",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "20 min"
+        }
+      ],
+      "rating": 4.6,
+      "reviews": 1362,
+      "description": "Historic 57-acre park located on a hill & offering views of the Forbidden City.",
+      "gps_coordinates": {
+        "latitude": 39.9250988,
+        "longitude": 116.3968433
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Lama Temple",
+      "link": "https://www.google.com/search?q=Lama+Temple&stick=H4sIAAAAAAAAAONgFmJQ4tTP1TcwzSozMtVSzE620s_JT04syczPgzOsEktKihKTQcxiAFG9RusyAAAA#fpstate=trskp&trifp=kpq%253DLama%252BTemple%2526skpm%253D/m/05jv25%2526t%253Dd",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIrqTqLzoMHRSuqZAplmvUluFt-bkbvznY7-LSeApkI33KPwC_",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "26 min"
+        }
+      ],
+      "rating": 4.7,
+      "reviews": 1051,
+      "description": "Ornate Tibetan Buddhist temple complex built in 1694 & featuring bronze statues & incense burners.",
+      "gps_coordinates": {
+        "latitude": 39.947671199999995,
+        "longitude": 116.4172902
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Summer Palace",
+      "link": "https://www.google.com/search?q=Summer+Palace&stick=H4sIAAAAAAAAAONgFmJQ4tTP1TcwzEnJMNNSzE620s_JT04syczPgzOsEktKihKTQcxiACYZOWEyAAAA#fpstate=trskp&trifp=kpq%253DSummer%252BPalace%2526skpm%253D/m/01ldh6%2526t%253Dd",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrEZbKRKMeIhNyHWuSeKpkRf7xcozLw8QB4oC93FL5Qvj8RXvG",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "39 min"
+        }
+      ],
+      "rating": 4.6,
+      "reviews": 9473,
+      "description": "Lakefront palace renowned for its ornate temples & artworks plus its lavishly landscaped grounds.",
+      "gps_coordinates": {
+        "latitude": 39.9999823,
+        "longitude": 116.27546059999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Zhengyangmen",
+      "link": "https://www.google.com/search?q=Zhengyangmen&stick=H4sIAAAAAAAAAONgFmJQ4tTP1TdIzks3NdFSzE620s_JT04syczPgzOsEktKihKTQcxiAOVHi1cyAAAA#fpstate=trskp&trifp=kpq%253DZhengyangmen%2526skpm%253D/m/0cng54%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwerpW2ReAq9BYJFn1d-bZam8Mp6BqIwQVbjWQneK3fPe7iAhq4LlUsoyjrP0aOuY7cPsPOI6vMT4OC8KG3I4FdbXmZqP9O2MU5JHIpo-GkXxoULh0lBdz5c-SWoDTQJe4fTBRx0D=w160-h120-k-no",
+      "transportations": [
+        {
+          "type": "Walking",
+          "duration": "12 min"
+        }
+      ],
+      "rating": 4.3,
+      "reviews": 309,
+      "description": "Iconic gatehouse originally built in 1419 as part of Beijing's city wall, now offering a museum.",
+      "gps_coordinates": {
+        "latitude": 39.900558,
+        "longitude": 116.397846
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Beijing Zoo",
+      "link": "https://www.google.com/search?q=Beijing+Zoo&stick=H4sIAAAAAAAAAONgFmJQ4tTP1TcwLig3itdSzE620s_JT04syczPgzOsEktKihKTQcxiACKX7C8yAAAA#fpstate=trskp&trifp=kpq%253DBeijing%252BZoo%2526skpm%253D/m/03pw2_%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwep1OHQH31w2GP844U9mENVKkjWfo-dfYWRMinCKriQPp2wTDMo-xviQkf8v3vxjQ1AIEx0I2ldDK077GSWw0Lzf0LXz7CHPUmjZHjXIHSXJtFwd227o9yQLQZ-5Ovx42XsFmzWZ=w160-h213-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "26 min"
+        }
+      ],
+      "rating": 3.8,
+      "reviews": 1751,
+      "description": "Venerable zoo, founded in 1906, with traditional landscaping & native animals such as pandas.",
+      "gps_coordinates": {
+        "latitude": 39.938863999999995,
+        "longitude": 116.33954999999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "National Centre for the Performing Arts",
+      "link": "https://www.google.com/search?q=National+Centre+for+the+Performing+Arts&stick=H4sIAAAAAAAAAONgFmJQ4tTP1TdILrcwSNFSzE620s_JT04syczPgzOsEktKihKTQcxiAH8huaAyAAAA#fpstate=trskp&trifp=kpq%253DNational%252BCentre%252Bfor%252Bthe%252BPerforming%252BArts%2526skpm%253D/m/0cw80d%2526t%253Dd",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmkvXNzUqjZh8efzwW_WYdlDDPoK_0997sMbhvs5U9ySqn_Emm",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "12 min"
+        }
+      ],
+      "rating": 4.4,
+      "reviews": 703,
+      "description": "Titanium-encased, egg-shaped performance hall hosting a range of concerts, ballets, operas & shows.",
+      "gps_coordinates": {
+        "latitude": 39.904799,
+        "longitude": 116.3896712
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Mausoleum of Mao Zedong",
+      "link": "https://www.google.com/search?q=Mausoleum+of+Mao+Zedong&stick=H4sIAAAAAAAAAONgFmJQ4tTP1TcwLU82M9JSzE620s_JT04syczPgzOsEktKihKTQcxiAJLgnj8yAAAA#fpstate=trskp&trifp=kpq%253DMausoleum%252Bof%252BMao%252BZedong%2526skpm%253D/m/05wc62%2526t%253Dd",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnABvVSsUSZcE36MZ8i-G72ta7xwFiXe-PG3oJnspemdm67A26",
+      "transportations": [
+        {
+          "type": "Walking",
+          "duration": "15 min"
+        }
+      ],
+      "rating": 3.6,
+      "reviews": 568,
+      "description": "Famed museum & mausoleum devoted to Mao Zedong & housing exhibits plus the former leader's remains.",
+      "gps_coordinates": {
+        "latitude": 39.902547,
+        "longitude": 116.39776599999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Tiananmen",
+      "link": "https://www.google.com/search?q=Tiananmen&stick=H4sIAAAAAAAAAONgFmJQ4tTP1TcwrEzJM9BSzE620s_JT04syczPgzOsEktKihKTQcxiAEAcUYAyAAAA#fpstate=trskp&trifp=kpq%253DTiananmen%2526skpm%253D/m/01ydn0%2526t%253Dd",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3E2Pv13jfzHwujP_Yf_j5iWCQeFHDU-siKtYZIjq2VN9rorbX",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "13 min"
+        }
+      ],
+      "rating": 4.3,
+      "reviews": 1725,
+      "description": "Symbolic, famed gateway to the Forbidden City dating to the 15th century but rebuilt many times.",
+      "gps_coordinates": {
+        "latitude": 39.9087202,
+        "longitude": 116.3974799
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "北京鼓楼和钟楼",
+      "link": "https://www.google.com/search?q=%E5%8C%97%E4%BA%AC%E9%BC%93%E6%A5%BC%E5%92%8C%E9%92%9F%E6%A5%BC&stick=H4sIAAAAAAAAAONgFmJQ4tTP1TcwMykzTtZSzE620s_JT04syczPgzOsEktKihKTQcxiAOZxnMIyAAAA#fpstate=trskp&trifp=kpq%253D%2525E5%25258C%252597%2525E4%2525BA%2525AC%2525E9%2525BC%252593%2525E6%2525A5%2525BC%2525E5%252592%25258C%2525E9%252592%25259F%2525E6%2525A5%2525BC%2526skpm%253D/m/064v3c%2526t%253Dd",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMkVSKwRDqAmaslV5pjCUAWQVUo3y2mBKl4oJpnnr0v8RESFF5",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "28 min"
+        }
+      ],
+      "rating": 4.4,
+      "reviews": 331,
+      "description": "Red watchtower reconstructed in 1420, offering views & performances with replica Ming dynasty drums.",
+      "gps_coordinates": {
+        "latitude": 39.941165,
+        "longitude": 116.395888
+      }
+    },
+    {
+      "category": "Airport",
+      "name": "Beijing Capital International Airport",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "42 min"
+        }
+      ],
+      "gps_coordinates": {
+        "latitude": 40.08,
+        "longitude": 116.58444399999999
+      }
+    },
+    {
+      "category": "Airport",
+      "name": "Beijing Daxing International Airport",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "1 hr 4 min"
+        }
+      ],
+      "gps_coordinates": {
+        "latitude": 39.508611099999996,
+        "longitude": 116.410833
+      }
+    }
+  ],
+  "hotel_class": "3-star hotel",
+  "extracted_hotel_class": 3,
+  "images": [
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepSK2XvVq90sgTljd_yecsPxcjo84L9C9SXTFvb7G1HSYCZPFqhBcnwHG6yMIOkH_VLyu1BptWhYHu0vCKw0NpuY8f1SV3dkp5Unvt764gcy9BCXMNCIW6Znfri5JbL-pnpnTMI=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepSK2XvVq90sgTljd_yecsPxcjo84L9C9SXTFvb7G1HSYCZPFqhBcnwHG6yMIOkH_VLyu1BptWhYHu0vCKw0NpuY8f1SV3dkp5Unvt764gcy9BCXMNCIW6Znfri5JbL-pnpnTMI=s10000"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhEosiR1e0J-WAVOVeYNlbDRF1uL4uoGVPE6Qn8ThdaMc61WeBDuT9B1qVoMhLyQM2VGNVa5zkQE9SgJTnqR6a_Sgm5s1-_RJT8BFDnDSgMLFxRmv71pVi-OcLpY3BcakF8574fCdKiE1O9TFyddZAbFK8BUWfq7X9V8vIA5cuUrOzKH4lTfwisB=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://cdn.worldota.net/t/1024x768/content/21/9b/219ba67ba6e8a04744d614506529adc8839a39a2.jpeg"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhFmKcUGwVLk3P1bHOXd-SfiS3NTqh6_BgMz6vDjv_rzkOfd6z6fEivNq_iE_J7F0HBWbulbemUR00LD_3o2dsBBa9MeYm-Um-UPYDJKYggAQjmkqQ2KtleAq41hY7Wgi43A_-4Bg6Wm06zJA0knxTONEydZOBT_4oOxOXg_rqazh4hu-qintMqe=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://cdn.worldota.net/t/1024x768/content/65/50/6550a6f223226e98d79c7774bd10e67f5cbeb715.JPEG"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhHuv4XAZrRkAzMfh-6g0SQfK31yfy3QaRqCKbX7H1wxf2kB_V9y2Idnix8dYenn6yb9KZrjhj4YOWfXhO-8yaEnWJ_SiIV8KtNL1CO0zqSSsR0xT9ugOwKqn85IaVNS4O25gMMVW42CO-nX8if5fyXQmghgYzycua6x91Sn_Akc9lMBetrrfc6Z=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://cdn.worldota.net/t/1024x768/content/dd/aa/ddaa125a0c0130b2f6b278c73cf3ffd2b3b36d63.jpeg"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhE45ydKBnmT3g3R9s3w8A7icWMUOQahQlkvCWU00L9cyI1sb3-0wKv5CJ9ng4cbd95o4j6Rldbsnjm4zBQWK-6_Fv7ghPcjgOTLvYR8xYWz4Gr0APTwxe7oNSc2yrJds8tkjaXFrJbjdCL2OTNHdqsHQuc-j9IK-JnrtGFBCYiWt-CatPRh0jeR=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://cdn.worldota.net/t/1024x768/content/c4/55/c455cdf830dcc74349f47c662c77b7dbbe76d45e.JPEG"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhEu77w22WjTR6U3oAEmIzdmTgcely0nX4AmNV8LgzNJHtJS1fKYjqixkZjcdMFWAhLuIRTCxiwlCVguIBvSXaJ0QXfL6EeUA86J5aLMY28Nx2n4JUVCu4XUnP_hb64VnEFkgiNTUrNJQvqLnfhq1g5kfLC_HYwhYHlDfibgHGB7mIkzo5_wjs-u=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://cdn.worldota.net/t/1024x768/content/f0/d1/f0d1fb489d639b833aebf837f4ea1c0c03f588f2.jpeg"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhFzy--I7rNM3fjML8sMKsIsMQpNQaok-2sy2tC_LCTzL3viUlr7JRDtXsnY3aITRWDJDyfyikXUc44bWR-_tsxhrsjTGQxvJJl7nAQw5drAPf9TJKYBPiTGuPZe9z1IcEupVpnPYSZv3VQmX3gxY1_FZbbrh7oZLMX6vpYhzE0K6ObsPhTiaOWIHw=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://cdn.worldota.net/t/1024x768/content/35/51/35510d881bf65d673243dd4f5fa10fbb9a43eee5.JPEG"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhGRZtXpgMGHxbw1yb65mu69YZtGGrLv3X2GeGvo3Xr-9UMdjYjJAoUncCuDEep04EGfwaz2b2HGOOqQKJ8vU5xKf7SkxjXt5GF4AYgBojJSGBiVnh7wU0QCPazofvCheykblVvbMQ8LBIAXDbGGYo_gtvr9I2f3hkMpQiPRTBK-UfuU9NUpR3fu=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://cdn.worldota.net/t/1024x768/content/68/4d/684db73be972b63885c57774c846119460e8283d.jpeg"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhEHaHe2vGfvFo4iBZvz4aKvF7YEb9oFGAgcEUIVkNp43IEjEGlBw5OEj6_Y6RWPEdnnzSm8Oo81__mRh3kTfvv3N_D2JR2beHA7czBmbq0kDrLgJ4cprj-A75UdL2J4_atHrjgdPdZjx47-eb21oLQ6FdEb4DiKU45lXTopqNEABgHEz0WVOl0=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://cdn.worldota.net/t/1024x768/content/5b/51/5b51bc15ac6a0458abb2e23b110015ddc6a914cb.JPEG"
+    }
+  ],
+  "overall_rating": 4.5,
+  "reviews": 2,
+  "ratings": [
+    {
+      "stars": 5,
+      "count": 1
+    },
+    {
+      "stars": 4,
+      "count": 1
+    },
+    {
+      "stars": 3,
+      "count": 0
+    },
+    {
+      "stars": 2,
+      "count": 0
+    },
+    {
+      "stars": 1,
+      "count": 0
+    }
+  ],
+  "location_rating": 4.4,
+  "other_reviews": [
+    {
+      "source": "Trip.com",
+      "source_icon": "https://www.gstatic.com/travel-hotels/branding/b8089cb0-34b4-458c-8749-9bc4614baba4.png",
+      "source_rating": {
+        "score": 4.400000095367432,
+        "max_score": 5
+      },
+      "reviews": 362,
+      "user_review": {
+        "username": "Trip.com Member",
+        "date": "3 months ago",
+        "rating": {
+          "score": 3.5,
+          "max_score": 5
+        },
+        "comment": "The emplacement was amazing but room was so small"
+      },
+      "source_number": 84,
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoIoMOs6ZTf87jXARoNL2cvMTFjMm54MXF5YhAB&source_number=84"
+    }
+  ],
+  "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoIoMOs6ZTf87jXARoNL2cvMTFjMm54MXF5YhAB",
+  "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoIoMOs6ZTf87jXARoNL2cvMTFjMm54MXF5YhAB"
+}

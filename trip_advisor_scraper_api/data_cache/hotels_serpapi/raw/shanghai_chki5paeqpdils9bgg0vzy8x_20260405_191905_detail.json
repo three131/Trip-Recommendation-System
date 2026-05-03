@@ -1,0 +1,604 @@
+{
+  "search_metadata": {
+    "id": "69d24879560433f059499d66",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/uWTF4SCr6Gso61-qQs7VDQ/69d24879560433f059499d66.json",
+    "created_at": "2026-04-05T11:33:13.488Z",
+    "processed_at": "2026-04-05T11:33:13.489Z",
+    "google_hotels_url": "https://www.google.com/_/TravelFrontendUi/data/batchexecute?rpcids=AtySUc&source-path=/travel/search&hl=en&gl=us&rt=c&soc-app=162&soc-platform=1&soc-device=1",
+    "raw_html_file": "https://serpapi.com/searches/uWTF4SCr6Gso61-qQs7VDQ/69d24879560433f059499d66.html",
+    "prettify_html_file": "https://serpapi.com/searches/uWTF4SCr6Gso61-qQs7VDQ/69d24879560433f059499d66.prettify",
+    "total_time_taken": {
+      "float": 1.4725611209869385
+    }
+  },
+  "search_parameters": {
+    "engine": "google_hotels",
+    "q": "Shanghai",
+    "gl": "us",
+    "hl": "en",
+    "currency": "CNY",
+    "check_in_date": "2026-04-19",
+    "check_out_date": "2026-04-20",
+    "adults": 2,
+    "children": 0,
+    "property_token": "ChkI5paeqpDIls9bGg0vZy8xMWdubjMwNTBnEAE"
+  },
+  "type": "hotel",
+  "name": "Primus Hotel Shanghai Sanjiagang",
+  "property_token": "ChkI5paeqpDIls9bGg0vZy8xMWdubjMwNTBnEAE",
+  "address": "No. 100, Lane 1588, Zhuguang Road, Shanghai, China, 201201",
+  "directions": "https://maps.google.com/maps?hl=en&gl=US&um=1&ie=UTF-8&fb=1&sa=X&geocode=KVMZUsl4jq01MWaLRwVBWp5b&daddr=Primus+Hotel+Shanghai+Sanjiagang,+No.+100,+Lane+1588,+Zhuguang+Road,+Shanghai,+China,+201201",
+  "phone": "+86 138 1891 1591",
+  "phone_link": "tel:+8613818911591",
+  "gps_coordinates": {
+    "latitude": 31.211056000000003,
+    "longitude": 121.77122999999999
+  },
+  "check_in_time": "3:00 PM",
+  "check_out_time": "12:00 PM",
+  "rate_per_night": {
+    "lowest": "CN¥473",
+    "extracted_lowest": 473,
+    "before_taxes_fees": "CN¥446",
+    "extracted_before_taxes_fees": 446
+  },
+  "total_rate": {
+    "lowest": "CN¥473",
+    "extracted_lowest": 473,
+    "before_taxes_fees": "CN¥446",
+    "extracted_before_taxes_fees": 446
+  },
+  "prices": [
+    {
+      "source": "Agoda",
+      "link": "https://www.google.com/travel/clk?pc=AA80Osy6_iN69P_xHIcvBu8tuqLaFI7T-dEAqWky_rRuVANhyhFhjxNLz8HrBQLQvTS61eaXERAI6y7_VwLmPEPjELgRhwQ7ce7XhaX-S-BSfTvbB2vcNjo7iJboOD4Sj0c-l5R7SjvOPZb2GHXptyIRCjn3-4qWg-yj7QxK-BuxHiL8HZq2nz-qVOGHfNaKRA&pcurl=https://www.agoda.com/partners/partnersearch.aspx?site_id%3D1917614%26CkInDay%3D19%26CkInMonth%3D04%26CkInYear%3D2026%26CkOutDay%3D20%26campaignid%3D%26CkOutMonth%3D04%26CkOutYear%3D2026%26SearchDateType%3Dselected%26NumberOfAdults%3D2%26LT%3D14%26NumberOfChildren%3D0%26childages%3D%26NumberOfRooms%3D1%26gsite%3Dlocaluniversal%26los%3D1%26PartnerCurrency%3DCNY%26hid%3D7703166%26RoomID%3D93660704%26masterRoomId%3D91357493%26PriceTax%3D67.27%26PriceTotal%3D472.54%26RatePlan%3D%26UserCountry%3DUS%26Currency%3DCNY%26UserDevice%3Ddesktop%26Verif%3Dfalse%26rr%3Drow_desktop%26audience_list%3D%26mcid%3D332%26booking_source%3Dcpc%26adType%3D0%26mpt%3DZy83WkVsUnFBOVJLVWhEd3JtVHE2S3B4ZTYxOUVVckRYL2JBc0VRZ2pPUlJlV3hyVUl3b3ZUVjYvcXRWeEVWS1M1OEFraGNCaFhGRDczZz0%26original_rr%3DUS&s=AD1XQnk3ZoullC1YhJqk3xkputTa&ap=1",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/b13642de-d476-41bd-8254-3edc2e567aa6.png",
+      "num_guests": 2,
+      "rate_per_night": {
+        "lowest": "CN¥473",
+        "extracted_lowest": 473,
+        "before_taxes_fees": "CN¥446",
+        "extracted_before_taxes_fees": 446
+      },
+      "total_rate": {
+        "lowest": "CN¥473",
+        "extracted_lowest": 473,
+        "before_taxes_fees": "CN¥446",
+        "extracted_before_taxes_fees": 446
+      },
+      "free_cancellation": true,
+      "free_cancellation_until_date": "Apr 17",
+      "free_cancellation_until_time": "11:59 PM"
+    },
+    {
+      "source": "eDreams",
+      "link": "https://www.google.com/travel/clk?pc=AA80OswJNg_XjgRyHSPBKqe8ZyyCfUNxv_NUgxhnbo6_W3WSKo2VbGfvuf1G6duGzWi3aQEm_4czzi4gayQyQAA49HYibIBLxKBVfn8NhqcUWlvzKP0HBlL6OYRaO5xaGmcU4lUFfGTlUQTrZ0WmchI-Sh8Bdn6dKoxJvSsxvHk4JlD1WqDtrz0p&pcurl=https://accommodation.edreams.net/Hotel-Search?selected%3D28819466%26startDate%3D2026-04-19%26endDate%3D2026-04-20%26adults%3D2%26children%3D%26mpf%3D699.62%26cur%3DCNY%26mpj%3D99.59%26wapb3%3D%7Cc.506950%7Cl.en_US%7Ct.meta%7Cs.ghs%26MDPCID%3DeDreams-US.DPS.Edreams.MetaSearch-GHA.HOTEL%26mpl%3DUSD%26numberOfRooms%3D1%26locale%3Den_US%26rffrid%3Dh4p.hcom.US.ghaodigeo.000.000.kwrd%3D%26pos%3DEDREAMS_US%26rateplanid%3D403897351%26mctc%3D10%26utm_medium%3Dmetasearch%26utm_campaign%3D923222912%26utm_term%3Dhotel%26utm_source%3DFREEBOOKING&s=AD1XQnlaUJSoA51vtiddknaZhI6k&ap=1",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/05208793-cd83-4e8b-b76c-7ff346e093e3.png",
+      "num_guests": 2,
+      "rate_per_night": {
+        "lowest": "CN¥700",
+        "extracted_lowest": 700,
+        "before_taxes_fees": "CN¥667",
+        "extracted_before_taxes_fees": 667
+      },
+      "total_rate": {
+        "lowest": "CN¥700",
+        "extracted_lowest": 700,
+        "before_taxes_fees": "CN¥667",
+        "extracted_before_taxes_fees": 667
+      },
+      "free_cancellation": true,
+      "free_cancellation_until_date": "Apr 18",
+      "free_cancellation_until_time": "6:00 PM"
+    }
+  ],
+  "typical_price_range": {
+    "lowest": "CN¥364",
+    "extracted_lowest": 364,
+    "highest": "CN¥616",
+    "extracted_highest": 616
+  },
+  "deal": "17% less than usual",
+  "deal_description": "Deal",
+  "nearby_places": [
+    {
+      "category": "Point of interest",
+      "name": "Shanghai Disneyland Park",
+      "link": "https://www.google.com/search?q=Shanghai+Disneyland+Park&stick=H4sIAAAAAAAAAONgFmJQ4tLP1TdILyk3MDDSUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgCFTeYSMwAAAA#fpstate=trskp&trifp=kpq%253DShanghai%252BDisneyland%252BPark%2526skpm%253D/m/0gtw002%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepeOce6IWxkSfQ4rA72pOgb2jZIay1luAin-uz4Dd8QfrPtuSXAJIzbvZdwXb2ILn872JbbdN50hZL-aS6Lwx9CFikGvtHN8oMkQU-wvRNRQL1z2t7idCp_GZx6O8xmNJJVsF450w=w180-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "23 min"
+        }
+      ],
+      "rating": 4.5,
+      "reviews": 3170,
+      "description": "Famed resort with rides & shows modeled on Disney movies, plus souvenir stores & theme restaurants.",
+      "gps_coordinates": {
+        "latitude": 31.1433969,
+        "longitude": 121.6578713
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Shanghai Wild Animal Park",
+      "link": "https://www.google.com/search?q=Shanghai+Wild+Animal+Park&stick=H4sIAAAAAAAAAONgFmJQ4tLP1TfIS0rPNTLSUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgCKaoPwMwAAAA#fpstate=trskp&trifp=kpq%253DShanghai%252BWild%252BAnimal%252BPark%2526skpm%253D/m/0nbgm22%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwerwBEbEU3rTA8jf3xTDfyrqo25n3znSU3XFOdkg56iziRliwLrfFTN7vrp-6HXK1UAblL3I6_ZUl4lPlCFiAjpWzRVdHBLU63dZB7yrKZEZAhh-yqx0VNyeLgFocvuB66ocQ1OW=w160-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "39 min"
+        }
+      ],
+      "rating": 4.4,
+      "reviews": 581,
+      "description": "Sprawling 378-acre animal park with 200+ animals, bus tours, animal shows & outdoor habitats.",
+      "gps_coordinates": {
+        "latitude": 31.0547658,
+        "longitude": 121.72433009999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "迪士尼小镇",
+      "link": "https://www.google.com/search?q=%E8%BF%AA%E5%A3%AB%E5%B0%BC%E5%B0%8F%E9%95%87&stick=H4sIAAAAAAAAAONgFmJQ4tbP1TcwNLLMSTY311LMTrbSz8lPTizJzM-DM6wSS0qKEpNBzGIAsdLn7TQAAAA#fpstate=trskp&trifp=kpq%253D%2525E8%2525BF%2525AA%2525E5%2525A3%2525AB%2525E5%2525B0%2525BC%2525E5%2525B0%25258F%2525E9%252595%252587%2526skpm%253D/m/0129lc77%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwerLeLT5zd3ZlhqS5vjuhjv5FR477rh57CPjpdgSjj_jZ5UfA7HSIfz31A21EVdbgQOIroiGnbZ6403HOLN6fNiUsfq6i8MfoyU8UTEMl92mmrlzU7pZRF5OQLvxTXIjqetWJwvNzA=w160-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "19 min"
+        }
+      ],
+      "rating": 4.5,
+      "reviews": 104,
+      "description": "Disneyland restaurants & souvenir stores, with street performers & live music in the central plaza.",
+      "gps_coordinates": {
+        "latitude": 31.140958899999998,
+        "longitude": 121.66189039999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Enchanted Storybook Castle",
+      "link": "https://www.google.com/search?q=Enchanted+Storybook+Castle&stick=H4sIAAAAAAAAAONgFmJQ4tVP1zc0TCpPiU8rrCrWUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgD6dv6BNgAAAA#fpstate=trskp&trifp=kpq%253DEnchanted%252BStorybook%252BCastle%2526skpm%253D/g/11bwd_fqzs%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwer1wzEsxLyXvhhUGT1F8EEtCLs8vVzGsqIyPfCvfPY150EpoAa_aLFf9jnCXT81o5qh57lto0rakpDDDYwoS5sQ7WE0P0NfFeIJmCpwPVc1AkhY4WkPndKZRx3OxYOdfAyfNtgy=w240-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "11 min"
+        }
+      ],
+      "rating": 4,
+      "reviews": 2,
+      "description": "Ornate, multi-spired castle featuring Disney characters, fairy tale experiences & a crystal grotto.",
+      "gps_coordinates": {
+        "latitude": 31.192807,
+        "longitude": 121.69615599999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Shanghai New International Expo Center",
+      "link": "https://www.google.com/search?q=Shanghai+New+International+Expo+Center&stick=H4sIAAAAAAAAAONgFmJQ4tLP1TcwMsvJtjTQUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgApU9xGMwAAAA#fpstate=trskp&trifp=kpq%253DShanghai%252BNew%252BInternational%252BExpo%252BCenter%2526skpm%253D/m/026lk90%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweqtHd0Du1YnR8i32W78GIXKj8pg-RjM2targ6bOp11tvoio3m2yeWDfoqgkCBULHKnsHnCDddk8SxdD58Tw8_HSnUWp1X24h30lOnHgykL9NwZDxnuWzi643O5MRX4NSlLD6LstaA=w213-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "25 min"
+        }
+      ],
+      "rating": 4.4,
+      "reviews": 3431,
+      "description": "Sprawling convention center with 17 exhibition halls, concessions & its own subway station.",
+      "gps_coordinates": {
+        "latitude": 31.208903999999997,
+        "longitude": 121.56491199999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Shanghai Int'l. Tourist Resort",
+      "link": "https://www.google.com/search?q=Shanghai+Int'l.+Tourist+Resort&stick=H4sIAAAAAAAAAONgFmJQ4tVP1zc0TCuJT8s1NSnUUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgB1K2qsNgAAAA#fpstate=trskp&trifp=kpq%253DShanghai%252BInt'l.%252BTourist%252BResort%2526skpm%253D/g/11ft_fm54q%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwerykI94qISjkMYyI-vLCxM_PmxiNXiBNKqgQtUOS6CQsieIwQ2mNUL1ZgWzZ8IuX5HyxyOxdqFeXjMK2aZqnPikvbG53Ygevn5MYE_DVvznQ6CazYTxFWnPOXsa4wMO7nUV6HtH7A=w160-h213-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "15 min"
+        }
+      ],
+      "gps_coordinates": {
+        "latitude": 31.15475,
+        "longitude": 121.67743
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Sanjiagang Beach Park",
+      "link": "https://www.google.com/search?q=Sanjiagang+Beach+Park&stick=H4sIAAAAAAAAAONgFmJQ4tZP1zcsycjNqCoy1FLMTrbSz8lPTizJzM-DM6wSS0qKEpNBzGIAYSNNuTQAAAA#fpstate=trskp&trifp=kpq%253DSanjiagang%252BBeach%252BPark%2526skpm%253D/g/1thmhzr1%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweq7s3rTz4BQpSOIUwXQ0TDIjPVMSB1YjQPybC2jhquPYKS2FAzwsngsYb7Pbjx4AfeZ7JuK8xIQLG-kMUwNz1HXlnQbNmcSvFBU2MQ1bF5wDOnK_T5wJhEvZaszHu2mrJFk9J5c7g=w160-h120-k-no",
+      "transportations": [
+        {
+          "type": "Walking",
+          "duration": "4 min"
+        }
+      ],
+      "rating": 3.4,
+      "reviews": 9,
+      "gps_coordinates": {
+        "latitude": 31.212280999999997,
+        "longitude": 121.77033899999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Shanghai Disney Resort",
+      "link": "https://www.google.com/search?q=Shanghai+Disney+Resort&stick=H4sIAAAAAAAAAONgFmJQ4tVP1zc0rDDIjTfOqbDQUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgAxOVnTNgAAAA#fpstate=trskp&trifp=kpq%253DShanghai%252BDisney%252BResort%2526skpm%253D/g/11x0m_3lx8%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweqIVq7-CaR3BfQhqOlNiIv2STZNvUjaGncPgiVxoa8GkT3v1maFsK5HEOXmL9qiadiNRMs43gN6uXTfpdxiDWd5vNKfrP8ZYup0bEncFXpDkTM11rtH4eRFD4ymGA4T4CYNEUJ1B9MBU3EY=w160-h213-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "18 min"
+        }
+      ],
+      "rating": 5,
+      "reviews": 7,
+      "gps_coordinates": {
+        "latitude": 31.1422878,
+        "longitude": 121.666809
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Soaring Over the Horizon",
+      "link": "https://www.google.com/search?q=Soaring+Over+the+Horizon&stick=H4sIAAAAAAAAAONgFmJQ4tVP1zc0LDSxMDbNjk_TUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgCRGHwwNgAAAA#fpstate=trskp&trifp=kpq%253DSoaring%252BOver%252Bthe%252BHorizon%2526skpm%253D/g/11q4835k_f%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweryMwL53Ag3DjNiIqPGLCmZ0TEgtS6jv4fK0CbANTrQI2L7DSKatWjbainpM8ukjJmU9Dz8FgsQIcmfydz2_TJ6-3WQ_NCKVbF8uJSsTL-POaMjqtTvTpnbzTnkdgg9rWKmAtzv6w=w160-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "20 min"
+        }
+      ],
+      "rating": 5,
+      "reviews": 9,
+      "gps_coordinates": {
+        "latitude": 31.14409,
+        "longitude": 121.66478
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Zhangjiang Hi-Tech Park",
+      "link": "https://www.google.com/search?q=Zhangjiang+Hi-Tech+Park&stick=H4sIAAAAAAAAAONgFmJQ4tTP1TcwT44vMNFSzE620s_JT04syczPgzOsEktKihKTQcxiAAyscK8yAAAA#fpstate=trskp&trifp=kpq%253DZhangjiang%252BHi-Tech%252BPark%2526skpm%253D/m/07c_p4%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweoI-Q9yfCvFDFYwWwefeMG4KaVvQThbDjT_8LhiQtgDmzAXDoBcmnJDaLVm-e1PDaKplKpXU_mbbvX2AnnT74HPr_YIP8bKNPtFWJInWjz4iHc1Tmm-yx9oL_8QcSyvYq4woq_jsQ=w160-h284-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "22 min"
+        }
+      ],
+      "rating": 4.3,
+      "reviews": 59,
+      "gps_coordinates": {
+        "latitude": 31.190315,
+        "longitude": 121.588315
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Rex's Racer",
+      "link": "https://www.google.com/search?q=Rex's+Racer&stick=H4sIAAAAAAAAAONgFmJQ4tVP1zc0LC4vT8kpMCzQUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgDXZj37NgAAAA#fpstate=trskp&trifp=kpq%253DRex's%252BRacer%2526skpm%253D/g/11swwdlp1p%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweoJUG7yYRjGR98DsIAYB5mf5MtWwWZHr7EWlFjnxZiYCDs1EVRfXq1LPvhOmJpTgQuL3XM7QaKGzNmdcV3lGJVDNx1IZ69_9AbKH_hlPEf6Zhrz3m4aA6ZQ_kNo9Q-qvX09xLo=w160-h213-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "22 min"
+        }
+      ],
+      "rating": 4.9,
+      "reviews": 8,
+      "gps_coordinates": {
+        "latitude": 31.1433,
+        "longitude": 121.65655
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Shanghai Lavender Park",
+      "link": "https://www.google.com/search?q=Shanghai+Lavender+Park&stick=H4sIAAAAAAAAAONgFmJQ4tVP1zc0LDSxNE5LskzXUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgBr5z96NgAAAA#fpstate=trskp&trifp=kpq%253DShanghai%252BLavender%252BPark%2526skpm%253D/g/11q493fb9g%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepVYs7IDr0IrVIRV1X1SXQx70cJsw2kULB-J91TnhK9jinv5l5jZ6fc52qzCqL4qeCIy_YVr9h5yX_t4XWmKbv6I2T_7Wadc9LPqaMw3FdxTeHeFdFWveejlb3jkDPXgVUzOusf=w213-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "21 min"
+        }
+      ],
+      "rating": 4,
+      "reviews": 16,
+      "gps_coordinates": {
+        "latitude": 31.1401,
+        "longitude": 121.67411999999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "上海喜玛拉雅美术馆",
+      "link": "https://www.google.com/search?q=%E4%B8%8A%E6%B5%B7%E5%96%9C%E7%8E%9B%E6%8B%89%E9%9B%85%E7%BE%8E%E6%9C%AF%E9%A6%86&stick=H4sIAAAAAAAAAONgFmJQ4tVP1zc0TDY1MrA0t8zRUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgDb4V4BNgAAAA#fpstate=trskp&trifp=kpq%253D%2525E4%2525B8%25258A%2525E6%2525B5%2525B7%2525E5%252596%25259C%2525E7%25258E%25259B%2525E6%25258B%252589%2525E9%25259B%252585%2525E7%2525BE%25258E%2525E6%25259C%2525AF%2525E9%2525A6%252586%2526skpm%253D/g/11c520979l%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwer5NcikCV00D7EgrI_UfkyND8n_K_vrty83HPNI_tJJobaY0fTX9E8_RXRF25gGDbmofpoQYxFCygRQWjIklFJikXX10RphyEIWoJ-9WupXAKkjq4w_uQuQjj5TpPdO3Fc5x3Y=w160-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "25 min"
+        }
+      ],
+      "rating": 3.7,
+      "reviews": 12,
+      "gps_coordinates": {
+        "latitude": 31.207914,
+        "longitude": 121.5622721
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "川沙古城墙",
+      "link": "https://www.google.com/search?q=%E5%B7%9D%E6%B2%99%E5%8F%A4%E5%9F%8E%E5%A2%99&stick=H4sIAAAAAAAAAONgFmJQ4tZP1zcsSa8sKciI11LMTrbSz8lPTizJzM-DM6wSS0qKEpNBzGIA5gngDjQAAAA#fpstate=trskp&trifp=kpq%253D%2525E5%2525B7%25259D%2525E6%2525B2%252599%2525E5%25258F%2525A4%2525E5%25259F%25258E%2525E5%2525A2%252599%2526skpm%253D/g/1tgytph_%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwerSgQR9D5hhghNoYKVru702_ZqQB73aFQJcs8wio3Ssumab2aKNHDgizpH_v1tkEpGVKgea3RTGywjXhtlOSzvhxqC0EKS41l6hVCAIICOLmJK43wCOZa6gQ6_vd7992V_Kb_Y6=w180-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "11 min"
+        }
+      ],
+      "rating": 3.5,
+      "reviews": 2,
+      "gps_coordinates": {
+        "latitude": 31.194976399999998,
+        "longitude": 121.70609599999999
+      }
+    },
+    {
+      "category": "Airport",
+      "name": "Shanghai Hongqiao International Airport",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "52 min"
+        }
+      ],
+      "gps_coordinates": {
+        "latitude": 31.197777799999997,
+        "longitude": 121.336389
+      }
+    },
+    {
+      "category": "Airport",
+      "name": "Shanghai Pudong International Airport",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "10 min"
+        }
+      ],
+      "gps_coordinates": {
+        "latitude": 31.1433333,
+        "longitude": 121.805278
+      }
+    }
+  ],
+  "images": [
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwep5-4dqZSeFhIVljo5usLzZnhOf4FiMo9xVZ0ij5tL44RbjeE15HVZmmYQ6acL895dIKp-VA_LTSI14r6UhD5UvhXJErfH8dctktsa0ki59YQV_fkdhGfEvpgz1yJWGC9vLVeJKcg=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwep5-4dqZSeFhIVljo5usLzZnhOf4FiMo9xVZ0ij5tL44RbjeE15HVZmmYQ6acL895dIKp-VA_LTSI14r6UhD5UvhXJErfH8dctktsa0ki59YQV_fkdhGfEvpgz1yJWGC9vLVeJKcg=s10000"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwer61cVSL3JXG1naaLA-TVU3D4wwYui3i0lEqM8fM_gImATnIst5euY22nzTH1LmxVNzW42AqFkyK7eEE-92NWv2fAFBSlXI4m6NnWomqSmbL4tzyh7Zu82pmhyR2FMcUt0rxYhD5voV2r0=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwer61cVSL3JXG1naaLA-TVU3D4wwYui3i0lEqM8fM_gImATnIst5euY22nzTH1LmxVNzW42AqFkyK7eEE-92NWv2fAFBSlXI4m6NnWomqSmbL4tzyh7Zu82pmhyR2FMcUt0rxYhD5voV2r0=s10000"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwermFvtpYsLhc4cRTf_ExFCYuxAXnSPKVIjQweK_eZKZ5eoPq4-rqtnnEPZUpC5VtvLhGToyM3ALATNttfyYnL6tsJs2u3-ylDu2jHXf22LjiwqIbKATMjTVBzFFfbmwsUVXnfrx=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwermFvtpYsLhc4cRTf_ExFCYuxAXnSPKVIjQweK_eZKZ5eoPq4-rqtnnEPZUpC5VtvLhGToyM3ALATNttfyYnL6tsJs2u3-ylDu2jHXf22LjiwqIbKATMjTVBzFFfbmwsUVXnfrx=s10000"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepKr4LPApQo9Z28zm0W6r4RXTR-OH0aX44q4SADGEvUhTfjgea3Pw25NfWPrqKJfvDqfF4cgexUGZOju7rt8ghSA7kskaSUhtJ85z1do4RjajGOeMBYlWo8X74kBMCGjMbcYoLb=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepKr4LPApQo9Z28zm0W6r4RXTR-OH0aX44q4SADGEvUhTfjgea3Pw25NfWPrqKJfvDqfF4cgexUGZOju7rt8ghSA7kskaSUhtJ85z1do4RjajGOeMBYlWo8X74kBMCGjMbcYoLb=s10000"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhGnEtMV2XqphBp2zH5YDjdbMG9TqpQ7X2t6IJhjskupQPQqZWs9vkS7dDCpZLdfDZYRR3aEpKpbKgqMSb3F4CG3i2vdgjgjPdXjKJ-Zz_jZy9KW71yaDikkASCR1tTwRCmQS87smdmjtwepj2Ej5FYXKiFcFJQ3EEqXHPBjwhH6c-a1YsYyfMlw=s287-w287-h192-n-k-no-v1",
+      "original_image": "http://pix8.agoda.net/hotelImages/770/7703166/7703166_19061317550075788083.jpg?ca=9&ce=1"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhEzaFF1eBa5C3_4E2zGMF099jwpKUGkEP0glyyNiuNonCAmH3YEWBS1V9yVdYO4aL8Y3FY-lR-NULMn9W3Nz4hGIwdZBPl38nWeFowtk1bxBf75vZhCUuTg-fnEERw_0zt9H8Dxwd0S7lsOAbcTefKoGDUEdEmXLK8b4WSC_o3b9Ei9HzjGmBwU=s287-w287-h192-n-k-no-v1",
+      "original_image": "http://q-xx.bstatic.com/xdata/images/hotel/max500/200758154.jpg?k=60b422305e227cf524838a77b498cacac1c24a77e794c2aca6fba29b51a705f0&o="
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhEs9Wh19JIWivvzCpTa0WlduRQuTHsjI2HOaXAeulOoZc6NVTzpmHbpoCMqOsyWnbtMLcA7SR5VhXjsKO4LBeJL6jdes0ipCSqasUXaV3HqqZKlWePajAEqdGkJEq7HJ4Hyf8w7nh2dOV8N2cN2_mwR7j8Tgj7EC3vODK75cpd5t4SjLO044zM=s287-w287-h192-n-k-no-v1",
+      "original_image": "http://pix8.agoda.net/hotelImages/770/7703166/7703166_19061909020076193399.jpg?ca=9&ce=1"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhGSMG9d1drHENB2GhRCDMBZucDF9_GAIoybOw-snZ3DBKmvvBQK_ol1w01B421T3x475bYeuieHS9myb-k62yFCF8Oy_MyiyWVuw6fqj3YbGwqAxyf822krDBHuAOQ07XBgOQbt7oWHcKOorBbe-zm1FHKq20zDjV-PGzYQhRy7GLrudc5LaWRJ=s287-w287-h192-n-k-no-v1",
+      "original_image": "http://pix8.agoda.net/hotelImages/770/7703166/7703166_19061317550075788071.jpg?ca=9&ce=1"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhHw8kHHci4KKkGknBB_5wPSLq4-scUtgMRkSJROLV9-0wBBwb-8fExswRNHX1N_4vYeuK917EbbL9cxam7Z6hKRjOuDNO4RKLblkQ7IY0cptVQhhGBxenLAPlXRmiXRSLk3YkEnvN382LTjKFHS9RmDf2v59ohGLhAr5fbq7OPjjv93doc-Gi_X=s287-w287-h192-n-k-no-v1",
+      "original_image": "http://pix8.agoda.net/hotelImages/770/7703166/7703166_19061317550075788069.jpg?ca=9&ce=1"
+    }
+  ],
+  "overall_rating": 4.7,
+  "reviews": 18,
+  "ratings": [
+    {
+      "stars": 5,
+      "count": 12
+    },
+    {
+      "stars": 4,
+      "count": 6
+    },
+    {
+      "stars": 3,
+      "count": 0
+    },
+    {
+      "stars": 2,
+      "count": 0
+    },
+    {
+      "stars": 1,
+      "count": 0
+    }
+  ],
+  "location_rating": 2.5,
+  "amenities": [
+    "Wi-Fi",
+    "Restaurant",
+    "Breakfast",
+    "Breakfast buffet",
+    "Smoke-free property",
+    "Front desk",
+    "Full-service laundry",
+    "Kid-friendly",
+    "Parking",
+    "Airport shuttle",
+    "Pool",
+    "Business center",
+    "Air conditioning"
+  ],
+  "excluded_amenities": [
+    "Pet-friendly"
+  ],
+  "amenities_detailed": {
+    "groups": [
+      {
+        "title": "Internet",
+        "list": [
+          {
+            "title": "Wi-Fi",
+            "label": "free",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Food & drink",
+        "list": [
+          {
+            "title": "Restaurant",
+            "available": true
+          },
+          {
+            "title": "Breakfast",
+            "available": true
+          },
+          {
+            "title": "Breakfast buffet",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Policies & payments",
+        "list": [
+          {
+            "title": "Smoke-free property",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Services",
+        "list": [
+          {
+            "title": "Front desk",
+            "label": "24 hour",
+            "available": true
+          },
+          {
+            "title": "Full-service laundry",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Children",
+        "list": [
+          {
+            "title": "Kid-friendly",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Parking & transportation",
+        "list": [
+          {
+            "title": "Parking",
+            "available": true
+          },
+          {
+            "title": "Airport shuttle",
+            "label": "extra charge",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Pools",
+        "list": [
+          {
+            "title": "Pool",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Pets",
+        "list": [
+          {
+            "title": "Pet-friendly",
+            "available": false
+          }
+        ]
+      },
+      {
+        "title": "Business & events",
+        "list": [
+          {
+            "title": "Business center",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Rooms",
+        "list": [
+          {
+            "title": "Air conditioning",
+            "available": true
+          }
+        ]
+      }
+    ],
+    "popular": [
+      {
+        "title": "Pool",
+        "available": true
+      },
+      {
+        "title": "Wi-Fi",
+        "label": "free",
+        "available": true
+      },
+      {
+        "title": "Air conditioning",
+        "available": true
+      },
+      {
+        "title": "Breakfast",
+        "available": true
+      }
+    ]
+  },
+  "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkI5paeqpDIls9bGg0vZy8xMWdubjMwNTBnEAE",
+  "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkI5paeqpDIls9bGg0vZy8xMWdubjMwNTBnEAE"
+}

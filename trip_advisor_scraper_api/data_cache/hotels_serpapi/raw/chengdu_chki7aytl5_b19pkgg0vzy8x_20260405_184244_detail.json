@@ -1,0 +1,778 @@
+{
+  "search_metadata": {
+    "id": "69d23e70f5c2f8efe2e770e6",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/4Vh1m6Iz_J8QOLHMoNAoig/69d23e70f5c2f8efe2e770e6.json",
+    "created_at": "2026-04-05T10:50:24.611Z",
+    "processed_at": "2026-04-05T10:50:24.613Z",
+    "google_hotels_url": "https://www.google.com/_/TravelFrontendUi/data/batchexecute?rpcids=AtySUc&source-path=/travel/search&hl=en&gl=us&rt=c&soc-app=162&soc-platform=1&soc-device=1",
+    "raw_html_file": "https://serpapi.com/searches/4Vh1m6Iz_J8QOLHMoNAoig/69d23e70f5c2f8efe2e770e6.html",
+    "prettify_html_file": "https://serpapi.com/searches/4Vh1m6Iz_J8QOLHMoNAoig/69d23e70f5c2f8efe2e770e6.prettify",
+    "total_time_taken": {
+      "float": 0.7765443325042725
+    }
+  },
+  "search_parameters": {
+    "engine": "google_hotels",
+    "q": "Chengdu",
+    "gl": "us",
+    "hl": "en",
+    "currency": "CNY",
+    "check_in_date": "2026-04-19",
+    "check_out_date": "2026-04-20",
+    "adults": 2,
+    "children": 0,
+    "property_token": "ChkI7ayTl5-b19pkGg0vZy8xMWNtMW15a2c4EAE"
+  },
+  "type": "hotel",
+  "name": "Chengdu Wanda Ruihua Hotel",
+  "property_token": "ChkI7ayTl5-b19pkGg0vZy8xMWNtMW15a2c4EAE",
+  "address": "Luomashi, Jinjiang District, Chengdu, China, 610093",
+  "directions": "https://maps.google.com/maps?hl=en&gl=US&um=1&ie=UTF-8&fb=1&sa=X&geocode=KQuu97cWxe82MW3W5PLZXLVk&daddr=Chengdu+Wanda+Ruihua+Hotel,+Luomashi,+Jin+Jiang+Qu,+Cheng+Du+Shi,+China,+610093",
+  "gps_coordinates": {
+    "latitude": 30.646891999999998,
+    "longitude": 104.06969900000001
+  },
+  "check_in_time": "2:00 PM",
+  "check_out_time": "12:00 PM",
+  "rate_per_night": {
+    "lowest": "CN¥699",
+    "extracted_lowest": 699,
+    "before_taxes_fees": "CN¥659",
+    "extracted_before_taxes_fees": 659
+  },
+  "total_rate": {
+    "lowest": "CN¥699",
+    "extracted_lowest": 699,
+    "before_taxes_fees": "CN¥659",
+    "extracted_before_taxes_fees": 659
+  },
+  "featured_prices": [
+    {
+      "source": "Booking.com",
+      "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjQppyKxdaTAxUfNwgFHcsHFRUYACICCAEQBRoCbWQ&co=1&gclid=EAIaIQobChMI0KacisXWkwMVHzcIBR3LBxUVEAoYASABEgI9BfD_BwE&cid=CAAS0gHkaHP5Uc6PsMa3O9AGb-SGcuqxJvLqQXvMYvTU8gfb9Gs21yD0KXErr_M_uE0wzHs_ch3jf6Qk729Yzyu_ClpqFONn_8lgcOnsFgfCOwMIamwLJlouRve7mSB0K2_auZ9uN7JyCJEpuoJ-zdxLRLb0fcnSXHE4xIx0-Ky6PbeFzEpcLetkFVpVRVwk6kTGFiBjXtUs6aYFOi5y_RbgKEqDyUMjqxgld_fR9Rjr11snLF5zNB17PoeELS0hLPFDRLgfW6pq3gv8r-jKtWKIgEe6c7I&sig=AOD64_2Kx-eV-cRsyBXQuiZWT_SQ0ZZP_w&adurl",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/icon_184.png",
+      "rooms": [
+        {
+          "name": "Deluxe Room",
+          "images": [
+            "https://lh3.googleusercontent.com/hrppk/ANjXD_yn1P-Ue13Pbr1SZju0Ttz8OC9EUtw-HhCY97yuZXPFyLxr3sDZzDkiqKnn0OgpCIv3eSWqxCUY8Z-D63mH4p5wuWv1K5yJW0WFjI-gEk6TO2E-q0TLChJwjqRBg7T_LY7K6HhobqcnqLVVxvS_fFQLoNPrCK7mLCXs_rF-I0Zy_4o4NvhciPWOXD4"
+          ],
+          "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjQppyKxdaTAxUfNwgFHcsHFRUYACICCAEQCBoCbWQ&co=1&gclid=EAIaIQobChMI0KacisXWkwMVHzcIBR3LBxUVEAoYASAEEgJqpfD_BwE&cid=CAAS0gHkaHP5Uc6PsMa3O9AGb-SGcuqxJvLqQXvMYvTU8gfb9Gs21yD0KXErr_M_uE0wzHs_ch3jf6Qk729Yzyu_ClpqFONn_8lgcOnsFgfCOwMIamwLJlouRve7mSB0K2_auZ9uN7JyCJEpuoJ-zdxLRLb0fcnSXHE4xIx0-Ky6PbeFzEpcLetkFVpVRVwk6kTGFiBjXtUs6aYFOi5y_RbgKEqDyUMjqxgld_fR9Rjr11snLF5zNB17PoeELS0hLPFDRLgfW6pq3gv8r-jKtWKIgEe6c7I&sig=AOD64_3j_zlflC4r_UBKS3t1MEHAZNaAuA&adurl",
+          "num_guests": 2,
+          "rate_per_night": {
+            "lowest": "CN¥1,010",
+            "extracted_lowest": 1010,
+            "before_taxes_fees": "CN¥871",
+            "extracted_before_taxes_fees": 871
+          },
+          "total_rate": {
+            "lowest": "CN¥1,010",
+            "extracted_lowest": 1010,
+            "before_taxes_fees": "CN¥871",
+            "extracted_before_taxes_fees": 871
+          }
+        },
+        {
+          "name": "Twin Room with City View",
+          "images": [
+            "https://lh3.googleusercontent.com/hrppk/ANjXD_xG3rUEFU48_ZY--jdjxvQ2fn_JmKSKZhwfU_RdcsgmAFUIKQsAZRNXbMkxX_p4kEmZDRrgJz5EYoRiKGhtBPvVvzzj55WwzfWoh1K6jfrMLIXOXbjrdUFTXdOVO8Ugl4CDTRxOQcLH9gRkiAe_xT4et6frhk5JhyEsZdYk2syQVbYmqtQCwjd9Rhg7dWWAE5yHJLc1DgkE6wMM0IGtOOLWWWYla46ttA",
+            "https://lh3.googleusercontent.com/hrppk/ANjXD_yQdK6TvlsxQDGjrrJc7KyLapehByRL_uvAEKVvfbJkNFoC2X9qx9lB_nRL-FxOrUA1MnP5aYbFPiW1nux_Qv7hGsT74Hd3vGiy-qiV3qQrRkiIAWlkLdBNC2pnJ_kr7HsCkC-PqMUS89cuZYS8HrDz7vBM-ulgkzrmlDBOzeu3ikxGSZ1iT4cj9LHbgrTnmZJjM7p_IrBRlB8YtIEZzr-zfKr3wW5dZdI",
+            "https://lh3.googleusercontent.com/hrppk/ANjXD_w13vMKB8pJkZEjkl-csIxSzPCViFOosZaGgxBXdJsqXhNk_R_qvEOYOiOk2OzcKBwoPcw-ptt8gMEA7kelkm9L6guXBly5y5bf7S9dzUVGM23yctAPRZxqI5cj6LeFCuxS6Wnv1WdabnM9yvCYJkHW-GWDxGZUZjgqHeGqzSHRicjEZwg2jQdrOQvx1_g-3XbDxJf386vNNZITvd7uKIJ4In-WsY8aNbc",
+            "https://lh3.googleusercontent.com/hrppk/ANjXD_z_Kpp4ZnaOegSmbyW5er4v8jDd0mvu-ZoSzOarV1Jj0KXcL1wm-jBj3Vw8UGJOfY0PgkeYdF3EQZ40ghw3lUbjezq8toO41v3R9Lu9fqLGAadYi7znVEZ6wwn6CS0_HqXnsPfAWbQ1lSMDqe8FC6mbiTkaseJZCqHd_s_L1Amhe7ECJ-XnemCpiZ-00W8RTrqZay7_L3jQ_92TtKnTnIxU9zbaAkO1Lg"
+          ],
+          "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjQppyKxdaTAxUfNwgFHcsHFRUYACICCAEQCRoCbWQ&co=1&gclid=EAIaIQobChMI0KacisXWkwMVHzcIBR3LBxUVEAoYASAFEgKHrvD_BwE&cid=CAAS0gHkaHP5Uc6PsMa3O9AGb-SGcuqxJvLqQXvMYvTU8gfb9Gs21yD0KXErr_M_uE0wzHs_ch3jf6Qk729Yzyu_ClpqFONn_8lgcOnsFgfCOwMIamwLJlouRve7mSB0K2_auZ9uN7JyCJEpuoJ-zdxLRLb0fcnSXHE4xIx0-Ky6PbeFzEpcLetkFVpVRVwk6kTGFiBjXtUs6aYFOi5y_RbgKEqDyUMjqxgld_fR9Rjr11snLF5zNB17PoeELS0hLPFDRLgfW6pq3gv8r-jKtWKIgEe6c7I&sig=AOD64_0dyrwgWJYEBBAjrCu8pLjia6Rb5A&adurl",
+          "num_guests": 2,
+          "rate_per_night": {
+            "lowest": "CN¥1,631",
+            "extracted_lowest": 1631,
+            "before_taxes_fees": "CN¥1,539",
+            "extracted_before_taxes_fees": 1539
+          },
+          "total_rate": {
+            "lowest": "CN¥1,631",
+            "extracted_lowest": 1631,
+            "before_taxes_fees": "CN¥1,539",
+            "extracted_before_taxes_fees": 1539
+          }
+        }
+      ],
+      "num_guests": 2,
+      "rate_per_night": {
+        "lowest": "CN¥1,010",
+        "extracted_lowest": 1010,
+        "before_taxes_fees": "CN¥871",
+        "extracted_before_taxes_fees": 871
+      },
+      "total_rate": {
+        "lowest": "CN¥1,010",
+        "extracted_lowest": 1010,
+        "before_taxes_fees": "CN¥871",
+        "extracted_before_taxes_fees": 871
+      }
+    },
+    {
+      "source": "Trip.com",
+      "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjQppyKxdaTAxUfNwgFHcsHFRUYACICCAEQARoCbWQ&co=1&gclid=EAIaIQobChMI0KacisXWkwMVHzcIBR3LBxUVEAoYAiABEgJ5r_D_BwE&cid=CAAS0gHkaHP5Uc6PsMa3O9AGb-SGcuqxJvLqQXvMYvTU8gfb9Gs21yD0KXErr_M_uE0wzHs_ch3jf6Qk729Yzyu_ClpqFONn_8lgcOnsFgfCOwMIamwLJlouRve7mSB0K2_auZ9uN7JyCJEpuoJ-zdxLRLb0fcnSXHE4xIx0-Ky6PbeFzEpcLetkFVpVRVwk6kTGFiBjXtUs6aYFOi5y_RbgKEqDyUMjqxgld_fR9Rjr11snLF5zNB17PoeELS0hLPFDRLgfW6pq3gv8r-jKtWKIgEe6c7I&sig=AOD64_3BvNeEimauckslC1-S3KAofdRDTg&adurl",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/b8089cb0-34b4-458c-8749-9bc4614baba4.png",
+      "rooms": [
+        {
+          "name": "Deluxe King Room",
+          "images": [
+            "https://lh3.googleusercontent.com/hrppk/ANjXD_wzYM9Wm8CWwuAM_67nR2IBX6a2qr8F5rjqeG6DEWYpGwJyilKO2V0_bVCoD1zTMpsdT5fJvo5gf-w3dJuzlyGDh0omHCuuHVfjTFcC60KTLJL04S08ggiKp8V9dtXsSkyYZdcCHyw32Pitp6Ga"
+          ],
+          "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjQppyKxdaTAxUfNwgFHcsHFRUYACICCAEQAhoCbWQ&co=1&gclid=EAIaIQobChMI0KacisXWkwMVHzcIBR3LBxUVEAoYAiACEgLT5fD_BwE&cid=CAAS0gHkaHP5Uc6PsMa3O9AGb-SGcuqxJvLqQXvMYvTU8gfb9Gs21yD0KXErr_M_uE0wzHs_ch3jf6Qk729Yzyu_ClpqFONn_8lgcOnsFgfCOwMIamwLJlouRve7mSB0K2_auZ9uN7JyCJEpuoJ-zdxLRLb0fcnSXHE4xIx0-Ky6PbeFzEpcLetkFVpVRVwk6kTGFiBjXtUs6aYFOi5y_RbgKEqDyUMjqxgld_fR9Rjr11snLF5zNB17PoeELS0hLPFDRLgfW6pq3gv8r-jKtWKIgEe6c7I&sig=AOD64_3grD_r5DMABczo0MqSNJcg7FCxig&adurl",
+          "num_guests": 2,
+          "rate_per_night": {
+            "lowest": "CN¥699",
+            "extracted_lowest": 699,
+            "before_taxes_fees": "CN¥659",
+            "extracted_before_taxes_fees": 659
+          },
+          "total_rate": {
+            "lowest": "CN¥699",
+            "extracted_lowest": 699,
+            "before_taxes_fees": "CN¥659",
+            "extracted_before_taxes_fees": 659
+          }
+        }
+      ],
+      "num_guests": 2,
+      "rate_per_night": {
+        "lowest": "CN¥699",
+        "extracted_lowest": 699,
+        "before_taxes_fees": "CN¥659",
+        "extracted_before_taxes_fees": 659
+      },
+      "total_rate": {
+        "lowest": "CN¥699",
+        "extracted_lowest": 699,
+        "before_taxes_fees": "CN¥659",
+        "extracted_before_taxes_fees": 659
+      },
+      "free_cancellation": true,
+      "free_cancellation_until_date": "Apr 19",
+      "free_cancellation_until_time": "6:00 PM",
+      "benefits": "Book with Trip.com to get these at no extra cost: Wi-Fi and parking"
+    },
+    {
+      "source": "Tripadvisor.com",
+      "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjQppyKxdaTAxUfNwgFHcsHFRUYACICCAEQCxoCbWQ&co=1&gclid=EAIaIQobChMI0KacisXWkwMVHzcIBR3LBxUVEAoYAyABEgL9Y_D_BwE&cid=CAAS0gHkaHP5Uc6PsMa3O9AGb-SGcuqxJvLqQXvMYvTU8gfb9Gs21yD0KXErr_M_uE0wzHs_ch3jf6Qk729Yzyu_ClpqFONn_8lgcOnsFgfCOwMIamwLJlouRve7mSB0K2_auZ9uN7JyCJEpuoJ-zdxLRLb0fcnSXHE4xIx0-Ky6PbeFzEpcLetkFVpVRVwk6kTGFiBjXtUs6aYFOi5y_RbgKEqDyUMjqxgld_fR9Rjr11snLF5zNB17PoeELS0hLPFDRLgfW6pq3gv8r-jKtWKIgEe6c7I&sig=AOD64_2WcHITKvygZQ3yKioVyxSCjOcEaA&adurl",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/7993073966338005995.png",
+      "num_guests": 2,
+      "rate_per_night": {
+        "lowest": "CN¥1,228",
+        "extracted_lowest": 1228,
+        "before_taxes_fees": "CN¥1,159",
+        "extracted_before_taxes_fees": 1159
+      },
+      "total_rate": {
+        "lowest": "CN¥1,228",
+        "extracted_lowest": 1228,
+        "before_taxes_fees": "CN¥1,159",
+        "extracted_before_taxes_fees": 1159
+      },
+      "free_cancellation": true,
+      "free_cancellation_until_date": "Apr 18"
+    }
+  ],
+  "prices": [
+    {
+      "source": "Trip.com",
+      "link": "https://www.google.com/travel/clk?pc=AA80Osz1Z8vwG24CsDEecZVEHMKyhDDrtnutLPpAVSsp2XJjLY94Db8hkYqCAWA-KwL_f8evGJKkqyl1WWha1nYTXwLqYPEmmMk-5-y1W66w86m5tnFaVbAa-DdvBhXE690XBnrXT8sefoxfDFpxMbMdClxWlz4FyU7lex9zkeuIuZEjS864M-g&pcurl=https://us.trip.com/hotels/redirect?hotelid%3D3455825%26city%3D28%26shoppingid%3DMS4gZeZzlW6R%26adult%3D2%26children%3D0%26ages%3D%26checkin%3D2026-04-19%26checkout%3D2026-04-20%26curr%3DCNY%26Allianceid%3D15214%26Sid%3D1209572%26prid%3DLANG_US%26trip_sub1%3D19_04_2026_1_localuniversal_3455825_US_desktop_selected___0_0-LANG_US-landing%26hpaopts%3Dstand%5BH4sIAAAAAAAA_-Oy5mKSYBJi4mCUMuS4tmXLDLYAjhmMF79dYlzByLiDkekiIwMIfAh3eMjYf-irRkx8pMMLxtfLOzgWsDBK8fgGm6RHpUZV5YSbBSkwapxsOH6OzYMxiM3Z0MjY3CRKhovZ2S9SkAFihr0Uc2iwiyKn9Lw4zW5phyTW1Dzd0OCMlyJdjEwejKsYGT4x8iMbGG9sAADDsKHwnwAAAA%5Dfgt%5B1%5D%26br%3D698.52%26tf%3D39.51%26display%3Dexavg%26locale%3Den_us%26crn%3D1%26roomid%3D1661803094%26allianceid%3D15214%26sid%3D1209572&s=AD1XQnlvBe76vR5-eJu74BfYOU9W&ap=1",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/b8089cb0-34b4-458c-8749-9bc4614baba4.png",
+      "num_guests": 2,
+      "rate_per_night": {
+        "lowest": "CN¥699",
+        "extracted_lowest": 699,
+        "before_taxes_fees": "CN¥659",
+        "extracted_before_taxes_fees": 659
+      },
+      "total_rate": {
+        "lowest": "CN¥699",
+        "extracted_lowest": 699,
+        "before_taxes_fees": "CN¥659",
+        "extracted_before_taxes_fees": 659
+      },
+      "free_cancellation": true,
+      "free_cancellation_until_date": "Apr 19",
+      "free_cancellation_until_time": "6:00 PM"
+    },
+    {
+      "source": "Booking.com",
+      "link": "https://www.google.com/travel/clk?pc=AA80OsxDKA9fZEPt6wqVhyhmo40iiKvLOR7VBC1h9pY-kH74FphI8AC28LSelRc8TApLZjlQJo7aM81mlQO--dcf9vNcf-5FusrI_4QDgc9MnGy3PLy8I5NSc7D-82C3uYzwcjulBV6RksbhAXs4KQNXpfGf5Iw9orEDtLqqd_6EXvlz34q6zAW-AQ1Ofcu9e9PXJejc_Q&pcurl=https://www.booking.com/searchresults.en.html?dest_id%3D1587284%26highlighted_hotels%3D1587284%26dest_type%3Dhotel%26checkin%3D2026-04-19%26checkout%3D2026-04-20%26group_adults%3D2%26req_adults%3D2%26show_room%3D0_0_2_0_0%26lang%3Den%26selected_currency%3DCNY%26exrt%3D1.00000000%26ext_price_total%3D1010.31%26ext_price_tax%3D139.32%26xfc%3DCNY%26hca%3Dm%26group_children%3D0%26req_children%3D0%26%26ts%3D1775363766%26no_rooms%3D1%26edgtid%3Du2kpQ-gbQI2xHbWIiHf4xg%26efpc%3DEms1oQELMaI%26utm_source%3Dmetagha%26utm_medium%3Dlocaluniversal%26utm_campaign%3DUS%26utm_term%3Dhotel-1587284%26utm_content%3Ddev-desktop_los-1_bw-14_dow-Sunday_defdate-0_room-0_gstadt-2_rateid-public_aud-0_gacid-_mcid-33_ppa-0_clrid-0_ad-0_gstkid-0_checkin-20260419_ppt-Tag%26aid%3D2127486%26label%3Dmetagha-link-LUUS-hotel-1587284_dev-desktop_los-1_bw-14_dow-Sunday_defdate-0_room-0_gstadt-2_rateid-public_aud-0_gacid-_mcid-33_ppa-0_clrid-0_ad-0_gstkid-0_checkin-20260419_ppt-Tag&s=AD1XQnnwVovtSzbm4_De6p0pQUei&ap=1",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/icon_184.png",
+      "num_guests": 2,
+      "rate_per_night": {
+        "lowest": "CN¥1,010",
+        "extracted_lowest": 1010,
+        "before_taxes_fees": "CN¥871",
+        "extracted_before_taxes_fees": 871
+      },
+      "total_rate": {
+        "lowest": "CN¥1,010",
+        "extracted_lowest": 1010,
+        "before_taxes_fees": "CN¥871",
+        "extracted_before_taxes_fees": 871
+      }
+    }
+  ],
+  "typical_price_range": {
+    "extracted_lowest": 336,
+    "extracted_highest": 252
+  },
+  "nearby_places": [
+    {
+      "category": "Point of interest",
+      "name": "Chengdu Research Base of Giant Panda Breeding",
+      "link": "https://www.google.com/search?q=Chengdu+Research+Base+of+Giant+Panda+Breeding&stick=H4sIAAAAAAAAAONgFmJQ4tLP1TcwMS5Mik_WUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgBOGN8OMwAAAA#fpstate=trskp&trifp=kpq%253DChengdu%252BResearch%252BBase%252Bof%252BGiant%252BPanda%252BBreeding%2526skpm%253D/m/043qb_c%2526t%253Dd",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS40yVTpI7tO8e4SAz9eUGKIds7NEbHCYXQp8m5EmCyHtElGqsZ",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "29 min"
+        }
+      ],
+      "rating": 4.6,
+      "reviews": 2761,
+      "description": "Giant Panda conservation facility allowing visitors to observe pandas & other endangered animals.",
+      "gps_coordinates": {
+        "latitude": 30.732968999999997,
+        "longitude": 104.14581
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "锦里",
+      "link": "https://www.google.com/search?q=%E9%94%A6%E9%87%8C&stick=H4sIAAAAAAAAAONgFmJQ4tLP1TfIyLMstjDTUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgB-bgd4MwAAAA#fpstate=trskp&trifp=kpq%253D%2525E9%252594%2525A6%2525E9%252587%25258C%2526skpm%253D/m/0hn9s86%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweoK0FrXLnHl1BFmVcLV01d5e4WL-rXtkZ4VmXlFN3gmyFXokRa6w4-_PhuO3MRCnDxkLqCrSpF2Ha_BUToX5FKhWIXcDoRJZo3FU2dPeerqSr0y4Fqh25noVYjDPxLGNiB33Bn-=w179-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "8 min"
+        }
+      ],
+      "rating": 4.4,
+      "reviews": 636,
+      "description": "Picturesque, old-world pedestrian street lined with stalls for traditional crafts & snacks.",
+      "gps_coordinates": {
+        "latitude": 30.644859,
+        "longitude": 104.04997399999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "People's Park",
+      "link": "https://www.google.com/search?q=People's+Park&stick=H4sIAAAAAAAAAONgFmJQ4tbP1TcwNEgvSDMr0VLMTrbSz8lPTizJzM-DM6wSS0qKEpNBzGIAGyzdkjQAAAA#fpstate=trskp&trifp=kpq%253DPeople's%252BPark%2526skpm%253D/m/010gpf6t%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwerWB7gmtLUQmLQ4L8WEuvWu7YmWHpoi51NPIDzaCirecbqvGGo57L0PXfebeycWBATjpLPVN1ZpF_f668TSGLytQxZIdGw0x6Z7Fg9dOg_TtEthzfPLLl-PHiftuUvXBFl0BY1h=w160-h213-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "9 min"
+        }
+      ],
+      "rating": 4.5,
+      "reviews": 885,
+      "description": "Popular urban green space featuring a pond, a waterside cafe, 2 museums & verdant, shaded pathways.",
+      "gps_coordinates": {
+        "latitude": 30.657131999999997,
+        "longitude": 104.05724599999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Wenshu Yuan Monastery",
+      "link": "https://www.google.com/search?q=Wenshu+Yuan+Monastery&stick=H4sIAAAAAAAAAONgFmJQ4tZP1zc0NS1OSrPM1lLMTrbSz8lPTizJzM-DM6wSS0qKEpNBzGIAndas7TQAAAA#fpstate=trskp&trifp=kpq%253DWenshu%252BYuan%252BMonastery%2526skpm%253D/g/155sbf9k%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepW5qKRStSreoVN6VvZccmZF-vzS5rb0cNRViU1E9sqgMeijv9oIVSfUS58j4fmpJviHXKRZsHpwC4wK8ckWPuIMu4AvY0gRTimOBMZh8uiKZjOk6DAkX1e7AnXqRgDz6RloWV_=w160-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "15 min"
+        }
+      ],
+      "rating": 4.6,
+      "reviews": 662,
+      "description": "Active Buddhist monastery & temple with a serene garden, plus a teahouse serving vegetarian fare.",
+      "gps_coordinates": {
+        "latitude": 30.674771,
+        "longitude": 104.07194799999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "杜甫草堂",
+      "link": "https://www.google.com/search?q=%E6%9D%9C%E7%94%AB%E8%8D%89%E5%A0%82&stick=H4sIAAAAAAAAAONgFmJQ4tLP1TcwKjJKKcrWUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgCRpEvZMwAAAA#fpstate=trskp&trifp=kpq%253D%2525E6%25259D%25259C%2525E7%252594%2525AB%2525E8%25258D%252589%2525E5%2525A0%252582%2526skpm%253D/m/02r2drk%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweo9EJamaBh6cMrF0oiJQs7ePagWTWfDM3gDf5poWmf-iPMLe3-3r0Mv9-YXqbg2U7BGE1cGiENtbVFgWv2TtMpTDv406WyBwXKOC49ou6CT7dX7UjAE0lQGtnjz3EHjN--BR2Za8A=w160-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "15 min"
+        }
+      ],
+      "rating": 4.4,
+      "reviews": 508,
+      "description": "The 20-hectare park & museum honoring Du Fu contains a replica of his cottage & copies of his works.",
+      "gps_coordinates": {
+        "latitude": 30.659489999999998,
+        "longitude": 104.026538
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Kuan Alley and Zhai Alley",
+      "link": "https://www.google.com/search?q=Kuan+Alley+and+Zhai+Alley&stick=H4sIAAAAAAAAAONgFmJQ4tFP1zc0NM7KzigvL9RSzE620s_JT04syczPgzOsEktKihKTQcxiAFZOm2I1AAAA#fpstate=trskp&trifp=kpq%253DKuan%252BAlley%252Band%252BZhai%252BAlley%2526skpm%253D/g/113jkhwwq%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweol5LR4uSO8tPWZcZGCcqm2uyCrxk9JG7GLKJ6dGEKIkzh5pcYPPATvd5zfAHiiBwSoQRpWMvKnlXo_IzCmpV4muC11-QBVxhWMWR-_kyYGbZ-avny3iE-wTwVMMWHXiCxD-kA-=w160-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "14 min"
+        }
+      ],
+      "rating": 4.3,
+      "reviews": 1952,
+      "description": "Cultural hub on an ancient street, with souvenirs, local folk art & dining specialties.",
+      "gps_coordinates": {
+        "latitude": 30.663611099999997,
+        "longitude": 104.0525
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Anshun Bridge",
+      "link": "https://www.google.com/search?q=Anshun+Bridge&stick=H4sIAAAAAAAAAONgFmJQ4tLP1TcwzjCusMjQUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgCt4Y0cMwAAAA#fpstate=trskp&trifp=kpq%253DAnshun%252BBridge%2526skpm%253D/m/03h3x8h%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweoijtdUF3RiaHY1L9eMRq0lR3BnyhfMup_geL2JH9BJAHY59xuZuIWDieQoolaBO5cTw2vLz5yalXxl18EDWW1OejzMPh40V5mvpLd_VcqfXstKcZhdPFBXnqPVLEE-VCGrnCDb=w180-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "7 min"
+        }
+      ],
+      "rating": 4.5,
+      "reviews": 463,
+      "description": "A famous, scenic landmark, this covered bridge with an upscale restaurant is illuminated at night.",
+      "gps_coordinates": {
+        "latitude": 30.6420675,
+        "longitude": 104.0860563
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Chengdu Museum",
+      "link": "https://www.google.com/search?q=Chengdu+Museum&stick=H4sIAAAAAAAAAONgFmJQ4tVP1zc0TM8oMcwuqjTQUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgCB_YMeNgAAAA#fpstate=trskp&trifp=kpq%253DChengdu%252BMuseum%2526skpm%253D/g/11ght1kry0%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweobW2Dfaur6Vu7STpNsg5jHGZIM_crl2ODLJHJoTdpT6Rc70ms1KNOUPnqg-xPs3ybMJXYK0NXHHcRlPHnu7T5KUOtCzttTr8-XKTdvNVCBePgCzkWea3AE54q-oft2NMsDhzdE=w160-h213-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "15 min"
+        }
+      ],
+      "rating": 4.3,
+      "reviews": 112,
+      "gps_coordinates": {
+        "latitude": 30.663752,
+        "longitude": 104.044618
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Chengdu Wu Hou Shrine",
+      "link": "https://www.google.com/search?q=Chengdu+Wu+Hou+Shrine&stick=H4sIAAAAAAAAAONgFmJQ4tLP1TfIS0ovtkzXUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgANmsGQMwAAAA#fpstate=trskp&trifp=kpq%253DChengdu%252BWu%252BHou%252BShrine%2526skpm%253D/m/0nbgs9g%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweqC3Dai22uAzu0u_DN0JOE7_EvCvocBpezyM_xs3PsYgFLIKEBofh-0oENRHDVdBaevlaqBcDiULXDfFfagRoDdaMCS1gEb38IRvBsEh_I63QmsYpAoy10vZuNtV2UEufZIUBMf=w160-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "11 min"
+        }
+      ],
+      "rating": 4.5,
+      "reviews": 988,
+      "description": "Temple dedicated to a prominent Three Kingdoms–era figure, with relics in a tranquil setting.",
+      "gps_coordinates": {
+        "latitude": 30.645802,
+        "longitude": 104.04942899999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Qingyang Palace （West Gate）",
+      "link": "https://www.google.com/search?q=Qingyang+Palace+%EF%BC%88West+Gate%EF%BC%89&stick=H4sIAAAAAAAAAONgFmJQ4tZP1zc0MigvSi7I0VLMTrbSz8lPTizJzM-DM6wSS0qKEpNBzGIA75sgpDQAAAA#fpstate=trskp&trifp=kpq%253DQingyang%252BPalace%252B%2525EF%2525BC%252588West%252BGate%2525EF%2525BC%252589%2526skpm%253D/g/120wrcpl%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweqwq4q3kGuKIpEcXcHJivaxTNmeBI-83pn0CABSq9vYu_zr0JCnKfJHBS35doo-v-mFfpFjstOIh5Do7-YBIQyCycxj9IlV-2BzeIdZhs9X3_xg4xNrPKET8R7JGfP-YH-eXWnJq4bA9Ww=w160-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "12 min"
+        }
+      ],
+      "rating": 4.3,
+      "reviews": 188,
+      "description": "Showy Taoist palace with a large pavilion & artifacts, known for 2 black, bronze goat statues.",
+      "gps_coordinates": {
+        "latitude": 30.660051,
+        "longitude": 104.04105299999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Wide & Narrow Alley",
+      "link": "https://www.google.com/search?q=Wide+%26+Narrow+Alley&stick=H4sIAAAAAAAAAONgFmJQ4tVP1zc0zLMoSssoK8nWUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgBxwP1ZNgAAAA#fpstate=trskp&trifp=kpq%253DWide%252B%252526%252BNarrow%252BAlley%2526skpm%253D/g/11n8rfhvtk%2526t%253Dd",
+      "thumbnail": "http://t1.gstatic.com/images?q=tbn:ANd9GcRTUc4ZTs-VdOpTebjqYJAtFOO-HWLr6PfYdcVB1v8fG_rkMq7ccC29Tw",
+      "transportations": [
+        {
+          "type": "Walking",
+          "duration": "15 min"
+        }
+      ],
+      "gps_coordinates": {
+        "latitude": 30.650268699999998,
+        "longitude": 104.075496
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Sichuan Museum",
+      "link": "https://www.google.com/search?q=Sichuan+Museum&stick=H4sIAAAAAAAAAONgFmJQ4tZP1zc0NS2qSC820FLMTrbSz8lPTizJzM-DM6wSS0qKEpNBzGIAPYpO6zQAAAA#fpstate=trskp&trifp=kpq%253DSichuan%252BMuseum%2526skpm%253D/g/155rxgs0%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweqjEvq4-ZaX20z_MtVrlpa7fZM3BUGx6ODmI3dT-RUMkofb1CAqcJ-aDlsdlw6uSnsUYvPBySxVPSrUenABxUjRF0mTwgVpeqKZ1I3Qu0dQ8hpDuJQi1e1ZRn6eTjt_gGwBUxC2Ig=w160-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "14 min"
+        }
+      ],
+      "rating": 4.2,
+      "reviews": 178,
+      "description": "Large museum showcasing ancient pottery, Buddhist art & changing international exhibits.",
+      "gps_coordinates": {
+        "latitude": 30.660525999999997,
+        "longitude": 104.033738
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Tianfu Square",
+      "link": "https://www.google.com/search?q=Tianfu+Square&stick=H4sIAAAAAAAAAONgFmJQ4tZP1zc0NS1MK6gs0VLMTrbSz8lPTizJzM-DM6wSS0qKEpNBzGIAuquyOTQAAAA#fpstate=trskp&trifp=kpq%253DTianfu%252BSquare%2526skpm%253D/g/155qfpyt%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwer9mZCdlu8So84lVEzlr0SYibprhMfzBFPVMC2YUjyUoKkDPy1El5KtFUj_FOzfivuM78MC9rpSr9wBK368DIsS3466qxDQYRhR3BMgD--gFznNQcKpw0DOXoikrsaas0os5svvnA=w177-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "9 min"
+        }
+      ],
+      "rating": 4.4,
+      "reviews": 205,
+      "gps_coordinates": {
+        "latitude": 30.657422999999998,
+        "longitude": 104.065844
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Chengdu Zoo",
+      "link": "https://www.google.com/search?q=Chengdu+Zoo&stick=H4sIAAAAAAAAAONgFmJQ4tVP1zc0TCqpsCwwNU3XUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgAOVFQXNgAAAA#fpstate=trskp&trifp=kpq%253DChengdu%252BZoo%2526skpm%253D/g/11btx9p55g%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweotxUgBoKvGxO0OUKzW1n-9HuQmM_RKKoUPsEyHtQmkrcENwipxNYtH6j71BUqazIzPXJpNGzMjd1jGhz3U2O_GOQirY0UiCLC8KU16OyNTsFhymzqn95IRTMPbZNA0twamltQbvA=w160-h213-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "21 min"
+        }
+      ],
+      "rating": 4.2,
+      "reviews": 195,
+      "description": "This large zoo is home to a variety of animals, including giant pandas, tigers & giraffes.",
+      "gps_coordinates": {
+        "latitude": 30.711527,
+        "longitude": 104.105041
+      }
+    },
+    {
+      "category": "Airport",
+      "name": "Chengdu Tianfu International",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "1 hr 23 min"
+        }
+      ],
+      "gps_coordinates": {
+        "latitude": 30.2908333,
+        "longitude": 104.44361099999999
+      }
+    },
+    {
+      "category": "Airport",
+      "name": "Chengdu Shuangliu International Airport",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "34 min"
+        }
+      ],
+      "gps_coordinates": {
+        "latitude": 30.5786111,
+        "longitude": 103.947222
+      }
+    }
+  ],
+  "hotel_class": "5-star hotel",
+  "extracted_hotel_class": 5,
+  "images": [
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhGNrqTSJUI9FYqeQ0AXDuf7FW2vnJd-MedA8Dn5nG_V3hPBuPo1akg44ZPxWFDEfgoHznr8yadnPzpsiQ-CXL5ILzV5ANNXYkkoIukJ6OF7Pgdz4lw0pUsP8I3L3aAhfe11fiMPt4nm89VL-XiUZ6VPcTpuBcjKWHKzNX6_FV64KhzGYYzZkPOv=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/09/f4/8d/78/wanda-reign-chengdu.jpg?w=1200&h=1100&s=1"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweqrrI75UGMTbTHXTlq4s3cIL9-8aMXReX1BB09GfRMxfa0Ib-Zk7orge_hz68oxiyRSIMnV2MY5_T7OgvTH9OTRQdpiCsX_WTRm5ztp5WLNWUATDNTghY1zO_iwbF42SzUvzLHOi0ZlmKMc=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweqrrI75UGMTbTHXTlq4s3cIL9-8aMXReX1BB09GfRMxfa0Ib-Zk7orge_hz68oxiyRSIMnV2MY5_T7OgvTH9OTRQdpiCsX_WTRm5ztp5WLNWUATDNTghY1zO_iwbF42SzUvzLHOi0ZlmKMc=s10000"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweptGMSn4UMvsVFMPqkeBLgTK8-IoTRPU_zcNmqlAKtbzkISSAmQEvKzznnBUhsrAeSJw7xXlXF6x8NLbUq3Ygo7s0l3MNCm5rJC0OTm51mYyZlbZlUyPb8t5KRnkmZY9vpkCZS_RjFqG7-P=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweptGMSn4UMvsVFMPqkeBLgTK8-IoTRPU_zcNmqlAKtbzkISSAmQEvKzznnBUhsrAeSJw7xXlXF6x8NLbUq3Ygo7s0l3MNCm5rJC0OTm51mYyZlbZlUyPb8t5KRnkmZY9vpkCZS_RjFqG7-P=s10000"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhHk7IAZRk8I532JtHnAnh33M4L0Gwl61nGRRrCBKQu3pxaOBvWDG8NSiNPw88lDyP29pyn9hkEoSUgLWYv9mRFrOivaYUhc_kOspa5rVQlhREMfxozwP7ubm1ZU4JrL8BvlgXmdn5vWZGP2ozrhKprGbZSlrLFaYnoY6jZEmB453UJOBadErfhrmw=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://cdn.worldota.net/t/1024x768/content/0f/60/0f60f73d3232eede3f76894fb7d71c030b74e696.JPEG"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhFUx9pSDfR4ppLnLz4N6aL5ciZiv2kU6oG6EcuBmEf4WmQOuimK4nV52gQhKQV5bVXtI4fkk-UZozRguvTJmXjH176dxEsmi3nSMo_jFghh83o70bAW4y_5jrU8s5tu5IdycucyXRREGjp03oLKLjBTYyEW7G_AedgJZGFXId6ps6oRU1VzHEtt=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://cdn.worldota.net/t/1024x768/content/21/8b/218b1d57af698d64d0ba96980931e6f2b821e8e2.jpeg"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhE_a0898_lZAaQuWgYiokEsVwu-pnWSb8CeCy4llBu0DpjKRudq71m-38jB-GAby8BCufFP5o7axn4wrDLYJM1BHoE-AYkTxeFe9N0icpiW9uOsfm8v_2jf7rsRuq6tcZ-zKCIBFI7PlvZnMkQIP0ZNxgoSYI-6oOQ2x8jhXhs-mUyixLV3TCYq=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://cdn.worldota.net/t/1024x768/content/29/71/2971aa484cf10c721679b9d4e7bc19f0befcba62.jpeg"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhEDvlmvnJJVSqb4HT5MyMyO7EnMFp7YHO-XqFpgQIMEPLH_Aw9GT8a9cyte8BMRxtvRBy6k8VRxFlcuXQy-YCAFTHRe0US5hGUcOlIV4q9uVv4gSzKhYDl1A0glAiInr4GaO3EK3u0MdIoQkqY7RDQ_ParuRfqv7z4BIpD6h85UB03afdOvAeis=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://cdn.worldota.net/t/1024x768/content/c9/96/c9968e7380ef99dfdcc56466e58ad4e22360c225.jpeg"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhG-hgwYmMVOd_G40nhG6hmSbFG2eVxLtliMc1FSlo1u-bi_hHwOByQvmA_Il4JBE3R_LmI6SqVC4-WTJxojZZT4k0R-ez_a6TBi1zFY5JuW3BHMrplMMJfg-rTgX-ZRIcvVS2DQjamdYLgxPSyUckWMU-FUGHTTM_P0t9yF0e2gdMnvErW5tOs=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://cdn.worldota.net/t/1024x768/content/ef/41/ef416875a4b68ac250f25ee8bd031677def1c6da.jpeg"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhGwqYMbG7CSv0C30drswdFrCCkm9KPrYHUR84vTahs9Rh6oEgTjkrfkWLeOkK9bGr8gXgA4_N1uYZi-KzYwhyhbBPK-HsAcfDtU1moPKKl6W3rCwt-lBbKa7VcWXb2R_NnciRZbN-a-pQAaDbX6-N_mf7602fgKgcveZ8iFJaBPiWgsooheA8g=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://cdn.worldota.net/t/1024x768/content/92/be/92be2b037f3f26565386ff4737ae38fa22218660.JPEG"
+    }
+  ],
+  "overall_rating": 4.8,
+  "reviews": 9,
+  "ratings": [
+    {
+      "stars": 5,
+      "count": 7
+    },
+    {
+      "stars": 4,
+      "count": 2
+    },
+    {
+      "stars": 3,
+      "count": 0
+    },
+    {
+      "stars": 2,
+      "count": 0
+    },
+    {
+      "stars": 1,
+      "count": 0
+    }
+  ],
+  "location_rating": 4.2,
+  "amenities": [
+    "Wi-Fi",
+    "Restaurant",
+    "Bar",
+    "Room service",
+    "Breakfast",
+    "Breakfast buffet",
+    "Front desk",
+    "Full-service laundry",
+    "Pool",
+    "Kid-friendly",
+    "Fitness center",
+    "Parking",
+    "Airport shuttle",
+    "Accessible",
+    "Business center",
+    "Air conditioning"
+  ],
+  "excluded_amenities": [
+    "Pet-friendly"
+  ],
+  "amenities_detailed": {
+    "groups": [
+      {
+        "title": "Internet",
+        "list": [
+          {
+            "title": "Wi-Fi",
+            "label": "free",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Food & drink",
+        "list": [
+          {
+            "title": "Restaurant",
+            "available": true
+          },
+          {
+            "title": "Bar",
+            "available": true
+          },
+          {
+            "title": "Room service",
+            "available": true
+          },
+          {
+            "title": "Breakfast",
+            "label": "extra charge",
+            "available": true
+          },
+          {
+            "title": "Breakfast buffet",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Services",
+        "list": [
+          {
+            "title": "Front desk",
+            "label": "24 hour",
+            "available": true
+          },
+          {
+            "title": "Full-service laundry",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Pools",
+        "list": [
+          {
+            "title": "Pool",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Children",
+        "list": [
+          {
+            "title": "Kid-friendly",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Wellness",
+        "list": [
+          {
+            "title": "Fitness center",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Parking & transportation",
+        "list": [
+          {
+            "title": "Parking",
+            "label": "free",
+            "available": true
+          },
+          {
+            "title": "Airport shuttle",
+            "label": "extra charge",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Accessibility",
+        "list": [
+          {
+            "title": "Accessible",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Business & events",
+        "list": [
+          {
+            "title": "Business center",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Pets",
+        "list": [
+          {
+            "title": "Pet-friendly",
+            "available": false
+          }
+        ]
+      },
+      {
+        "title": "Rooms",
+        "list": [
+          {
+            "title": "Air conditioning",
+            "available": true
+          }
+        ]
+      }
+    ],
+    "popular": [
+      {
+        "title": "Pool",
+        "available": true
+      },
+      {
+        "title": "Parking",
+        "label": "free",
+        "available": true
+      },
+      {
+        "title": "Fitness center",
+        "available": true
+      },
+      {
+        "title": "Wi-Fi",
+        "label": "free",
+        "available": true
+      }
+    ]
+  },
+  "other_reviews": [
+    {
+      "source": "Tripadvisor",
+      "source_icon": "https://www.gstatic.com/travel-hotels/branding/icon_100532569.png",
+      "source_rating": {
+        "score": 5,
+        "max_score": 5
+      },
+      "reviews": 6200,
+      "user_review": {
+        "username": "wanderlust0791",
+        "date": "7 months ago",
+        "rating": {
+          "score": 3,
+          "max_score": 5
+        },
+        "comment": "If I were to rate based on the price I paid, what impressed me most was how grand everything felt — from the amenities to the facilities. I especially loved the massage chair, the spacious bathtub, and the L’Occitane toiletries. Everything in the room felt thoughtfully designed.||Breakfast was great, with plenty of selections, and the hotel’s location is convenient — just a short 3-minute walk to a 7-Eleven, and close to several shopping centers.||However, in terms of service, I feel there’s room for improvement if the hotel aims to meet Forbes-recommended standards. The interactions felt robotic, lacking warmth and personal touch. Check-in and check-out processes were slow. During check-in, for example, the staff member (Dylan) took my passport to the back office without explanation after scanning it at the counter. The whole process felt unclear and impersonal. When I tried to ask questions, he simply shut me off — perhaps due to a language barrier, but it still left an uncomfortable impression.||The check-out experience was similar. I was left waiting without explanation until I asked what was happening, only to be told everything was settled and I could leave — with no “thank you” or farewell. I shared my unhappiness with the manager before leaving.||On the positive side, the breakfast team and concierge staff were warm, friendly, and helpful, which I truly appreciated.||Overall, it’s a solid 6/10 for me — worth experiencing once for the facilities, but I’m unlikely to return.",
+        "link": "https://www.tripadvisor.com/Hotel_Review-g297463-d8782632-r1023794926?m=68573&staydates=2026_04_19_2026_04_20&uguests=1_2_0&supdv=desktop&supuc=US&supul=en"
+      },
+      "source_number": 100532569,
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkI7ayTl5-b19pkGg0vZy8xMWNtMW15a2c4EAE&source_number=100532569"
+    }
+  ],
+  "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkI7ayTl5-b19pkGg0vZy8xMWNtMW15a2c4EAE",
+  "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkI7ayTl5-b19pkGg0vZy8xMWNtMW15a2c4EAE"
+}

@@ -1,0 +1,2943 @@
+{
+  "count": 10000,
+  "per_page": 30,
+  "current_page": 4,
+  "total_pages": 334,
+  "next": "https://tripadvisor-scraper-api.omkar.cloud/restaurants/list?query=294212&page=5&establishment_types=restaurants&locale=en-US",
+  "previous": "https://tripadvisor-scraper-api.omkar.cloud/restaurants/list?query=294212&page=3&establishment_types=restaurants&locale=en-US",
+  "results": [
+    {
+      "tripadvisor_entity_id": 4703496,
+      "name": "Bianyifang Roast Duck (QianMen Xian YuKou)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d4703496-Reviews-Bianyifang_Roast_Duck_QianMen_Xian_YuKou-Beijing.html",
+      "rating": 4.2,
+      "reviews": 76,
+      "phone": "+86 10 6713 2535",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/daodao/photo-o/05/3e/89/1a/caption.jpg",
+      "award": null,
+      "address": {
+        "address": "QianMen DaJie DongCe Xian YuKou 65Hao 71Hao, Beijing China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 39.896496,
+        "longitude": 116.400764
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "Chinese",
+        "Asian",
+        "Beijing Specialties"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Eating here is an experience in itself. The duck was delicious, serving was a...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d4703496-r645435866-Bianyifang_Roast_Duck_QianMen_Xian_YuKou-Beijing.html"
+        },
+        {
+          "snippet_text": "A must visit for Peking ￹Duck￻ if you're...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d4703496-r1049140785-Bianyifang_Roast_Duck_QianMen_Xian_YuKou-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 2077523,
+      "name": "Quan Xing Ju Restaurant",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d2077523-Reviews-Quan_Xing_Ju_Restaurant-Beijing.html",
+      "rating": 4.3,
+      "reviews": 86,
+      "phone": "+86 10 5166 3328",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/8c/25/14/photo2jpg.jpg",
+      "award": null,
+      "address": {
+        "address": "Opposite Hong Qiao Market (North Entrance), Beijing China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": ""
+      },
+      "coordinates": {
+        "latitude": 39.88696,
+        "longitude": 116.42017
+      },
+      "price_range": "$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "Chinese",
+        "Asian"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Small quaint lunch spot near the pearl market. Cash only. Excellent food and...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d2077523-r646913721-Quan_Xing_Ju_Restaurant-Beijing.html"
+        },
+        {
+          "snippet_text": "... visiting the pear market in ￹Beijing￻.",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d2077523-r934554482-Quan_Xing_Ju_Restaurant-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 8587707,
+      "name": "Zhang Mama Restaurant (Jiaodaokou)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d8587707-Reviews-Zhang_Mama_Restaurant_Jiaodaokou-Beijing.html",
+      "rating": 4.5,
+      "reviews": 33,
+      "phone": null,
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/38/b4/fc/zhang-mama-restaurant.jpg",
+      "award": null,
+      "address": {
+        "address": "No.76 Jiaodaokou South Street, Dongcheng District, Beijing China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 39.93837,
+        "longitude": 116.40869
+      },
+      "price_range": "$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "Chinese",
+        "Asian",
+        "Szechuan"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Food is authentic Sichuan, nice and spicy. Start with the chuan'r , pick your...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d8587707-r691291493-Zhang_Mama_Restaurant_Jiaodaokou-Beijing.html"
+        },
+        {
+          "snippet_text": "Authentic Sichuan fare in ￹Beijing￻ hutongs.",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d8587707-r904257335-Zhang_Mama_Restaurant_Jiaodaokou-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 3352603,
+      "name": "Huda Restaurant (Guijie)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d3352603-Reviews-Huda_Restaurant_Guijie-Beijing.html",
+      "rating": 4.4,
+      "reviews": 38,
+      "phone": "+86 10 6400 3511",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/19/ed/f8/74/it-is-so-lit-up-that.jpg",
+      "award": null,
+      "address": {
+        "address": "No.233 Dongzhimen Inner Street, Dongcheng District, Beijing China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 39.94122,
+        "longitude": 116.41936
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "Chinese",
+        "Asian",
+        "Szechuan"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "If you can't take spicy stuff, try the garlic flavoured ones. The BBQ spicy...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d3352603-r687493429-Huda_Restaurant_Guijie-Beijing.html"
+        },
+        {
+          "snippet_text": "Very Good Reputation",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d3352603-r723882823-Huda_Restaurant_Guijie-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 2632899,
+      "name": "Paddy O Sheas",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d2632899-Reviews-Paddy_O_Sheas-Beijing.html",
+      "rating": 4.2,
+      "reviews": 78,
+      "phone": "+86 10 6415 6389",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0d/41/16/8a/beijing-s-biggest-st.jpg",
+      "award": null,
+      "address": {
+        "address": "No. 28 Dongzhimenwai Dajie, Beijing China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": ""
+      },
+      "coordinates": {
+        "latitude": 39.940983,
+        "longitude": 116.4466
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "02:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "02:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "02:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "02:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "02:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "02:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "02:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Indian",
+        "Irish",
+        "Bar",
+        "Pub"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "What a great find in Beijing! Large pub with TVs everywhere. Great place to...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d2632899-r714079632-Paddy_O_Sheas-Beijing.html"
+        },
+        {
+          "snippet_text": "Great place",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d2632899-r980345583-Paddy_O_Sheas-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 3512361,
+      "name": "Miyabi - Sheraton Grand Beijing Dongcheng Hotel",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d3512361-Reviews-Miyabi_Sheraton_Grand_Beijing_Dongcheng_Hotel-Beijing.html",
+      "rating": 4.7,
+      "reviews": 89,
+      "phone": "+86 10 5798 8993",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0e/c1/cb/54/caption.jpg",
+      "award": null,
+      "address": {
+        "address": "36 North Third Ring Road East, Dongcheng District Sheraton Grand Beijing Dongcheng Hotel, Beijing 100013 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "100013"
+      },
+      "coordinates": {
+        "latitude": 39.966854,
+        "longitude": 116.408714
+      },
+      "price_range": "$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:30"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Japanese"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": ".... Overall good but not great. Very convenient if you’re at this hotel so...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d3512361-r543779825-Miyabi_Sheraton_Grand_Beijing_Dongcheng_Hotel-Beijing.html"
+        },
+        {
+          "snippet_text": "Nice restaurant - table. are not close to each other",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d3512361-r570638726-Miyabi_Sheraton_Grand_Beijing_Dongcheng_Hotel-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 9582459,
+      "name": "Brasserie 1893 (Waldorf Astoria Beijing)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d9582459-Reviews-Brasserie_1893_Waldorf_Astoria_Beijing-Beijing.html",
+      "rating": 4.7,
+      "reviews": 157,
+      "phone": "+86 10 8520 8989",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/09/cf/d9/de/brasserie-1893.jpg",
+      "award": null,
+      "address": {
+        "address": "1/F, Waldorf Astoria Beijing, No.5-15 Jinyu Hutong, Dongcheng District, Beijing 100006 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "100006"
+      },
+      "coordinates": {
+        "latitude": 39.91562,
+        "longitude": 116.41411
+      },
+      "price_range": "$$$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "12:00",
+              "close": "14:30"
+            },
+            {
+              "open": "18:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "12:00",
+              "close": "14:30"
+            },
+            {
+              "open": "18:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "12:00",
+              "close": "14:30"
+            },
+            {
+              "open": "18:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "12:00",
+              "close": "14:30"
+            },
+            {
+              "open": "18:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "12:00",
+              "close": "15:00"
+            },
+            {
+              "open": "18:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "12:00",
+              "close": "15:00"
+            },
+            {
+              "open": "18:00",
+              "close": "22:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "French",
+        "European"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Cathy, manager of Brasserie was very professional, kind and has absolute...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d9582459-r693932083-Brasserie_1893_Waldorf_Astoria_Beijing-Beijing.html"
+        },
+        {
+          "snippet_text": "Exceptional food, chef and service",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d9582459-r945767781-Brasserie_1893_Waldorf_Astoria_Beijing-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 12881002,
+      "name": "Exchange All Day Dinning Restaurant",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d12881002-Reviews-Exchange_All_Day_Dinning_Restaurant-Beijing.html",
+      "rating": 4.9,
+      "reviews": 98,
+      "phone": "+86 10 6623 9896",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/10/a4/8d/70/caption.jpg",
+      "award": null,
+      "address": {
+        "address": "No.2 Huayuan Street, Xicheng District Pan Pacific Beijing, Beijing 100032 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "100032"
+      },
+      "coordinates": {
+        "latitude": 39.91125,
+        "longitude": 116.371704
+      },
+      "price_range": "$$$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "06:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "06:30",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "06:30",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "06:30",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "06:30",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "06:30",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "06:30",
+              "close": "22:30"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "American",
+        "Asian"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "I enjoyeat themand hotpot alsovery nice here. Servicefrom Emma is very good.and...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d12881002-r629815643-Exchange_All_Day_Dinning_Restaurant-Beijing.html"
+        },
+        {
+          "snippet_text": "sweet time",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d12881002-r655111897-Exchange_All_Day_Dinning_Restaurant-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 2484874,
+      "name": "Beijing Najia Xiaojiuguan (JiuXian Qiao)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d2484874-Reviews-Beijing_Najia_Xiaojiuguan_JiuXian_Qiao-Beijing.html",
+      "rating": 4.4,
+      "reviews": 67,
+      "phone": "+86 10 5978 9333",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/05/a9/47/9e/na-jjia-xiao-guan.jpg",
+      "award": null,
+      "address": {
+        "address": "No.2 Jiuxianqiao North Road, Chaoyang District, Beijing 100028 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "100028"
+      },
+      "coordinates": {
+        "latitude": 39.987537,
+        "longitude": 116.49362
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "21:30"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Chinese",
+        "Asian",
+        "Imperial Chinese"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Unique dishes - Manchu imperial cuisine. Terrific ambience. Great location just...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d2484874-r740190350-Beijing_Najia_Xiaojiuguan_JiuXian_Qiao-Beijing.html"
+        },
+        {
+          "snippet_text": "Nice!",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d2484874-r632089721-Beijing_Najia_Xiaojiuguan_JiuXian_Qiao-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 4689734,
+      "name": "Ju BaoYuan (NiuJie XiLi)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d4689734-Reviews-Ju_BaoYuan_NiuJie_XiLi-Beijing.html",
+      "rating": 4.3,
+      "reviews": 24,
+      "phone": "+86 10 8354 5602",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/3d/6c/f0/photo3jpg.jpg",
+      "award": null,
+      "address": {
+        "address": "XiChengQu NiuJie XiLi ShangYe 1Hao Lou 5-2 Hao, Beijing China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 39.888145,
+        "longitude": 116.369484
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "Chinese",
+        "Xinjiang"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "The price of the meal is reasonable and affordable. If I will visit Beijing...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d4689734-r647063911-Ju_BaoYuan_NiuJie_XiLi-Beijing.html"
+        },
+        {
+          "snippet_text": "Typical Beijing Halal hotpot",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d4689734-r183882320-Ju_BaoYuan_NiuJie_XiLi-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 19718077,
+      "name": "Turkish Feast Xinyuanli",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d19718077-Reviews-Turkish_Feast_Xinyuanli-Beijing.html",
+      "rating": 4.8,
+      "reviews": 14,
+      "phone": "+86 10 6468 8321",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/aa/66/48/caption.jpg",
+      "award": null,
+      "address": {
+        "address": "20 Xinyuanli Xi Road, Chaoyang District 115, 1/F, Shang, Beijing China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": null,
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Mediterranean",
+        "Turkish",
+        "Healthy",
+        "Middle Eastern"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "￹Best￻ Halal Turkish Food in Beijing",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d19718077-r993821164-Turkish_Feast_Xinyuanli-Beijing.html"
+        },
+        {
+          "snippet_text": "Fantastic company, very good service...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d19718077-r773796704-Turkish_Feast_Xinyuanli-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 15335072,
+      "name": "San Wu Tang",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d15335072-Reviews-San_Wu_Tang-Beijing.html",
+      "rating": 4.9,
+      "reviews": 103,
+      "phone": "+86 10 8647 1035",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/28/2b/32/c8/caption.jpg",
+      "award": null,
+      "address": {
+        "address": "No.1 Jianguomen Wai Street, Chaoyang District 2/F, Hotel Jen Beijing, Beijing 100004 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "100004"
+      },
+      "coordinates": {
+        "latitude": 39.913174,
+        "longitude": 116.461006
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "06:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "06:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "06:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "06:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "06:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "06:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "06:00",
+              "close": "22:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Chinese",
+        "Asian"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Well well well",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d15335072-r691098724-San_Wu_Tang-Beijing.html"
+        },
+        {
+          "snippet_text": "3/5 indeed",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d15335072-r878459158-San_Wu_Tang-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 1054452,
+      "name": "Morel's Restaurant & Cafe",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d1054452-Reviews-Morel_s_Restaurant_Cafe-Beijing.html",
+      "rating": 4.7,
+      "reviews": 355,
+      "phone": "+86 139 0138 0114",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/12/70/1d/9a/photo3jpg.jpg",
+      "award": null,
+      "address": {
+        "address": "ChaoYang District GongTi North Road 5 Building 1 Unit, Beijing China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": ""
+      },
+      "coordinates": {
+        "latitude": 39.93379,
+        "longitude": 116.443016
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "23:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Belgian",
+        "European"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "... prices and quality, try the ￹pepper steak￻ ore the steak tartar, you will n...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d1054452-r1017747454-Morel_s_Restaurant_Cafe-Beijing.html"
+        },
+        {
+          "snippet_text": "Go meet a living legend and try his food...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d1054452-r755329168-Morel_s_Restaurant_Cafe-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 7612876,
+      "name": "Great Leap Brewing #45 Brewpub",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d7612876-Reviews-Great_Leap_Brewing_45_Brewpub-Beijing.html",
+      "rating": 4.3,
+      "reviews": 129,
+      "phone": "+86 59476984",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/07/42/e3/7e/vip-area.jpg",
+      "award": null,
+      "address": {
+        "address": "45/F, Xinyuan Street, Chaoyang District, Beijing China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 39.949947,
+        "longitude": 116.45496
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "02:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "02:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "01:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "American",
+        "Brew Pub",
+        "Bar",
+        "Pizza",
+        "Pub"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Very good beer, very good pizza, very good atmosphere, very good service, what...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d7612876-r716992384-Great_Leap_Brewing_45_Brewpub-Beijing.html"
+        },
+        {
+          "snippet_text": "Good beer atmosphere",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d7612876-r627379034-Great_Leap_Brewing_45_Brewpub-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 1203783,
+      "name": "Crescent Moon",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d1203783-Reviews-Crescent_Moon-Beijing.html",
+      "rating": 4,
+      "reviews": 112,
+      "phone": "+86 10 6400 5281",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0a/f4/26/e3/photo1jpg.jpg",
+      "award": null,
+      "address": {
+        "address": "No.16 Dongsi 6th Alley, Dongcheng, Beijing 100007 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "100007"
+      },
+      "coordinates": {
+        "latitude": 39.930134,
+        "longitude": 116.42322
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "23:30"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "23:30"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "23:30"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "23:30"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "23:30"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "23:30"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "23:30"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Chinese",
+        "Asian",
+        "Xinjiang"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "We also had minced lamb in a baked and grilled pastry shell - very tasty and...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d1203783-r718526506-Crescent_Moon-Beijing.html"
+        },
+        {
+          "snippet_text": "Authentic Uighur Cuisine",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d1203783-r676472369-Crescent_Moon-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 813735,
+      "name": "Saveurs de Coree",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d813735-Reviews-Saveurs_de_Coree-Beijing.html",
+      "rating": 4.7,
+      "reviews": 85,
+      "phone": "+86 10 5741 5753",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/15/76/36/11/no-msg-fresh-ingredients.jpg",
+      "award": null,
+      "address": {
+        "address": "2/F, 22 Dongzhimen North Alley, Dongcheng District Dongcheng Dist, Beijing 100007 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "100007"
+      },
+      "coordinates": {
+        "latitude": 39.943176,
+        "longitude": 116.425964
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "18:00",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "18:00",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "18:00",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "18:00",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "18:00",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "18:00",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "18:00",
+              "close": "22:30"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Asian",
+        "Korean"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Authentic and yummy Korean food (and drinks!), nice atmosphere, and wonderful...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d813735-r757697940-Saveurs_de_Coree-Beijing.html"
+        },
+        {
+          "snippet_text": "Good place for some Korean food",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d813735-r1046311304-Saveurs_de_Coree-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 15556055,
+      "name": "Café Zi",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d15556055-Reviews-Cafe_Zi-Beijing.html",
+      "rating": 4.7,
+      "reviews": 34,
+      "phone": "+86 10 8509 8820",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/17/a5/61/1d/cafe-zi.jpg",
+      "award": null,
+      "address": {
+        "address": "No.269 Wangfujing Street 5F, Beijing 100006 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "100006"
+      },
+      "coordinates": {
+        "latitude": 39.912277,
+        "longitude": 116.40956
+      },
+      "price_range": "$$$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "06:30",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "06:30",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "06:30",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "06:30",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "06:30",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "06:30",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "06:30",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Chinese",
+        "Japanese",
+        "Asian",
+        "Thai"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "During our stay at the Mandarin Oriental, we had breakfast twice at Cafe Zi...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d15556055-r732371708-Cafe_Zi-Beijing.html"
+        },
+        {
+          "snippet_text": "3xGREAT",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d15556055-r970137096-Cafe_Zi-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 2339289,
+      "name": "Home Plate (Sanyuanqiao)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d2339289-Reviews-Home_Plate_Sanyuanqiao-Beijing.html",
+      "rating": 4.3,
+      "reviews": 127,
+      "phone": "+86 10 5128 5584",
+      "menu_link": "http://homeplatebbq.com/rsite/wp-content/uploads/2018/10/Food-Menu-Sanlitun-Beijing.pdf",
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/21/bd/a2/a8/caption.jpg",
+      "award": null,
+      "address": {
+        "address": "Courtyard 35, Xiaoyun Road, Chaoyang District, Beijing China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": ""
+      },
+      "coordinates": {
+        "latitude": 39.95755,
+        "longitude": 116.46081
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "American",
+        "Bar",
+        "Barbecue"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "This was my third trip to Home Plate but my first time at the Sanyuanqiao...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d2339289-r682575319-Home_Plate_Sanyuanqiao-Beijing.html"
+        },
+        {
+          "snippet_text": "Good BBQ Food and Drinks in Beijing",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d2339289-r823431114-Home_Plate_Sanyuanqiao-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 3195499,
+      "name": "1949 The Hidden City",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d3195499-Reviews-1949_The_Hidden_City-Beijing.html",
+      "rating": 4.4,
+      "reviews": 95,
+      "phone": "+86 10 6521 2221",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/daodao/photo-o/03/4a/92/c0/caption.jpg",
+      "award": null,
+      "address": {
+        "address": "98 Jin Bao St., Beijing 100001 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "100001"
+      },
+      "coordinates": {
+        "latitude": 39.91462,
+        "longitude": 116.4209
+      },
+      "price_range": "$$$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "Chinese",
+        "Asian",
+        "Imperial Chinese"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "￹Duck￻, duck and more ￹duck￻!",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d3195499-r922381663-1949_The_Hidden_City-Beijing.html"
+        },
+        {
+          "snippet_text": "The duck itself is delicious though the...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d3195499-r629739703-1949_The_Hidden_City-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 1603601,
+      "name": "Prego",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d1603601-Reviews-Prego-Beijing.html",
+      "rating": 4.6,
+      "reviews": 135,
+      "phone": "+86 10 6629 7815",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/cb/79/b3/prego.jpg",
+      "award": null,
+      "address": {
+        "address": "9B Financial Street, Xicheng District Lobby level, The Westin Beijing Financial Street, Beijing 100140 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "100140"
+      },
+      "coordinates": {
+        "latitude": 39.91743,
+        "longitude": 116.3595
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "21:30"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Italian",
+        "Pizza",
+        "Mediterranean",
+        "European",
+        "Contemporary",
+        "Healthy"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Chef Eugenio took us on a journey of Italian craftsmanship. From the starter...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d1603601-r777467275-Prego-Beijing.html"
+        },
+        {
+          "snippet_text": "Authentic Italian restaurant with an Italian chef",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d1603601-r633863297-Prego-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 1052819,
+      "name": "Bianyi Fang Roast Duck Restaurant (Hademen)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d1052819-Reviews-Bianyi_Fang_Roast_Duck_Restaurant_Hademen-Beijing.html",
+      "rating": 4.1,
+      "reviews": 41,
+      "phone": "+86 10 6711 2244",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0d/a2/d0/fa/dsc-0156-largejpg.jpg",
+      "award": null,
+      "address": {
+        "address": "4/F, Bianyifang Mansion, No.16 Chongwenmen Wai Street, Dongcheng District, Beijing China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": ""
+      },
+      "coordinates": {
+        "latitude": 39.888573,
+        "longitude": 116.41929
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "Chinese",
+        "Asian",
+        "Beijing Specialties"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "The duck skin melts in your mouth. The duck soup boiled from the bones of the...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d1052819-r437675502-Bianyi_Fang_Roast_Duck_Restaurant_Hademen-Beijing.html"
+        },
+        {
+          "snippet_text": "Delicious, Affordable Duck",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d1052819-r529498701-Bianyi_Fang_Roast_Duck_Restaurant_Hademen-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 968176,
+      "name": "Cafe Zarah",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d968176-Reviews-Cafe_Zarah-Beijing.html",
+      "rating": 4.2,
+      "reviews": 121,
+      "phone": "+86 10 8403 9807",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/12/86/4a/18/zarah-s-front-space.jpg",
+      "award": null,
+      "address": {
+        "address": "Gulou Dongdajie 46 Dongcheng, Beijing 100009 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "100009"
+      },
+      "coordinates": {
+        "latitude": 39.94068,
+        "longitude": 116.40627
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "00:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "00:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "00:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "00:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "00:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "00:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "00:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "International",
+        "Healthy"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "A good place to take a seat and enjoy the nice, quite, open environment with a...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d968176-r773875508-Cafe_Zarah-Beijing.html"
+        },
+        {
+          "snippet_text": "Great little spot in the Hutongs",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d968176-r757379067-Cafe_Zarah-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 1193046,
+      "name": "Haidilao Hot Pot(Mudanyuan)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d1193046-Reviews-Haidilao_Hot_Pot_Mudanyuan-Beijing.html",
+      "rating": 4.5,
+      "reviews": 260,
+      "phone": "+86 10 6203 3112",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/09/41/27/c8/photo0jpg.jpg",
+      "award": null,
+      "address": {
+        "address": "No.2 Huayuan East Road, Haidian District, Beijing China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": ""
+      },
+      "coordinates": null,
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "Chinese",
+        "Asian"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Had lunch at Haidilao and it was indeed a wonderful experience. The service was...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d1193046-r676687750-Haidilao_Hot_Pot_Mudanyuan-Beijing.html"
+        },
+        {
+          "snippet_text": "Good value, consistently great service",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d1193046-r1001072223-Haidilao_Hot_Pot_Mudanyuan-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 9582462,
+      "name": "Peacock Alley (Waldorf Astoria Beijing)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d9582462-Reviews-Peacock_Alley_Waldorf_Astoria_Beijing-Beijing.html",
+      "rating": 4.9,
+      "reviews": 148,
+      "phone": "+86 10 8520 8989",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0a/69/5e/d2/peacock-alley.jpg",
+      "award": null,
+      "address": {
+        "address": "No.5-15 Jinyu Hutong, Dongcheng District 1/F, Waldorf Astoria Beijing,, Beijing 100006 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "100006"
+      },
+      "coordinates": {
+        "latitude": 39.915676,
+        "longitude": 116.414215
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "09:00",
+              "close": "00:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "09:00",
+              "close": "00:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "09:00",
+              "close": "00:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "09:00",
+              "close": "00:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "09:00",
+              "close": "00:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "09:00",
+              "close": "00:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "09:00",
+              "close": "00:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Cafe",
+        "Gastropub"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Peacock Alley has an amazing ambience, great chill music, and delicious drinks...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d9582462-r671506874-Peacock_Alley_Waldorf_Astoria_Beijing-Beijing.html"
+        },
+        {
+          "snippet_text": "Best mojito in Beijing!",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d9582462-r780365592-Peacock_Alley_Waldorf_Astoria_Beijing-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 2546531,
+      "name": "The Cut",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d2546531-Reviews-The_Cut-Beijing.html",
+      "rating": 4.5,
+      "reviews": 183,
+      "phone": "+86 10 8507 3618",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/04/1b/65/cc/the-cut-steakhouse.jpg",
+      "award": null,
+      "address": {
+        "address": "8 Yong An Dong Li, Jian Guo Men Wai Avenue, Beijing 100022 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "100022"
+      },
+      "coordinates": {
+        "latitude": 39.905495,
+        "longitude": 116.45193
+      },
+      "price_range": "$$$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": false,
+      "status_text": "Closed now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "03:30",
+              "close": "13:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "03:30",
+              "close": "13:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "03:30",
+              "close": "13:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "03:30",
+              "close": "13:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "03:30",
+              "close": "13:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "03:30",
+              "close": "13:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "03:30",
+              "close": "13:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Steakhouse",
+        "European"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "My friends and I had a wonderful dinner at the CUT last night.Impressive...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d2546531-r686958256-The_Cut-Beijing.html"
+        },
+        {
+          "snippet_text": "Not too bad even under the Covid 19",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d2546531-r770420497-The_Cut-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 1728651,
+      "name": "Mosto",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d1728651-Reviews-Mosto-Beijing.html",
+      "rating": 4.4,
+      "reviews": 163,
+      "phone": "+86 138 1132 5451",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/04/6d/f6/bf/mosto.jpg",
+      "award": null,
+      "address": {
+        "address": "3F, Nali Patio, 81 Sanlitun Beilu Chaoyang District, Beijing China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": ""
+      },
+      "coordinates": {
+        "latitude": 39.936172,
+        "longitude": 116.45464
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "15:00"
+            },
+            {
+              "open": "17:30",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "15:00"
+            },
+            {
+              "open": "17:30",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "15:00"
+            },
+            {
+              "open": "17:30",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "15:00"
+            },
+            {
+              "open": "17:30",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "15:00"
+            },
+            {
+              "open": "17:30",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "15:00"
+            },
+            {
+              "open": "17:30",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "15:00"
+            },
+            {
+              "open": "17:30",
+              "close": "23:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "International",
+        "European"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Dinner is really a fine dining experience, with European and South American...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d1728651-r753405209-Mosto-Beijing.html"
+        },
+        {
+          "snippet_text": "Beautiful ambience, great presentation, attentive waiters, pasta overcooked",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d1728651-r760731281-Mosto-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 1205819,
+      "name": "BeiJing XiaoWangFu (GuangHua Road)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d1205819-Reviews-BeiJing_XiaoWangFu_GuangHua_Road-Beijing.html",
+      "rating": 4.1,
+      "reviews": 141,
+      "phone": "+86 10 6594 3602",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/07/3c/5b/78/entrada.jpg",
+      "award": null,
+      "address": {
+        "address": "2 Guanghua Dongli, South Chaoyang, Beijing China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": ""
+      },
+      "coordinates": {
+        "latitude": 39.91245,
+        "longitude": 116.45649
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:30"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Chinese",
+        "Asian"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Price still a bargain and service very cordial. Walking distance from any of...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d1205819-r581947906-BeiJing_XiaoWangFu_GuangHua_Road-Beijing.html"
+        },
+        {
+          "snippet_text": "Home Cooking",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d1205819-r493214012-BeiJing_XiaoWangFu_GuangHua_Road-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 27510872,
+      "name": "Chao Shang Chao",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d27510872-Reviews-Chao_Shang_Chao-Beijing.html",
+      "rating": 5,
+      "reviews": 3,
+      "phone": "+86 10 8596 2666",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/b8/df/94/caption.jpg",
+      "award": null,
+      "address": {
+        "address": "20 Jinhe East Road L406B, 4F, CP Center, Beijing China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 39.085148,
+        "longitude": 117.71988
+      },
+      "price_range": "$$$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "Chinese"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Memorable experience",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d27510872-r971016189-Chao_Shang_Chao-Beijing.html"
+        },
+        {
+          "snippet_text": "Very subtle and amazing flavors",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d27510872-r1015327200-Chao_Shang_Chao-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 8468099,
+      "name": "Hatsune Japanese Restaurant (Kerry Center)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d8468099-Reviews-Hatsune_Japanese_Restaurant_Kerry_Center-Beijing.html",
+      "rating": 4.3,
+      "reviews": 44,
+      "phone": "+86 10 6591 3939",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/08/d9/67/a2/photo0jpg.jpg",
+      "award": null,
+      "address": {
+        "address": "B1, Kerry Center, No.1 Guanghua Road, Chaoyang District, Beijing China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 39.913986,
+        "longitude": 116.45934
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "Japanese",
+        "Sushi",
+        "Asian"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Consistently good service, classic Hatsune quality, and a relatively healthy...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d8468099-r641239351-Hatsune_Japanese_Restaurant_Kerry_Center-Beijing.html"
+        },
+        {
+          "snippet_text": "Good food at reasonable prices",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d8468099-r631479400-Hatsune_Japanese_Restaurant_Kerry_Center-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 3842144,
+      "name": "Ding TaiFeng (Fang CaoDi)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g294212-d3842144-Reviews-Ding_TaiFeng_Fang_CaoDi-Beijing.html",
+      "rating": 4.6,
+      "reviews": 127,
+      "phone": "+86 10 8562 6583",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/15/78/f0/59/photo0jpg.jpg",
+      "award": null,
+      "address": {
+        "address": "Parkview Green, 9 Dong Da Qiao Lu Parkview Green, LG2/F, Beijing China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 39.919292,
+        "longitude": 116.449135
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 294212,
+        "name": "Beijing"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "Chinese",
+        "Asian",
+        "Jiangsu"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Especially, the taste of dumplings is amazing. Coming to Beijing never miss it！",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d3842144-r649249789-Ding_TaiFeng_Fang_CaoDi-Beijing.html"
+        },
+        {
+          "snippet_text": "Soup Dumplings!",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g294212-d3842144-r730293889-Ding_TaiFeng_Fang_CaoDi-Beijing.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    }
+  ]
+}

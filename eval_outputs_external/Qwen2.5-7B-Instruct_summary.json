@@ -1,0 +1,66 @@
+{
+  "model_name": "Qwen2.5-7B-Instruct",
+  "samples_evaluated": 120,
+  "constrained_samples": 101,
+  "structure_correctness": {
+    "count": 120,
+    "rate": 1.0
+  },
+  "budget_summary_presence": {
+    "count": 86,
+    "rate": 0.7166666666666667
+  },
+  "estimated_daily_cost_presence": {
+    "count": 0,
+    "rate": 0.0
+  },
+  "average_generated_days": 3.7583333333333333,
+  "average_output_length_words": 753.8666666666667,
+  "constraint_satisfaction_all": {
+    "count": 85,
+    "rate": 0.8415841584158416
+  },
+  "constraint_match_rate": {
+    "matched": 104,
+    "total": 120,
+    "rate": 0.8666666666666667
+  },
+  "constraint_satisfaction_by_type": {
+    "Avoid crowded places": {
+      "matched": 11,
+      "total": 13,
+      "rate": 0.8461538461538461
+    },
+    "Avoid long walking": {
+      "matched": 11,
+      "total": 19,
+      "rate": 0.5789473684210527
+    },
+    "Child-friendly activities": {
+      "matched": 20,
+      "total": 21,
+      "rate": 0.9523809523809523
+    },
+    "Elderly-friendly (slow pace)": {
+      "matched": 18,
+      "total": 23,
+      "rate": 0.782608695652174
+    },
+    "Halal food only": {
+      "matched": 17,
+      "total": 17,
+      "rate": 1.0
+    },
+    "Public transport only": {
+      "matched": 16,
+      "total": 16,
+      "rate": 1.0
+    },
+    "Vegetarian only": {
+      "matched": 11,
+      "total": 11,
+      "rate": 1.0
+    }
+  },
+  "elapsed_seconds_total": 46451.33
+}

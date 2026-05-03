@@ -1,0 +1,22 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="accelerate" />
+          <option value="appdirs" />
+          <option value="loralib" />
+          <option value="bitsandbytes" />
+          <option value="black" />
+          <option value="datasets" />
+          <option value="fire" />
+          <option value="peft" />
+          <option value="transformers" />
+          <option value="sentencepiece" />
+          <option value="gradio" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>

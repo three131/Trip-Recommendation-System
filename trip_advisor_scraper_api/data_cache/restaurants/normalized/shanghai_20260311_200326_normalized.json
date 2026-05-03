@@ -1,0 +1,4590 @@
+{
+  "city_name_en": "Shanghai",
+  "city_id": 2,
+  "generated_at": "2026-03-11T20:03:35.059848",
+  "count": 30,
+  "records": [
+    {
+      "tripadvisor_entity_id": 10839793,
+      "name": "The Fellas Terrace",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "The Fellas Terrace",
+        "name_en": "The Fellas Terrace",
+        "poi_type": "restaurant",
+        "subcategory": "italian",
+        "description": "Rating: 4.7 | Reviews: 549 | Open now | Cuisines: Italian, Mediterranean | Snippet: All was perfect at the fellas from the food to the service and the atmosphere...",
+        "address": "7/F, No.7 Yan'an East Road, Huangpu District At The Bund, Shanghai 200002 China",
+        "lat": 31.234648,
+        "lng": 121.486755,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 3,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 4.7,
+        "review_count": 549,
+        "source": "tripadvisor_api",
+        "source_ref": "10839793",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "food",
+        "italian",
+        "mediterranean",
+        "restaurant",
+        "travelers_choice"
+      ],
+      "opening_hours": [
+        {
+          "weekday": 1,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "01:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "01:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "01:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "01:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "02:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "02:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "01:00",
+          "is_closed": false,
+          "note": null
+        }
+      ],
+      "food_features": {
+        "cuisine_type": "italian",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 130.0,
+        "reservation_needed": null
+      },
+      "raw_meta": {
+        "price_range": "$$ - $$$",
+        "is_open_now": true,
+        "status_text": "Open now",
+        "status_bucket": "open_now",
+        "cuisines": [
+          "Italian",
+          "Mediterranean"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": true,
+        "hours_quality": "suspicious_cross_day"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 2661749,
+      "name": "Jin Xuan Chinese Restaurant",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "Jin Xuan Chinese Restaurant",
+        "name_en": "Jin Xuan Chinese Restaurant",
+        "poi_type": "restaurant",
+        "subcategory": "cantonese",
+        "description": "Rating: 4.9 | Reviews: 1257 | Open now | Cuisines: Chinese, Asian, Cantonese, Shanghai, Hong Kong | Snippet: The server gave us two Chinese desserts, chilled mango ￹soup￻, as a birthday gi...",
+        "address": "PudongShanghai ifc mall, No.8 Century Avenue, Lujiazui, Pudong 53 Floor, The Ritz-Carlton Shanghai, Pudong, Shanghai 200120 China",
+        "lat": 31.23663,
+        "lng": 121.501305,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 5,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 4.9,
+        "review_count": 1257,
+        "source": "tripadvisor_api",
+        "source_ref": "2661749",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "asian",
+        "cantonese",
+        "chinese",
+        "food",
+        "hong_kong",
+        "restaurant",
+        "shanghai"
+      ],
+      "opening_hours": [
+        {
+          "weekday": 1,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "14:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 1,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "21:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "14:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "21:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "14:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "21:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "14:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "21:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "14:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 1,
+          "open_time": "00:00",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 1,
+          "open_time": "00:00",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "21:30",
+          "is_closed": false,
+          "note": null
+        }
+      ],
+      "food_features": {
+        "cuisine_type": "cantonese",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 350.0,
+        "reservation_needed": null
+      },
+      "raw_meta": {
+        "price_range": "$$$$",
+        "is_open_now": true,
+        "status_text": "Open now",
+        "status_bucket": "open_now",
+        "cuisines": [
+          "Chinese",
+          "Asian",
+          "Cantonese",
+          "Shanghai",
+          "Hong Kong"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": true,
+        "hours_quality": "suspicious_midnight_open"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 1533218,
+      "name": "Yang' s Fry-Dumpling（Wujiang Store)",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "Yang' s Fry-Dumpling（Wujiang Store)",
+        "name_en": "Yang' s Fry-Dumpling（Wujiang Store)",
+        "poi_type": "restaurant",
+        "subcategory": "shanghai",
+        "description": "Rating: 4.4 | Reviews: 624 | Open now | Cuisines: Chinese, Shanghai | Snippet: Others like their beef noodles is just normal. Will be back again for their...",
+        "address": "No.269, Wujiang Road F2, Huangpuhui, Shanghai China",
+        "lat": 31.229143,
+        "lng": 121.45925,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 1,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 4.4,
+        "review_count": 624,
+        "source": "tripadvisor_api",
+        "source_ref": "1533218",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "chinese",
+        "food",
+        "restaurant",
+        "shanghai"
+      ],
+      "opening_hours": [
+        {
+          "weekday": 1,
+          "slot_no": 1,
+          "open_time": "10:00",
+          "close_time": "22:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 1,
+          "open_time": "10:00",
+          "close_time": "22:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 1,
+          "open_time": "10:00",
+          "close_time": "22:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 1,
+          "open_time": "10:00",
+          "close_time": "22:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 1,
+          "open_time": "10:00",
+          "close_time": "22:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 1,
+          "open_time": "10:00",
+          "close_time": "22:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 1,
+          "open_time": "10:00",
+          "close_time": "22:30",
+          "is_closed": false,
+          "note": null
+        }
+      ],
+      "food_features": {
+        "cuisine_type": "shanghai",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 40.0,
+        "reservation_needed": null
+      },
+      "raw_meta": {
+        "price_range": "$",
+        "is_open_now": true,
+        "status_text": "Open now",
+        "status_bucket": "open_now",
+        "cuisines": [
+          "Chinese",
+          "Shanghai"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": true,
+        "hours_quality": "normal"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 2293276,
+      "name": "Lost Heaven on the Bund",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "Lost Heaven on the Bund",
+        "name_en": "Lost Heaven on the Bund",
+        "poi_type": "restaurant",
+        "subcategory": "yunnan",
+        "description": "Rating: 4.3 | Reviews: 2085 | Open now | Cuisines: Chinese, Asian, Yunnan | Snippet: ￹Yunnan￻",
+        "address": "No.17a Yanan East Road Huangpu District, Shanghai 200002 China",
+        "lat": 31.232433,
+        "lng": 121.490654,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 3,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 4.3,
+        "review_count": 2085,
+        "source": "tripadvisor_api",
+        "source_ref": "2293276",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "asian",
+        "chinese",
+        "food",
+        "restaurant",
+        "yunnan"
+      ],
+      "opening_hours": [
+        {
+          "weekday": 1,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "13:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 1,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "13:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "13:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "13:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "13:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "13:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "13:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        }
+      ],
+      "food_features": {
+        "cuisine_type": "yunnan",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 130.0,
+        "reservation_needed": null
+      },
+      "raw_meta": {
+        "price_range": "$$ - $$$",
+        "is_open_now": true,
+        "status_text": "Open now",
+        "status_bucket": "open_now",
+        "cuisines": [
+          "Chinese",
+          "Asian",
+          "Yunnan"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": true,
+        "hours_quality": "normal"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 2257238,
+      "name": "Flair Rooftop",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "Flair Rooftop",
+        "name_en": "Flair Rooftop",
+        "poi_type": "restaurant",
+        "subcategory": "bar",
+        "description": "Rating: 4.8 | Reviews: 2643 | Open now | Cuisines: Bar | Snippet: Flair is still as good as ever，The drinks are pretty good，The service is very...",
+        "address": "58F, The Ritz Carlton Shanghai, Pudong, No. 8 Century Avenue, Lujiazui, Pudong, Shanghai 200120 China",
+        "lat": 31.236746,
+        "lng": 121.501144,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 5,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 4.8,
+        "review_count": 2643,
+        "source": "tripadvisor_api",
+        "source_ref": "2257238",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "bar",
+        "bar_pub",
+        "food",
+        "restaurant",
+        "travelers_choice"
+      ],
+      "opening_hours": [
+        {
+          "weekday": 1,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "01:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "01:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "01:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "01:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "01:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 1,
+          "open_time": "14:00",
+          "close_time": "16:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "01:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 1,
+          "open_time": "14:00",
+          "close_time": "16:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "01:00",
+          "is_closed": false,
+          "note": null
+        }
+      ],
+      "food_features": {
+        "cuisine_type": "bar",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 350.0,
+        "reservation_needed": null
+      },
+      "raw_meta": {
+        "price_range": "$$$$",
+        "is_open_now": true,
+        "status_text": "Open now",
+        "status_bucket": "open_now",
+        "cuisines": [
+          "Bar"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": true,
+        "hours_quality": "suspicious_cross_day"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 25233314,
+      "name": "7 Yakitori Bistro",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "7 Yakitori Bistro",
+        "name_en": "7 Yakitori Bistro",
+        "poi_type": "restaurant",
+        "subcategory": "japanese",
+        "description": "Rating: 4.9 | Reviews: 71 | Open now | Cuisines: Japanese, Sushi, Asian, Grill, Fusion, Diner, Japanese Fusion | Snippet: ... welcome back experience at 7 ￹Yakitori￻",
+        "address": "1st Floor, No.7 Yan An Dong Lu Huangpu District, Shanghai 200001 China",
+        "lat": 31.232576,
+        "lng": 121.4916,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 3,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 4.9,
+        "review_count": 71,
+        "source": "tripadvisor_api",
+        "source_ref": "25233314",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "asian",
+        "diner",
+        "food",
+        "fusion",
+        "grill",
+        "japanese",
+        "japanese_fusion",
+        "restaurant",
+        "sushi"
+      ],
+      "opening_hours": [
+        {
+          "weekday": 1,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "01:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "01:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "01:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "01:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "01:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "01:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "00:00",
+          "is_closed": false,
+          "note": null
+        }
+      ],
+      "food_features": {
+        "cuisine_type": "japanese",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 130.0,
+        "reservation_needed": null
+      },
+      "raw_meta": {
+        "price_range": "$$ - $$$",
+        "is_open_now": true,
+        "status_text": "Open now",
+        "status_bucket": "open_now",
+        "cuisines": [
+          "Japanese",
+          "Sushi",
+          "Asian",
+          "Grill",
+          "Fusion",
+          "Diner",
+          "Japanese Fusion"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": true,
+        "hours_quality": "suspicious_cross_day"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 33346211,
+      "name": "Taste Of China",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "Taste Of China",
+        "name_en": "Taste Of China",
+        "poi_type": "restaurant",
+        "subcategory": "shanghai",
+        "description": "Rating: 4.9 | Reviews: 78 | Open now | Cuisines: Chinese, Asian, Shanghai | Snippet: ￹beijing duck￻ good taste i love it",
+        "address": "No.270, Henan Middle Road B1, Lg1 - 03, Huangpu District, Shanghai 200001 China",
+        "lat": 31.22222,
+        "lng": 121.45806,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 5,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 4.9,
+        "review_count": 78,
+        "source": "tripadvisor_api",
+        "source_ref": "33346211",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "asian",
+        "chinese",
+        "food",
+        "restaurant",
+        "shanghai"
+      ],
+      "opening_hours": [
+        {
+          "weekday": 1,
+          "slot_no": 1,
+          "open_time": "10:00",
+          "close_time": "15:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 1,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 1,
+          "open_time": "10:00",
+          "close_time": "15:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 1,
+          "open_time": "10:00",
+          "close_time": "15:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 1,
+          "open_time": "10:00",
+          "close_time": "15:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 1,
+          "open_time": "10:00",
+          "close_time": "15:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 1,
+          "open_time": "10:00",
+          "close_time": "15:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 1,
+          "open_time": "10:00",
+          "close_time": "15:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        }
+      ],
+      "food_features": {
+        "cuisine_type": "shanghai",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 350.0,
+        "reservation_needed": null
+      },
+      "raw_meta": {
+        "price_range": "$$$$",
+        "is_open_now": true,
+        "status_text": "Open now",
+        "status_bucket": "open_now",
+        "cuisines": [
+          "Chinese",
+          "Asian",
+          "Shanghai"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": true,
+        "hours_quality": "normal"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 17487289,
+      "name": "ROOF (The Shanghai EDITION)",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "ROOF (The Shanghai EDITION)",
+        "name_en": "ROOF (The Shanghai EDITION)",
+        "poi_type": "restaurant",
+        "subcategory": "gastropub",
+        "description": "Rating: 5 | Reviews: 338 | Open now | Cuisines: Bar, Gastropub | Snippet: This is the bar you wanna be. The best view of the city and enjoying cocktails...",
+        "address": "199 East Nanjing Road 29/F, The Shanghai Edition, Huangpu District, Shanghai 200002 China",
+        "lat": 31.2375,
+        "lng": 121.485886,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 5,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 5.0,
+        "review_count": 338,
+        "source": "tripadvisor_api",
+        "source_ref": "17487289",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "bar",
+        "bar_pub",
+        "food",
+        "gastropub",
+        "reservation",
+        "restaurant"
+      ],
+      "opening_hours": [
+        {
+          "weekday": 1,
+          "slot_no": 1,
+          "open_time": "14:30",
+          "close_time": "17:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 1,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "00:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 1,
+          "open_time": "14:30",
+          "close_time": "17:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "00:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 1,
+          "open_time": "14:30",
+          "close_time": "17:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "00:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 1,
+          "open_time": "14:30",
+          "close_time": "17:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "00:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 1,
+          "open_time": "14:30",
+          "close_time": "17:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "00:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 1,
+          "open_time": "14:30",
+          "close_time": "17:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "00:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 1,
+          "open_time": "14:30",
+          "close_time": "17:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "00:00",
+          "is_closed": false,
+          "note": null
+        }
+      ],
+      "food_features": {
+        "cuisine_type": "gastropub",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 350.0,
+        "reservation_needed": true
+      },
+      "raw_meta": {
+        "price_range": "$$$$",
+        "is_open_now": true,
+        "status_text": "Open now",
+        "status_bucket": "open_now",
+        "cuisines": [
+          "Bar",
+          "Gastropub"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": true,
+        "hours_quality": "suspicious_cross_day"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 6510103,
+      "name": "Hakkasan",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "Hakkasan",
+        "name_en": "Hakkasan",
+        "poi_type": "restaurant",
+        "subcategory": "cantonese",
+        "description": "Rating: 4.5 | Reviews: 1137 | Open now | Cuisines: Chinese, Asian, Contemporary, Cantonese, Shanghai, Hong Kong | Snippet: I had my usual staples, the duck salad, the dim sum and the ribeye. Now for...",
+        "address": "Bund 18, 5/F 18 Zhongshan Dong Yi Lu, Shanghai 200002 China",
+        "lat": 31.23845,
+        "lng": 121.48973,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 5,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 4.5,
+        "review_count": 1137,
+        "source": "tripadvisor_api",
+        "source_ref": "6510103",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "asian",
+        "cantonese",
+        "chinese",
+        "contemporary",
+        "food",
+        "hong_kong",
+        "restaurant",
+        "shanghai"
+      ],
+      "opening_hours": [
+        {
+          "weekday": 1,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 1,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "22:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "22:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        }
+      ],
+      "food_features": {
+        "cuisine_type": "cantonese",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 350.0,
+        "reservation_needed": null
+      },
+      "raw_meta": {
+        "price_range": "$$$$",
+        "is_open_now": true,
+        "status_text": "Open now",
+        "status_bucket": "open_now",
+        "cuisines": [
+          "Chinese",
+          "Asian",
+          "Contemporary",
+          "Cantonese",
+          "Shanghai",
+          "Hong Kong"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": true,
+        "hours_quality": "normal"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 5040332,
+      "name": "Latina Brazilian Steakhouse (lujiazui)",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "Latina Brazilian Steakhouse (lujiazui)",
+        "name_en": "Latina Brazilian Steakhouse (lujiazui)",
+        "poi_type": "restaurant",
+        "subcategory": "brazilian",
+        "description": "Rating: 4.7 | Reviews: 168 | Open now | Cuisines: Steakhouse, Brazilian, Latin, Barbecue | Snippet: We like the fresh orange juice more and also Brazilian soft drinks. Personally...",
+        "address": "No.165 Lujiazui Huan Road, Shanghai 200120 China",
+        "lat": 31.235327,
+        "lng": 121.50079,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 3,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 4.7,
+        "review_count": 168,
+        "source": "tripadvisor_api",
+        "source_ref": "5040332",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "barbecue",
+        "brazilian",
+        "food",
+        "latin",
+        "restaurant",
+        "steakhouse"
+      ],
+      "opening_hours": [
+        {
+          "weekday": 1,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "15:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 1,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "15:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "15:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "15:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "15:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "22:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "15:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "22:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "15:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        }
+      ],
+      "food_features": {
+        "cuisine_type": "brazilian",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 130.0,
+        "reservation_needed": null
+      },
+      "raw_meta": {
+        "price_range": "$$ - $$$",
+        "is_open_now": true,
+        "status_text": "Open now",
+        "status_bucket": "open_now",
+        "cuisines": [
+          "Steakhouse",
+          "Brazilian",
+          "Latin",
+          "Barbecue"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": true,
+        "hours_quality": "normal"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 1119977,
+      "name": "Din Tai Fung",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "Din Tai Fung",
+        "name_en": "Din Tai Fung",
+        "poi_type": "restaurant",
+        "subcategory": "taiwanese",
+        "description": "Rating: 4.4 | Reviews: 1846 | Cuisines: Chinese, Taiwanese, Shanghai | Snippet: Great food - nice range from ￹dim sum￻, noodles and rice.",
+        "address": "Lane 123, Xinye Rd 2/F-15. House 6,South Block Xintiandi,, Shanghai China",
+        "lat": 31.219185,
+        "lng": 121.475395,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 3,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 4.4,
+        "review_count": 1846,
+        "source": "tripadvisor_api",
+        "source_ref": "1119977",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "chinese",
+        "food",
+        "restaurant",
+        "shanghai",
+        "taiwanese"
+      ],
+      "opening_hours": [],
+      "food_features": {
+        "cuisine_type": "taiwanese",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 130.0,
+        "reservation_needed": null
+      },
+      "raw_meta": {
+        "price_range": "$$ - $$$",
+        "is_open_now": true,
+        "status_text": null,
+        "status_bucket": "unknown",
+        "cuisines": [
+          "Chinese",
+          "Taiwanese",
+          "Shanghai"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": false,
+        "hours_quality": "missing"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 4452229,
+      "name": "Goodfellas",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "Goodfellas",
+        "name_en": "Goodfellas",
+        "poi_type": "restaurant",
+        "subcategory": "italian",
+        "description": "Rating: 4.6 | Reviews: 1633 | Open now | Cuisines: Italian, Pizza, European, Tuscan, Romana, Lazio, Sicilian, Central-Italian, Southern-Italian | Snippet: If you miss authentic European food and atmosphere you should definitely visit...",
+        "address": "Waitan, No.7 Yan'an East Road, Huangpu District, Shanghai China",
+        "lat": 31.232885,
+        "lng": 121.49122,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 3,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 4.6,
+        "review_count": 1633,
+        "source": "tripadvisor_api",
+        "source_ref": "4452229",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "central_italian",
+        "european",
+        "food",
+        "italian",
+        "lazio",
+        "pizza",
+        "restaurant",
+        "romana",
+        "sicilian",
+        "southern_italian",
+        "tuscan"
+      ],
+      "opening_hours": [
+        {
+          "weekday": 1,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 1,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "23:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "23:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "23:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "23:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "23:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "23:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "23:30",
+          "is_closed": false,
+          "note": null
+        }
+      ],
+      "food_features": {
+        "cuisine_type": "italian",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 130.0,
+        "reservation_needed": null
+      },
+      "raw_meta": {
+        "price_range": "$$ - $$$",
+        "is_open_now": true,
+        "status_text": "Open now",
+        "status_bucket": "open_now",
+        "cuisines": [
+          "Italian",
+          "Pizza",
+          "European",
+          "Tuscan",
+          "Romana",
+          "Lazio",
+          "Sicilian",
+          "Central-Italian",
+          "Southern-Italian"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": true,
+        "hours_quality": "normal"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 1550812,
+      "name": "Mr & Mrs Bund - Seafood & Steak House by Paul Pairet",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "Mr & Mrs Bund - Seafood & Steak House by Paul Pairet",
+        "name_en": "Mr & Mrs Bund - Seafood & Steak House by Paul Pairet",
+        "poi_type": "restaurant",
+        "subcategory": "french",
+        "description": "Rating: 4.4 | Reviews: 2032 | Open now | Cuisines: French, International, European | Snippet: ... toast, the cod bag and the ￹lobster￻ (in lieu of steak as we don't eat meat...",
+        "address": "No.18 Zhongshan East 1st Road, Huangpu District 6th Floor, Shanghai 200002 China",
+        "lat": 31.240307,
+        "lng": 121.485245,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 5,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 4.4,
+        "review_count": 2032,
+        "source": "tripadvisor_api",
+        "source_ref": "1550812",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "european",
+        "food",
+        "french",
+        "international",
+        "restaurant"
+      ],
+      "opening_hours": [
+        {
+          "weekday": 1,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 1,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        }
+      ],
+      "food_features": {
+        "cuisine_type": "french",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 350.0,
+        "reservation_needed": null
+      },
+      "raw_meta": {
+        "price_range": "$$$$",
+        "is_open_now": true,
+        "status_text": "Open now",
+        "status_bucket": "open_now",
+        "cuisines": [
+          "French",
+          "International",
+          "European"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": true,
+        "hours_quality": "normal"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 15056379,
+      "name": "Yone Restaurant & Bar (the Shanghai Edition)",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "Yone Restaurant & Bar (the Shanghai Edition)",
+        "name_en": "Yone Restaurant & Bar (the Shanghai Edition)",
+        "poi_type": "restaurant",
+        "subcategory": "japanese",
+        "description": "Rating: 4.9 | Reviews: 304 | Open now | Cuisines: Japanese | Snippet: We had a great time at Hiya. Location and set up are top notch, trendy place...",
+        "address": "199 Nanjing Road East, Huangpu District 27F, The Shanghai EDITION, Shanghai 200002 China",
+        "lat": 31.23752,
+        "lng": 121.485985,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 5,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 4.9,
+        "review_count": 304,
+        "source": "tripadvisor_api",
+        "source_ref": "15056379",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "food",
+        "japanese",
+        "reservation",
+        "restaurant"
+      ],
+      "opening_hours": [
+        {
+          "weekday": 1,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "16:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 1,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "16:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "16:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "16:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "16:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "16:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "16:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        }
+      ],
+      "food_features": {
+        "cuisine_type": "japanese",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 350.0,
+        "reservation_needed": true
+      },
+      "raw_meta": {
+        "price_range": "$$$$",
+        "is_open_now": true,
+        "status_text": "Open now",
+        "status_bucket": "open_now",
+        "cuisines": [
+          "Japanese"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": true,
+        "hours_quality": "normal"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 7227449,
+      "name": "Aura Lounge & Jazz Bar (The Ritz-Carlton Shanghai Pudong)",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "Aura Lounge & Jazz Bar (The Ritz-Carlton Shanghai Pudong)",
+        "name_en": "Aura Lounge & Jazz Bar (The Ritz-Carlton Shanghai Pudong)",
+        "poi_type": "restaurant",
+        "subcategory": "bar",
+        "description": "Rating: 4.9 | Reviews: 1492 | Open now | Cuisines: Bar, European | Snippet: No doubt this restaurant and Aura lounge just nearby are among best restaurants...",
+        "address": "No.8 Century Avenue 52/F, The Ritz-Carlton Shanghai Pudong, Shanghai ifc, Lujiazui, Pudong, Shanghai 200120 China",
+        "lat": 31.236658,
+        "lng": 121.501335,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 5,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 4.9,
+        "review_count": 1492,
+        "source": "tripadvisor_api",
+        "source_ref": "7227449",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "bar",
+        "bar_pub",
+        "european",
+        "food",
+        "restaurant"
+      ],
+      "opening_hours": [
+        {
+          "weekday": 1,
+          "slot_no": 1,
+          "open_time": "10:00",
+          "close_time": "23:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 1,
+          "open_time": "10:00",
+          "close_time": "23:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 1,
+          "open_time": "10:00",
+          "close_time": "23:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 1,
+          "open_time": "10:00",
+          "close_time": "23:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 1,
+          "open_time": "10:00",
+          "close_time": "23:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 1,
+          "open_time": "10:00",
+          "close_time": "23:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 1,
+          "open_time": "10:00",
+          "close_time": "23:00",
+          "is_closed": false,
+          "note": null
+        }
+      ],
+      "food_features": {
+        "cuisine_type": "bar",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 350.0,
+        "reservation_needed": null
+      },
+      "raw_meta": {
+        "price_range": "$$$$",
+        "is_open_now": true,
+        "status_text": "Open now",
+        "status_bucket": "open_now",
+        "cuisines": [
+          "Bar",
+          "European"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": true,
+        "hours_quality": "normal"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 1065414,
+      "name": "Ye ShangHai ShangHai (Xintiandi)",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "Ye ShangHai ShangHai (Xintiandi)",
+        "name_en": "Ye ShangHai ShangHai (Xintiandi)",
+        "poi_type": "restaurant",
+        "subcategory": "shanghai",
+        "description": "Rating: 4 | Reviews: 385 | Open now | Cuisines: Chinese, Asian, Shanghai | Snippet: Good Shanghai ￹food restaurant￻",
+        "address": "3/F, Infinitus Plaza, 168 Hubing Rd, Shanghai 200021 China",
+        "lat": 31.220024,
+        "lng": 121.47802,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 3,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 4.0,
+        "review_count": 385,
+        "source": "tripadvisor_api",
+        "source_ref": "1065414",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "asian",
+        "chinese",
+        "food",
+        "restaurant",
+        "shanghai"
+      ],
+      "opening_hours": [
+        {
+          "weekday": 1,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 1,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "21:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "21:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "21:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "21:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "21:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "21:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "21:30",
+          "is_closed": false,
+          "note": null
+        }
+      ],
+      "food_features": {
+        "cuisine_type": "shanghai",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 130.0,
+        "reservation_needed": null
+      },
+      "raw_meta": {
+        "price_range": "$$ - $$$",
+        "is_open_now": true,
+        "status_text": "Open now",
+        "status_bucket": "open_now",
+        "cuisines": [
+          "Chinese",
+          "Asian",
+          "Shanghai"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": true,
+        "hours_quality": "normal"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 806220,
+      "name": "YICAFE at Pudong Shangri-La",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "YICAFE at Pudong Shangri-La",
+        "name_en": "YICAFE at Pudong Shangri-La",
+        "poi_type": "restaurant",
+        "subcategory": "cantonese",
+        "description": "Rating: 4.7 | Reviews: 760 | Closes in 26 min | Cuisines: Seafood, International, Asian, Cantonese, Shanghai, Hong Kong | Snippet: This is my second time, first for lunch, going to Yi Cafe and was very happy...",
+        "address": "33 Fu Cheng Road, Shanghai 200120 China",
+        "lat": 31.23553,
+        "lng": 121.500015,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 5,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 4.7,
+        "review_count": 760,
+        "source": "tripadvisor_api",
+        "source_ref": "806220",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "asian",
+        "cantonese",
+        "food",
+        "hong_kong",
+        "international",
+        "restaurant",
+        "seafood",
+        "shanghai"
+      ],
+      "opening_hours": [
+        {
+          "weekday": 1,
+          "slot_no": 1,
+          "open_time": "06:00",
+          "close_time": "20:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 1,
+          "open_time": "06:00",
+          "close_time": "20:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 1,
+          "open_time": "06:00",
+          "close_time": "20:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 1,
+          "open_time": "06:00",
+          "close_time": "20:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 1,
+          "open_time": "06:00",
+          "close_time": "20:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 1,
+          "open_time": "06:00",
+          "close_time": "20:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 1,
+          "open_time": "06:00",
+          "close_time": "20:30",
+          "is_closed": false,
+          "note": null
+        }
+      ],
+      "food_features": {
+        "cuisine_type": "cantonese",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 350.0,
+        "reservation_needed": null
+      },
+      "raw_meta": {
+        "price_range": "$$$$",
+        "is_open_now": true,
+        "status_text": "Closes in 26 min",
+        "status_bucket": "closing_soon",
+        "cuisines": [
+          "Seafood",
+          "International",
+          "Asian",
+          "Cantonese",
+          "Shanghai",
+          "Hong Kong"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": true,
+        "hours_quality": "normal"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 2102063,
+      "name": "The Ritz-Carlton Shanghai, Pudong",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "The Ritz-Carlton Shanghai, Pudong",
+        "name_en": "The Ritz-Carlton Shanghai, Pudong",
+        "poi_type": "restaurant",
+        "subcategory": "italian",
+        "description": "Rating: 4.8 | Reviews: 1622 | Open now | Cuisines: Italian, European | Snippet: The scallop and the black August ￹beef￻ were stand outs finished with a not ove...",
+        "address": "Shanghai IFC No.8 Century Avenue, Shanghai 200120 China",
+        "lat": 31.236675,
+        "lng": 121.50133,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 5,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 4.8,
+        "review_count": 1622,
+        "source": "tripadvisor_api",
+        "source_ref": "2102063",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "european",
+        "food",
+        "italian",
+        "restaurant"
+      ],
+      "opening_hours": [
+        {
+          "weekday": 1,
+          "slot_no": 1,
+          "open_time": "06:30",
+          "close_time": "10:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 1,
+          "slot_no": 2,
+          "open_time": "11:45",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 1,
+          "slot_no": 3,
+          "open_time": "17:30",
+          "close_time": "21:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 1,
+          "open_time": "06:30",
+          "close_time": "10:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 2,
+          "open_time": "11:45",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 3,
+          "open_time": "17:30",
+          "close_time": "21:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 1,
+          "open_time": "06:30",
+          "close_time": "10:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 2,
+          "open_time": "11:45",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 3,
+          "open_time": "17:30",
+          "close_time": "21:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 1,
+          "open_time": "06:30",
+          "close_time": "10:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 2,
+          "open_time": "11:45",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 3,
+          "open_time": "17:30",
+          "close_time": "21:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 1,
+          "open_time": "06:30",
+          "close_time": "10:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 2,
+          "open_time": "11:45",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 3,
+          "open_time": "17:30",
+          "close_time": "21:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 1,
+          "open_time": "07:00",
+          "close_time": "11:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 2,
+          "open_time": "12:00",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 3,
+          "open_time": "17:30",
+          "close_time": "21:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 1,
+          "open_time": "07:00",
+          "close_time": "11:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 2,
+          "open_time": "12:00",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 3,
+          "open_time": "17:30",
+          "close_time": "21:30",
+          "is_closed": false,
+          "note": null
+        }
+      ],
+      "food_features": {
+        "cuisine_type": "italian",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 350.0,
+        "reservation_needed": null
+      },
+      "raw_meta": {
+        "price_range": "$$$$",
+        "is_open_now": true,
+        "status_text": "Open now",
+        "status_bucket": "open_now",
+        "cuisines": [
+          "Italian",
+          "European"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": true,
+        "hours_quality": "normal"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 17306919,
+      "name": "Polux by Paul Pairet",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "Polux by Paul Pairet",
+        "name_en": "Polux by Paul Pairet",
+        "poi_type": "restaurant",
+        "subcategory": "french",
+        "description": "Rating: 4.4 | Reviews: 84 | Open now | Cuisines: French, Mediterranean, European | Snippet: My wife had the grilled ￹turbot￻ which was excellent.",
+        "address": "No. 5, Lane 181, Taicang Lu Xintiandi North Block, Shanghai 200000 China",
+        "lat": 31.22124,
+        "lng": 121.474945,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 3,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 4.4,
+        "review_count": 84,
+        "source": "tripadvisor_api",
+        "source_ref": "17306919",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "european",
+        "food",
+        "french",
+        "mediterranean",
+        "restaurant"
+      ],
+      "opening_hours": [
+        {
+          "weekday": 1,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 1,
+          "open_time": "11:00",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        }
+      ],
+      "food_features": {
+        "cuisine_type": "french",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 130.0,
+        "reservation_needed": null
+      },
+      "raw_meta": {
+        "price_range": "$$ - $$$",
+        "is_open_now": true,
+        "status_text": "Open now",
+        "status_bucket": "open_now",
+        "cuisines": [
+          "French",
+          "Mediterranean",
+          "European"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": true,
+        "hours_quality": "normal"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 2399881,
+      "name": "Shanghai Haidilao Hot Pot (Zhangyang Road)",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "Shanghai Haidilao Hot Pot (Zhangyang Road)",
+        "name_en": "Shanghai Haidilao Hot Pot (Zhangyang Road)",
+        "poi_type": "restaurant",
+        "subcategory": "chinese",
+        "description": "Rating: 4.5 | Reviews: 422 | Cuisines: Chinese, Asian | Snippet: Waiters are attentive and polite. The ingredients for the hotpot are fresh and...",
+        "address": "6F,588 Zhangyang Road, Shanghai China",
+        "lat": 31.22769,
+        "lng": 121.51863,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 3,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 4.5,
+        "review_count": 422,
+        "source": "tripadvisor_api",
+        "source_ref": "2399881",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "asian",
+        "chinese",
+        "food",
+        "restaurant"
+      ],
+      "opening_hours": [],
+      "food_features": {
+        "cuisine_type": "chinese",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": 4,
+        "avg_cost_per_person": 130.0,
+        "reservation_needed": null
+      },
+      "raw_meta": {
+        "price_range": "$$ - $$$",
+        "is_open_now": true,
+        "status_text": null,
+        "status_bucket": "unknown",
+        "cuisines": [
+          "Chinese",
+          "Asian"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": false,
+        "hours_quality": "missing"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 2464658,
+      "name": "Cuivre",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "Cuivre",
+        "name_en": "Cuivre",
+        "poi_type": "restaurant",
+        "subcategory": "french",
+        "description": "Rating: 4.5 | Reviews: 244 | Open now | Cuisines: French, European | Snippet: Whether it’s a beautifully executed ￹duck￻ confit or an indulgent slice of tart...",
+        "address": "1502 Huáihǎi Middle Rd, Shanghai 200031 China",
+        "lat": 31.209059,
+        "lng": 121.44586,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 3,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 4.5,
+        "review_count": 244,
+        "source": "tripadvisor_api",
+        "source_ref": "2464658",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "european",
+        "food",
+        "french",
+        "restaurant"
+      ],
+      "opening_hours": [
+        {
+          "weekday": 1,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "14:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 1,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "21:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "14:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "21:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "14:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "21:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "14:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "21:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "14:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "21:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "14:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "21:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "14:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "21:00",
+          "is_closed": false,
+          "note": null
+        }
+      ],
+      "food_features": {
+        "cuisine_type": "french",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 130.0,
+        "reservation_needed": null
+      },
+      "raw_meta": {
+        "price_range": "$$ - $$$",
+        "is_open_now": true,
+        "status_text": "Open now",
+        "status_bucket": "open_now",
+        "cuisines": [
+          "French",
+          "European"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": true,
+        "hours_quality": "normal"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 3393807,
+      "name": "Mercato by Jean-Georges",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "Mercato by Jean-Georges",
+        "name_en": "Mercato by Jean-Georges",
+        "poi_type": "restaurant",
+        "subcategory": "italian",
+        "description": "Rating: 4.3 | Reviews: 929 | Open now | Cuisines: Italian, European | Snippet: The food, ambience and wine was great. I thought it was well priced. It has...",
+        "address": "HuangPu District ZhongShan DongYi Road 3, 6 Floor Three on the Bund, Shanghai China",
+        "lat": 31.234207,
+        "lng": 121.49099,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 5,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 4.3,
+        "review_count": 929,
+        "source": "tripadvisor_api",
+        "source_ref": "3393807",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "european",
+        "food",
+        "italian",
+        "restaurant"
+      ],
+      "opening_hours": [
+        {
+          "weekday": 1,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        }
+      ],
+      "food_features": {
+        "cuisine_type": "italian",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 350.0,
+        "reservation_needed": null
+      },
+      "raw_meta": {
+        "price_range": "$$$$",
+        "is_open_now": true,
+        "status_text": "Open now",
+        "status_bucket": "open_now",
+        "cuisines": [
+          "Italian",
+          "European"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": true,
+        "hours_quality": "normal"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 1925951,
+      "name": "The Cathay Room",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "The Cathay Room",
+        "name_en": "The Cathay Room",
+        "poi_type": "restaurant",
+        "subcategory": "seafood",
+        "description": "Rating: 4.5 | Reviews: 236 | Open now | Cuisines: Seafood, Contemporary | Snippet: We were three friends enjoying time together for dinner at the Cathay Room...",
+        "address": "9F, Fairmont Peace Hotel, 20 Nanjing Road East, Shanghai China",
+        "lat": 31.239107,
+        "lng": 121.48972,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 5,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 4.5,
+        "review_count": 236,
+        "source": "tripadvisor_api",
+        "source_ref": "1925951",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "contemporary",
+        "food",
+        "restaurant",
+        "seafood"
+      ],
+      "opening_hours": [
+        {
+          "weekday": 1,
+          "slot_no": 1,
+          "open_time": "14:00",
+          "close_time": "23:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 1,
+          "open_time": "14:00",
+          "close_time": "23:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 1,
+          "open_time": "14:00",
+          "close_time": "23:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 1,
+          "open_time": "14:00",
+          "close_time": "23:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 1,
+          "open_time": "14:00",
+          "close_time": "17:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 2,
+          "open_time": "18:00",
+          "close_time": "21:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 1,
+          "open_time": "06:00",
+          "close_time": "21:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 2,
+          "open_time": "16:00",
+          "close_time": "23:00",
+          "is_closed": false,
+          "note": null
+        }
+      ],
+      "food_features": {
+        "cuisine_type": "seafood",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 350.0,
+        "reservation_needed": null
+      },
+      "raw_meta": {
+        "price_range": "$$$$",
+        "is_open_now": true,
+        "status_text": "Open now",
+        "status_bucket": "open_now",
+        "cuisines": [
+          "Seafood",
+          "Contemporary"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": true,
+        "hours_quality": "normal"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 2177921,
+      "name": "CHAR bar and grill",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "CHAR bar and grill",
+        "name_en": "CHAR bar and grill",
+        "poi_type": "restaurant",
+        "subcategory": "steakhouse",
+        "description": "Rating: 4.5 | Reviews: 906 | Open now | Cuisines: Steakhouse, European | Snippet: Top notch international ￹steak￻ house.",
+        "address": "No.585 Zhongshan Dong Er Road 29-31 Floors, top of Hotel Indigo Shanghai on the Bund, Shanghai 200010 China",
+        "lat": 31.226229,
+        "lng": 121.5,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 5,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 4.5,
+        "review_count": 906,
+        "source": "tripadvisor_api",
+        "source_ref": "2177921",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "european",
+        "food",
+        "restaurant",
+        "steakhouse"
+      ],
+      "opening_hours": [
+        {
+          "weekday": 1,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "22:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "22:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "22:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "22:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "22:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "22:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:30",
+          "is_closed": false,
+          "note": null
+        }
+      ],
+      "food_features": {
+        "cuisine_type": "steakhouse",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 350.0,
+        "reservation_needed": null
+      },
+      "raw_meta": {
+        "price_range": "$$$$",
+        "is_open_now": true,
+        "status_text": "Open now",
+        "status_bucket": "open_now",
+        "cuisines": [
+          "Steakhouse",
+          "European"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": true,
+        "hours_quality": "normal"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 4771373,
+      "name": "Windows on the Park",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "Windows on the Park",
+        "name_en": "Windows on the Park",
+        "poi_type": "restaurant",
+        "subcategory": "european",
+        "description": "Rating: 4.8 | Reviews: 361 | Open now | Cuisines: European, Asian | Snippet: As a vegetarian it can be harder to source food, however, the managers at the...",
+        "address": "No.88 Nanjing West Road 1/F, Radisson Blu Hotel Shanghai New World, Shanghai 200003 China",
+        "lat": 31.23405,
+        "lng": 121.473274,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 3,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 4.8,
+        "review_count": 361,
+        "source": "tripadvisor_api",
+        "source_ref": "4771373",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "asian",
+        "european",
+        "food",
+        "restaurant"
+      ],
+      "opening_hours": [
+        {
+          "weekday": 1,
+          "slot_no": 1,
+          "open_time": "06:00",
+          "close_time": "23:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 1,
+          "open_time": "06:00",
+          "close_time": "23:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 1,
+          "open_time": "06:00",
+          "close_time": "23:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 1,
+          "open_time": "06:00",
+          "close_time": "23:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 1,
+          "open_time": "06:00",
+          "close_time": "23:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 1,
+          "open_time": "06:00",
+          "close_time": "23:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 1,
+          "open_time": "06:00",
+          "close_time": "23:30",
+          "is_closed": false,
+          "note": null
+        }
+      ],
+      "food_features": {
+        "cuisine_type": "european",
+        "is_halal": null,
+        "has_vegetarian": true,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 130.0,
+        "reservation_needed": null
+      },
+      "raw_meta": {
+        "price_range": "$$ - $$$",
+        "is_open_now": true,
+        "status_text": "Open now",
+        "status_bucket": "open_now",
+        "cuisines": [
+          "European",
+          "Asian"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": true,
+        "hours_quality": "normal"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 3786795,
+      "name": "Efes Restaurant Turkish & Mediterranean Cuisine",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "Efes Restaurant Turkish & Mediterranean Cuisine",
+        "name_en": "Efes Restaurant Turkish & Mediterranean Cuisine",
+        "poi_type": "restaurant",
+        "subcategory": "mediterranean",
+        "description": "Rating: 4.7 | Reviews: 1218 | Open now | Cuisines: Pizza, Mediterranean, Turkish, Middle Eastern, Barbecue | Snippet: Efes is very affordable as well. My friend and I shared 3 dishes and a dessert...",
+        "address": "1 Floor, Block B, No. 665 Shang Cheng Road, Lujiazui 1885 Culture Center, Lujiazui, Pudong New Area Metro Line 2 South Pudong Road Station Exit 6; Metro Line 9 Shang Cheng Road Exit 2, Shanghai 200122 China",
+        "lat": 31.231462,
+        "lng": 121.51794,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 3,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 4.7,
+        "review_count": 1218,
+        "source": "tripadvisor_api",
+        "source_ref": "3786795",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "barbecue",
+        "food",
+        "mediterranean",
+        "middle_eastern",
+        "pizza",
+        "restaurant",
+        "turkish"
+      ],
+      "opening_hours": [
+        {
+          "weekday": 1,
+          "slot_no": 1,
+          "open_time": "12:00",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 1,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "22:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 1,
+          "open_time": "12:00",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "22:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 1,
+          "open_time": "12:00",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "22:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 1,
+          "open_time": "12:00",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "22:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 1,
+          "open_time": "12:00",
+          "close_time": "14:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "22:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 1,
+          "open_time": "12:00",
+          "close_time": "15:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "22:30",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 1,
+          "open_time": "12:00",
+          "close_time": "15:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 2,
+          "open_time": "17:00",
+          "close_time": "22:30",
+          "is_closed": false,
+          "note": null
+        }
+      ],
+      "food_features": {
+        "cuisine_type": "mediterranean",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 130.0,
+        "reservation_needed": null
+      },
+      "raw_meta": {
+        "price_range": "$$ - $$$",
+        "is_open_now": true,
+        "status_text": "Open now",
+        "status_bucket": "open_now",
+        "cuisines": [
+          "Pizza",
+          "Mediterranean",
+          "Turkish",
+          "Middle Eastern",
+          "Barbecue"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": true,
+        "hours_quality": "normal"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 2457164,
+      "name": "The MEAT - Kerry Hotel Pudong",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "The MEAT - Kerry Hotel Pudong",
+        "name_en": "The MEAT - Kerry Hotel Pudong",
+        "poi_type": "restaurant",
+        "subcategory": "steakhouse",
+        "description": "Rating: 4.8 | Reviews: 687 | Open now | Cuisines: American, Steakhouse, Grill | Snippet: First time, we want back to The Meat for brunch since the covid-19 outbreak. It...",
+        "address": "No.1388 Huamu Road Kerry Hotel, Pudong, Shanghai 201204 China",
+        "lat": 31.2132,
+        "lng": 121.56331,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 5,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 4.8,
+        "review_count": 687,
+        "source": "tripadvisor_api",
+        "source_ref": "2457164",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "american",
+        "food",
+        "grill",
+        "restaurant",
+        "steakhouse"
+      ],
+      "opening_hours": [
+        {
+          "weekday": 1,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 1,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "15:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "15:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 2,
+          "open_time": "17:30",
+          "close_time": "22:00",
+          "is_closed": false,
+          "note": null
+        }
+      ],
+      "food_features": {
+        "cuisine_type": "steakhouse",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 350.0,
+        "reservation_needed": null
+      },
+      "raw_meta": {
+        "price_range": "$$$$",
+        "is_open_now": true,
+        "status_text": "Open now",
+        "status_bucket": "open_now",
+        "cuisines": [
+          "American",
+          "Steakhouse",
+          "Grill"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": true,
+        "hours_quality": "normal"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 3337259,
+      "name": "The Captain",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "The Captain",
+        "name_en": "The Captain",
+        "poi_type": "restaurant",
+        "subcategory": "bar",
+        "description": "Rating: 4.3 | Reviews: 307 | Open now | Cuisines: Bar, International, European | Snippet: Take the elevator to the last floor and after take the stairs. Try to get a...",
+        "address": "No.37 Fuzhou Road 6F near the Bund Huangpu District, Shanghai China",
+        "lat": 31.235321,
+        "lng": 121.48936,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 3,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 4.3,
+        "review_count": 307,
+        "source": "tripadvisor_api",
+        "source_ref": "3337259",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "bar",
+        "bar_pub",
+        "european",
+        "food",
+        "international",
+        "restaurant"
+      ],
+      "opening_hours": [
+        {
+          "weekday": 1,
+          "slot_no": 1,
+          "open_time": "14:00",
+          "close_time": "01:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 1,
+          "open_time": "14:00",
+          "close_time": "01:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 1,
+          "open_time": "14:00",
+          "close_time": "01:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 1,
+          "open_time": "14:00",
+          "close_time": "01:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 1,
+          "open_time": "14:00",
+          "close_time": "01:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "01:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 1,
+          "open_time": "11:30",
+          "close_time": "01:00",
+          "is_closed": false,
+          "note": null
+        }
+      ],
+      "food_features": {
+        "cuisine_type": "bar",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 130.0,
+        "reservation_needed": null
+      },
+      "raw_meta": {
+        "price_range": "$$ - $$$",
+        "is_open_now": true,
+        "status_text": "Open now",
+        "status_bucket": "open_now",
+        "cuisines": [
+          "Bar",
+          "International",
+          "European"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": true,
+        "hours_quality": "suspicious_cross_day"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 5260581,
+      "name": "Sky Dome Bar",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "Sky Dome Bar",
+        "name_en": "Sky Dome Bar",
+        "poi_type": "restaurant",
+        "subcategory": "bar",
+        "description": "Rating: 4.7 | Reviews: 329 | Cuisines: Bar, International, Pub | Snippet: On the 47th floor the bar offers a 360 degrees view of Shanghai. It was quiet...",
+        "address": "47/F, Radisson Blu Hotel Shanghai New World, No.88 Nanjing West Road, Huangpu Road, Shanghai China",
+        "lat": 31.234793,
+        "lng": 121.47275,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 3,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 4.7,
+        "review_count": 329,
+        "source": "tripadvisor_api",
+        "source_ref": "5260581",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "bar",
+        "bar_pub",
+        "food",
+        "international",
+        "pub",
+        "restaurant"
+      ],
+      "opening_hours": [],
+      "food_features": {
+        "cuisine_type": "bar",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 130.0,
+        "reservation_needed": null
+      },
+      "raw_meta": {
+        "price_range": "$$ - $$$",
+        "is_open_now": true,
+        "status_text": null,
+        "status_bucket": "unknown",
+        "cuisines": [
+          "Bar",
+          "International",
+          "Pub"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": false,
+        "hours_quality": "missing"
+      }
+    },
+    {
+      "tripadvisor_entity_id": 1024911,
+      "name": "Nanxiang Mantou Dian (YuYuan)",
+      "poi": {
+        "city_id": 2,
+        "name_zh": "Nanxiang Mantou Dian (YuYuan)",
+        "name_en": "Nanxiang Mantou Dian (YuYuan)",
+        "poi_type": "restaurant",
+        "subcategory": "shanghai",
+        "description": "Rating: 3.6 | Reviews: 821 | Closes in 56 min | Cuisines: Chinese, Asian, Shanghai | Snippet: Well worth visiting, especially if you are going to YU Garden. The dumplings...",
+        "address": "No.85 Yuyuan Road, Huangpu District, Shanghai China",
+        "lat": 31.226725,
+        "lng": 121.491356,
+        "avg_visit_minutes": 90,
+        "recommended_stay_nights": null,
+        "ticket_price_min": null,
+        "ticket_price_max": null,
+        "nightly_price_min": null,
+        "nightly_price_max": null,
+        "price_level": 3,
+        "best_visit_time": "all_day",
+        "indoor_outdoor": "mixed",
+        "family_friendly": null,
+        "elderly_friendly": null,
+        "child_friendly": null,
+        "wheelchair_accessible": null,
+        "crowd_level": null,
+        "walking_intensity": null,
+        "public_transport_score": null,
+        "rating_avg": 3.6,
+        "review_count": 821,
+        "source": "tripadvisor_api",
+        "source_ref": "1024911",
+        "last_verified_at": null,
+        "is_active": true
+      },
+      "tags": [
+        "asian",
+        "chinese",
+        "food",
+        "restaurant",
+        "shanghai"
+      ],
+      "opening_hours": [
+        {
+          "weekday": 1,
+          "slot_no": 1,
+          "open_time": "07:00",
+          "close_time": "21:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 2,
+          "slot_no": 1,
+          "open_time": "07:00",
+          "close_time": "21:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 3,
+          "slot_no": 1,
+          "open_time": "07:00",
+          "close_time": "21:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 4,
+          "slot_no": 1,
+          "open_time": "07:00",
+          "close_time": "21:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 5,
+          "slot_no": 1,
+          "open_time": "07:00",
+          "close_time": "21:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 6,
+          "slot_no": 1,
+          "open_time": "07:00",
+          "close_time": "21:00",
+          "is_closed": false,
+          "note": null
+        },
+        {
+          "weekday": 7,
+          "slot_no": 1,
+          "open_time": "07:00",
+          "close_time": "21:00",
+          "is_closed": false,
+          "note": null
+        }
+      ],
+      "food_features": {
+        "cuisine_type": "shanghai",
+        "is_halal": null,
+        "has_vegetarian": null,
+        "has_vegan": null,
+        "spicy_level": null,
+        "avg_cost_per_person": 130.0,
+        "reservation_needed": null
+      },
+      "raw_meta": {
+        "price_range": "$$ - $$$",
+        "is_open_now": true,
+        "status_text": "Closes in 56 min",
+        "status_bucket": "closing_soon",
+        "cuisines": [
+          "Chinese",
+          "Asian",
+          "Shanghai"
+        ],
+        "establishment_types": [
+          {
+            "tag_id": 10591,
+            "name": "Restaurants"
+          }
+        ],
+        "hours_present": true,
+        "hours_quality": "normal"
+      }
+    }
+  ]
+}

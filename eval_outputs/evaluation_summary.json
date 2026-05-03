@@ -1,0 +1,102 @@
+{
+  "samples_evaluated": 120,
+  "constrained_samples": 101,
+  "structure_correctness": {
+    "base_count": 115,
+    "base_rate": 0.9583333333333334,
+    "lora_count": 120,
+    "lora_rate": 1.0
+  },
+  "budget_summary_presence": {
+    "base_count": 43,
+    "base_rate": 0.35833333333333334,
+    "lora_count": 120,
+    "lora_rate": 1.0
+  },
+  "estimated_daily_cost_presence": {
+    "base_count": 0,
+    "base_rate": 0.0,
+    "lora_count": 120,
+    "lora_rate": 1.0
+  },
+  "average_generated_days": {
+    "base": 4.033333333333333,
+    "lora": 3.75
+  },
+  "average_output_length_words": {
+    "base": 723.0833333333334,
+    "lora": 352.1666666666667
+  },
+  "constraint_satisfaction_all": {
+    "base_count": 88,
+    "base_rate": 0.8712871287128713,
+    "lora_count": 87,
+    "lora_rate": 0.8613861386138614
+  },
+  "constraint_match_rate": {
+    "base_matched": 106,
+    "base_total": 120,
+    "base_rate": 0.8833333333333333,
+    "lora_matched": 106,
+    "lora_total": 120,
+    "lora_rate": 0.8833333333333333
+  },
+  "constraint_satisfaction_by_type": {
+    "Avoid crowded places": {
+      "base_matched": 10,
+      "base_total": 13,
+      "base_rate": 0.7692307692307693,
+      "lora_matched": 10,
+      "lora_total": 13,
+      "lora_rate": 0.7692307692307693
+    },
+    "Avoid long walking": {
+      "base_matched": 8,
+      "base_total": 19,
+      "base_rate": 0.42105263157894735,
+      "lora_matched": 18,
+      "lora_total": 19,
+      "lora_rate": 0.9473684210526315
+    },
+    "Child-friendly activities": {
+      "base_matched": 21,
+      "base_total": 21,
+      "base_rate": 1.0,
+      "lora_matched": 21,
+      "lora_total": 21,
+      "lora_rate": 1.0
+    },
+    "Elderly-friendly (slow pace)": {
+      "base_matched": 23,
+      "base_total": 23,
+      "base_rate": 1.0,
+      "lora_matched": 13,
+      "lora_total": 23,
+      "lora_rate": 0.5652173913043478
+    },
+    "Halal food only": {
+      "base_matched": 17,
+      "base_total": 17,
+      "base_rate": 1.0,
+      "lora_matched": 17,
+      "lora_total": 17,
+      "lora_rate": 1.0
+    },
+    "Public transport only": {
+      "base_matched": 16,
+      "base_total": 16,
+      "base_rate": 1.0,
+      "lora_matched": 16,
+      "lora_total": 16,
+      "lora_rate": 1.0
+    },
+    "Vegetarian only": {
+      "base_matched": 11,
+      "base_total": 11,
+      "base_rate": 1.0,
+      "lora_matched": 11,
+      "lora_total": 11,
+      "lora_rate": 1.0
+    }
+  }
+}

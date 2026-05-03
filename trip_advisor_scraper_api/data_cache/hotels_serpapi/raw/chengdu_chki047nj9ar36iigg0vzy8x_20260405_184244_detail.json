@@ -1,0 +1,661 @@
+{
+  "search_metadata": {
+    "id": "69d23e57895d90c7d9e37f4f",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/x38-QoYq9Qvt7MJ7NoOy8A/69d23e57895d90c7d9e37f4f.json",
+    "created_at": "2026-04-05T10:49:59.960Z",
+    "processed_at": "2026-04-05T10:49:59.962Z",
+    "google_hotels_url": "https://www.google.com/_/TravelFrontendUi/data/batchexecute?rpcids=AtySUc&source-path=/travel/search&hl=en&gl=us&rt=c&soc-app=162&soc-platform=1&soc-device=1",
+    "raw_html_file": "https://serpapi.com/searches/x38-QoYq9Qvt7MJ7NoOy8A/69d23e57895d90c7d9e37f4f.html",
+    "prettify_html_file": "https://serpapi.com/searches/x38-QoYq9Qvt7MJ7NoOy8A/69d23e57895d90c7d9e37f4f.prettify",
+    "total_time_taken": {
+      "float": 1.0138750076293945
+    }
+  },
+  "search_parameters": {
+    "engine": "google_hotels",
+    "q": "Chengdu",
+    "gl": "us",
+    "hl": "en",
+    "currency": "CNY",
+    "check_in_date": "2026-04-19",
+    "check_out_date": "2026-04-20",
+    "adults": 2,
+    "children": 0,
+    "property_token": "ChkI047nj9ar36IiGg0vZy8xMWxja3R3N25nEAE"
+  },
+  "type": "hotel",
+  "name": "Grand Mercure Chengdu East",
+  "property_token": "ChkI047nj9ar36IiGg0vZy8xMWxja3R3N25nEAE",
+  "address": "8879+X92 2576 Park Ave, Sancha St, Jianyang, Chengdu, Sichuan, China, 641419",
+  "directions": "https://maps.google.com/maps?hl=en&gl=US&um=1&ie=UTF-8&fb=1&sa=X&geocode=KSuftJwRTe42MVPH-WFdfUUi&daddr=8879%2BX92+Grand+Mercure+Chengdu+East,+2576+Park+Ave,+Sancha+St,+Jianyang,+Chengdu,+Sichuan,+China,+641419",
+  "phone": "+86 28 6523 6666",
+  "phone_link": "tel:+862865236666",
+  "gps_coordinates": {
+    "latitude": 30.314893,
+    "longitude": 104.318395
+  },
+  "check_in_time": "12:00 PM",
+  "check_out_time": "12:00 PM",
+  "rate_per_night": {
+    "lowest": "CN¥427",
+    "extracted_lowest": 427,
+    "before_taxes_fees": "CN¥403",
+    "extracted_before_taxes_fees": 403
+  },
+  "total_rate": {
+    "lowest": "CN¥427",
+    "extracted_lowest": 427,
+    "before_taxes_fees": "CN¥403",
+    "extracted_before_taxes_fees": 403
+  },
+  "prices": [
+    {
+      "source": "Grand Mercure Chengdu East",
+      "link": "https://www.google.com/travel/clk?pc=AA80Osz0X84CBW87Q3IKMGPtWYaDvpjeEz3bFzvz_MkrvtjJtbdnKglokfW7g-8fRv_n3xSOMDDXviCtyMsfSCzeMlGBydk0BJ4LQ6KMAouoTj39jJ_t3y477byNDjU9dO0KHyLDPtB1Q0F4kr263dsnztZSYXYrkkpRFmrVTctYbyJu8ukGcJA&pcurl=https://travel-productads.koddi.com/PropertyAdvocateAPI/ClickRedirect?client%3DAccor%26channel%3DGHPA%26placement%3Dlocaluniversal%26campaign%3D%26destinationURL%3Dhttps%253A%252F%252Fall.accor.com%252Flien_externe.svlt%253Fgoto%253Drech_resa%2526destination%253DC0B6%2526dayIn%253D19%2526monthIn%253D04%2526yearIn%253D2026%2526nightNb%253D1%2526adultNumber%253D2%2526childrenNumber%253D0%26amp;hideWDR%3DYES%26amp;hideHotelDetails%3DYES%2526merchantid%253Dseo-meta-google%2526sourceid%253Dx-C0B6-US-cpc-desktop-selected-0--1-19-04-2026-14-Sunday-localuniversal--0-0-0%2526utm_source%253Dseo_meta_google%2526utm_medium%253Dpartenariats%2526utm_campaign%253DC0B6-US-cpc-desktop-selected-0--localuniversal--0-0-0%2526wiz_campaign%253D%26amp;forceResultsList%3DYES&s=AD1XQnldm2eBDQlE_ByekyODo1jP&ap=1",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/724325a7-1298-48ce-99d3-d5e4f4f0819a.png",
+      "official": true,
+      "num_guests": 2,
+      "rate_per_night": {
+        "lowest": "CN¥500",
+        "extracted_lowest": 500,
+        "before_taxes_fees": "CN¥429",
+        "extracted_before_taxes_fees": 429
+      },
+      "total_rate": {
+        "lowest": "CN¥500",
+        "extracted_lowest": 500,
+        "before_taxes_fees": "CN¥429",
+        "extracted_before_taxes_fees": 429
+      }
+    },
+    {
+      "source": "Agoda",
+      "link": "https://www.google.com/travel/clk?pc=AA80OsyEHts_Yq_7KV8I55yrZVnIhW7qGTZaTyJQbMK1To6hthGAhS3rjsgFumPBPC3XVcAZiSMRKwAcskELLvffPnLn6b7RFNumiRTr6ZKv8XHWDs-9EUeU1RqhqrxA9K1NbYdnnT9wIgYuDGmDvvJYmKPw1IDoQkJ5cRr5eHCd9T_I9XsKZtgMiPqHLOeUDw&pcurl=https://www.agoda.com/partners/partnersearch.aspx?site_id%3D1917614%26CkInDay%3D19%26CkInMonth%3D04%26CkInYear%3D2026%26CkOutDay%3D20%26campaignid%3D%26CkOutMonth%3D04%26CkOutYear%3D2026%26SearchDateType%3Dselected%26NumberOfAdults%3D2%26LT%3D14%26NumberOfChildren%3D0%26childages%3D%26NumberOfRooms%3D1%26gsite%3Dlocaluniversal%26los%3D1%26PartnerCurrency%3DCNY%26hid%3D48222989%26RoomID%3D783521100%26masterRoomId%3D766338109%26PriceTax%3D60.77%26PriceTotal%3D426.83%26RatePlan%3D%26UserCountry%3DUS%26Currency%3DCNY%26UserDevice%3Ddesktop%26Verif%3Dfalse%26rr%3Drow_desktop%26audience_list%3D%26mcid%3D29004%26booking_source%3Dcpc%26adType%3D0%26mpt%3DS2hCcjRrMWFsMUZNYXk2aGZ4YVgrZ3lLemszalNGdXp1WkgzRlJ1UURWU1Q2YkplUm5POVo3cGRXL3NxOE81VzQvRGhmUCtKSWpGOUdBPT0%26original_rr%3DUS&s=AD1XQnljUWl8wiApq75pReGjq7xZ&ap=1",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/b13642de-d476-41bd-8254-3edc2e567aa6.png",
+      "num_guests": 2,
+      "rate_per_night": {
+        "lowest": "CN¥427",
+        "extracted_lowest": 427,
+        "before_taxes_fees": "CN¥403",
+        "extracted_before_taxes_fees": 403
+      },
+      "total_rate": {
+        "lowest": "CN¥427",
+        "extracted_lowest": 427,
+        "before_taxes_fees": "CN¥403",
+        "extracted_before_taxes_fees": 403
+      }
+    },
+    {
+      "source": "Trip.com",
+      "link": "https://www.google.com/travel/clk?pc=AA80Oswk52Rb_nKvffI-skdLlXfMRYBMI2u55nZouPMRSDhStvvhe85ApBzD4h-U6NAW0-5mxrxqjRYAs6Uyv15i_oiDN6c2wmfaElcBC78fhgBhxWhZ0NZ4orU8SDLVzhf7Bsn-NIOVOq-PQ4RfaquDYD3nMvGcOSo1uDgEyl_j7qSo8XqMFYI&pcurl=https://us.trip.com/hotels/redirect?hotelid%3D114880653%26city%3D7744%26shoppingid%3DMTJYGLZWjnAr%26adult%3D2%26children%3D0%26ages%3D%26checkin%3D2026-04-19%26checkout%3D2026-04-20%26curr%3DCNY%26Allianceid%3D15214%26Sid%3D1209572%26prid%3DLANG_US%26trip_sub1%3D19_04_2026_1_localuniversal_114880653_US_desktop_selected___0_0-LANG_US-landing%26hpaopts%3Dstand%5BH4sIAAAAAAAA_-Oy52KSYBJi4mCUMuVofPHhKavFrYgAjhmMvQ8fm61gZNzByHSR8WGVyDp3RX-Hh4xpIKAW5PCC8eXCyfcZF7AwSvH4hnhFuvtEhWflORYpMGq0Lztxjs2DMYjN2dDNzdkySoaL2dkvUpABDD7YSzGHBrsockrPi9PslnZIYk3N0w0Nzngp0sXI5MG4ipHhEyM_soHxRiYApEzkR6MAAAA%5Dfgt%5B1%5D%26br%3D499.68%26tf%3D71.17%26display%3Dexavg%26locale%3Den_us%26crn%3D1%26roomid%3D1555837953%26allianceid%3D15214%26sid%3D1209572&s=AD1XQnnnvVfzuXpLEHUhx_GKnHR-&ap=1",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/b8089cb0-34b4-458c-8749-9bc4614baba4.png",
+      "num_guests": 2,
+      "rate_per_night": {
+        "lowest": "CN¥500",
+        "extracted_lowest": 500,
+        "before_taxes_fees": "CN¥471",
+        "extracted_before_taxes_fees": 471
+      },
+      "total_rate": {
+        "lowest": "CN¥500",
+        "extracted_lowest": 500,
+        "before_taxes_fees": "CN¥471",
+        "extracted_before_taxes_fees": 471
+      },
+      "free_cancellation": true,
+      "free_cancellation_until_date": "Apr 19",
+      "free_cancellation_until_time": "6:00 PM"
+    },
+    {
+      "source": "Expedia.com",
+      "link": "https://www.google.com/travel/clk?pc=AA80OszVHLDeJEPmzge_CLCv1XH9KlBKhpg6-DEFlJ5yqrK6JB9HaiCzvoFxTamj2vFn2l4w0LZVAl-UDuiMZnbAWin7WFw-hYv8KcY39QR88yqbgull93T7nIcWkzvGeyxRV3ZJV0MEygPPJiyWFpJDaT8HyWFCuv4ZjMMMGptuSDpdzo7zV77qhPQtJ91OZBTd&pcurl=https://www.expedia.com/Hotel-Search?selected%3D100952179%26startDate%3D2026-04-19%26endDate%3D2026-04-20%26MDPCID%3DUS.META.HPA.HOTEL-ORGANIC-desktop.HOTEL%26MDPDTL%3DHTL.100952179.20260419.20260420.DDF.14.CID..AUDID..RRID.bex_us_desktop%26mctc%3D10%26ct%3Dhotel%26mpg%3DCNY%26mpf%3D500.51%26mpj%3D71.30%26mpr%3D42.95%26mpl%3DUSD%26exp_pg%3Dgoogle%26langid%3Den%26ad%3D2%26tp%3D%26utm_source%3Dgoogle%26utm_medium%3Dcpc%26utm_term%3D100952179%26utm_content%3Dlocaluniversal%26utm_campaign%3DHotelAds%26langid%3D1033%26adults%3D2%26children%3D%26rateplanid%3D393189647%26mpm%3D24%26mpn%3D323942989%26mpo%3DEC%26mpp%3D1&s=AD1XQnmsSDV-ABk2NpUJeEykIppf&ap=1",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/ac238c97-1652-4830-8da8-bb8d8883af88.png",
+      "num_guests": 2,
+      "rate_per_night": {
+        "lowest": "CN¥501",
+        "extracted_lowest": 501,
+        "before_taxes_fees": "CN¥472",
+        "extracted_before_taxes_fees": 472
+      },
+      "total_rate": {
+        "lowest": "CN¥501",
+        "extracted_lowest": 501,
+        "before_taxes_fees": "CN¥472",
+        "extracted_before_taxes_fees": 472
+      }
+    },
+    {
+      "source": "Booking.com",
+      "link": "https://www.google.com/travel/clk?pc=AA80OsyCEptYHfO4ikbCPTf-x6hlVIhKn712c2swwhkX75WQWncexY_Yg0QR5T6QHSLgSOSAj3EiV_LUnQSwyVBYTyBqBcVYg47cfOj2D9s5ka-iRooGk0ENRhQnezgdnaJJ0_3CsEE-8Lg3RHf4x3_MMC73SfqarAb1pXo6sILS-58AjrCzAggB4QaE8i-GCJXDbYJOkA&pcurl=https://www.booking.com/searchresults.en.html?dest_id%3D11342777%26highlighted_hotels%3D11342777%26dest_type%3Dhotel%26checkin%3D2026-04-19%26checkout%3D2026-04-20%26group_adults%3D2%26req_adults%3D2%26show_room%3D1134277705_386135889_2_2_0%26lang%3Den%26selected_currency%3DCNY%26exrt%3D1.00000000%26ext_price_total%3D500.40%26ext_price_tax%3D71.24%26xfc%3DCNY%26hca%3Dm%26group_children%3D0%26req_children%3D0%26%26ts%3D1775320947%26no_rooms%3D1%26edgtid%3DXdelLYoUTNqDI67mITEy6w%26efpc%3DQpsWpQC0CoE%26utm_source%3Dmetagha%26utm_medium%3Dlocaluniversal%26utm_campaign%3DUS%26utm_term%3Dhotel-11342777%26utm_content%3Ddev-desktop_los-1_bw-14_dow-Sunday_defdate-0_room-0_gstadt-2_rateid-public_aud-0_gacid-_mcid-10_ppa-0_clrid-0_ad-0_gstkid-0_checkin-20260419_ppt-%26aid%3D2127486%26label%3Dmetagha-link-LUUS-hotel-11342777_dev-desktop_los-1_bw-14_dow-Sunday_defdate-0_room-0_gstadt-2_rateid-public_aud-0_gacid-_mcid-10_ppa-0_clrid-0_ad-0_gstkid-0_checkin-20260419_ppt-&s=AD1XQnltM3sbg5DoUdZfgG_q1I9k&ap=1",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/icon_184.png",
+      "num_guests": 2,
+      "rate_per_night": {
+        "lowest": "CN¥500",
+        "extracted_lowest": 500,
+        "before_taxes_fees": "CN¥475",
+        "extracted_before_taxes_fees": 475
+      },
+      "total_rate": {
+        "lowest": "CN¥500",
+        "extracted_lowest": 500,
+        "before_taxes_fees": "CN¥475",
+        "extracted_before_taxes_fees": 475
+      }
+    },
+    {
+      "source": "Hotels.com",
+      "link": "https://www.google.com/travel/clk?pc=AA80OsyS1OfNysHvWd1jAYvFQF0pLgb4GmJdAPRdsBAu996bpdlMOSRzrxPT2QfmnNcIN2_jVahkqXeV9CU1F-WVz5axzhs29hbwTTtlwG7HPp0G4KCpCozj1l8cF6-Hsxgvg4Mnnb43CYeWcwDoUr2xek_8tM_-eY9FEr9_qKDvG47Gu87xNu7hCPhGrHz5_1c&pcurl=https://www.hotels.com/Hotel-Search?selected%3D100952179%26startDate%3D2026-04-19%26endDate%3D2026-04-20%26mdpcid%3DHCOM-US.META.HPA.HOTEL-ORGANIC-desktop.HOTEL%26MDPDTL%3DHTL.100952179.20260419.20260420.DDF.14.CID..AUDID.%26adults%3D2%26children%3D%26mctc%3D10%26mpf%3D500.51%26mpg%3DCNY%26mpl%3DUSD%26mpj%3D71.30%26mpr%3D42.95%26rffrid%3Dsem.hcom.US.156.024.localuniversal.02.desktop-1.kwrd%3DGGMETA.100952179USen-20260419-N-ABW%3D14-camp%3D-aud%3D-N%26rateplanid%3D393189673%26mpm%3D24%26mpn%3D323942991%26mpo%3DEC%26mpp%3D1%26locale%3Den_US%26siteid%3D300000001&s=AD1XQnn--lDUiMehwa5fmy6wrYXF&ap=1",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/306127930749010778.png",
+      "num_guests": 2,
+      "rate_per_night": {
+        "lowest": "CN¥501",
+        "extracted_lowest": 501,
+        "before_taxes_fees": "CN¥472",
+        "extracted_before_taxes_fees": 472
+      },
+      "total_rate": {
+        "lowest": "CN¥501",
+        "extracted_lowest": 501,
+        "before_taxes_fees": "CN¥472",
+        "extracted_before_taxes_fees": 472
+      }
+    },
+    {
+      "source": "eDreams",
+      "link": "https://www.google.com/travel/clk?pc=AA80OswKvd5rou7pytOdROMW2C9g-2TZNnMpP63aQ-S18XfyeBw4SB6uAZuLWHHtd_4AIj2WqJbA1lZj8BKh9m3rV2jQq1LR_bd_-FNAE_zLZCBVQteozzFBTFAftbAqZYB9ATQo1jHbLhXkn5AIEOSbEJj03wlhA9NduRnsIGfN4lJHEn3Bxz80&pcurl=https://accommodation.edreams.net/Hotel-Search?selected%3D100952179%26startDate%3D2026-04-19%26endDate%3D2026-04-20%26adults%3D2%26children%3D%26mpf%3D500.51%26cur%3DCNY%26mpj%3D71.30%26wapb3%3D%7Cc.506950%7Cl.en_US%7Ct.meta%7Cs.ghs%26MDPCID%3DeDreams-US.DPS.Edreams.MetaSearch-GHA.HOTEL%26mpl%3DUSD%26numberOfRooms%3D1%26locale%3Den_US%26rffrid%3Dh4p.hcom.US.ghaodigeo.000.000.kwrd%3D%26pos%3DEDREAMS_US%26rateplanid%3D393189673%26mctc%3D10%26utm_medium%3Dmetasearch%26utm_campaign%3D3231469728%26utm_term%3Dhotel%26utm_source%3DFREEBOOKING&s=AD1XQnncgjW4wZm0_sRjBpalhiKM&ap=1",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/05208793-cd83-4e8b-b76c-7ff346e093e3.png",
+      "num_guests": 2,
+      "rate_per_night": {
+        "lowest": "CN¥501",
+        "extracted_lowest": 501,
+        "before_taxes_fees": "CN¥477",
+        "extracted_before_taxes_fees": 477
+      },
+      "total_rate": {
+        "lowest": "CN¥501",
+        "extracted_lowest": 501,
+        "before_taxes_fees": "CN¥477",
+        "extracted_before_taxes_fees": 477
+      }
+    },
+    {
+      "source": "Bluepillow.com",
+      "link": "https://www.google.com/travel/clk?pc=AA80OswpYRCZBB0NZ320wL4R4vMC6iMPjA4q6OK34heAVN-fNWMcVQTsCN_OytL6Pxp3pjQHKVfBMbJA_QbFhE9CWfBzGIjXmY0RbhlwPK_C4jWKbstlW23Yjsm4GZAkbD5WPsnD-QHb0cyY841p5C3jmk9G-2raEw8XgAAA_OKZdblWm5A62DBzaozfrg&pcurl=https://www.bluepillow.com/search/65ca0cb7671b07d23c6b9773?begin%3D2026-04-19%26end%3D2026-04-20%26block_id%3D-b,uBeA8tiEq50JjclybkWxucxSL4jQkdzffoX-K4w5AXz2PmZlgnmZRH3DE4GKI185KXD4MD5u1VuUWsCAeuGyFQ,-bkng-Hotel%26adults%3D2%26childs%3D0%26infants%3D0%26childrens%3D0%26country%3DUS%26currency%3DCNY%26language%3Den%26source%3Dlocaluniversal%26utm_campaign%3Dhotel%26prid%3D&s=AD1XQnklcSpp16TMOrsh_zmtw4qY&ap=1",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/c770e909-af04-45dd-8ad7-335bc5055826.png",
+      "num_guests": 2,
+      "rate_per_night": {
+        "lowest": "CN¥500",
+        "extracted_lowest": 500,
+        "before_taxes_fees": "CN¥474",
+        "extracted_before_taxes_fees": 474
+      },
+      "total_rate": {
+        "lowest": "CN¥500",
+        "extracted_lowest": 500,
+        "before_taxes_fees": "CN¥474",
+        "extracted_before_taxes_fees": 474
+      }
+    },
+    {
+      "source": "Tiket.com",
+      "link": "https://www.google.com/travel/clk?pc=AA80OsxrJpE7dIPJp8B2csCkio6fNq8Pl4pH4X6ed5vsYUcDXhstFlsECSkehbyctHzEFuLOz7a0wpg2JHeJ7QgIImxsSGQdQZf6UOStY8FBn7Ndlq9CF_c3o2VPMulWaMzqpRDUh1RYZuBoNJ2qhkhdcWFLRG0B5kMd9DeCaTUXEW4iR_N85s4&pcurl=https://www.tiket.com/en-us/hotel/china/grand-mercure-chengdu-east-801001737363048260?hotelID%3D4e66d07e-ac7f-4125-a963-c8a560f98c1a%26checkin%3D2026-04-19%26checkout%3D2026-04-20%26adult%3D2%26country%3DUS%26device%3Ddesktop%26lang%3Den%26isAat%3Dtrue%26utm_source%3Dgoogle-hotel%26utm_term%3D4e66d07e-ac7f-4125-a963-c8a560f98c1a%26utm_medium%3Daff-meta%26utm_campaign%3DGoogle-Hotel-0023-B2B-none-hotel%26utm_external%3Daff%26tag_meta_id%3D34412887%26tag_meta_type%3Dgoogle-hotel%26isRedirect%3Dtrue%26currency%3DCNY&s=AD1XQnldjLL9qJ8ZEJHuIulJpffe&ap=1",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/1fc8971d-0805-4d4a-94d4-21b8b4e96b02.png",
+      "num_guests": 2,
+      "rate_per_night": {
+        "lowest": "CN¥500",
+        "extracted_lowest": 500,
+        "before_taxes_fees": "CN¥429",
+        "extracted_before_taxes_fees": 429
+      },
+      "total_rate": {
+        "lowest": "CN¥500",
+        "extracted_lowest": 500,
+        "before_taxes_fees": "CN¥429",
+        "extracted_before_taxes_fees": 429
+      }
+    },
+    {
+      "source": "Orbitz.com",
+      "link": "https://www.google.com/travel/clk?pc=AA80Osx0k77cYaF_mQJqPYEC9MTIa9Afd729ww2NAShbJjzTLgKY1oSAwDvB15XKYF5vmpPs6PC_5OINUIs8MXy9UN9ZXK3qIg3iLFNgKJAjFxGS5CbIS_BZWnlM2XBfl7Yug1N0Z8EaVk8x_fpSSGhNU1dP0m7LDSDZVO8T1dgaazsRk0r0tjbfSu0AzWPJA6g&pcurl=https://www.orbitz.com/Hotel-Search?selected%3D100952179%26startDate%3D2026-04-19%26endDate%3D2026-04-20%26adults%3D2%26children%3D%26MDPCID%3DORBITZ-US.META.HPA.ORGANIC-desktop.HOTEL%26MDPDTL%3Dhtl.100952179.20260419.20260420.DDF.14.CID..AUDID..localuniversal%26mpg%3DCNY%26mpf%3D500.51%26mpj%3D71.30%26mpr%3D42.95%26mctc%3D10%26rateplanid%3D393189647%26mpm%3D24%26mpn%3D323942989%26mpo%3DEC%26mpp%3D1&s=AD1XQnm8o3iVB2AseuvUsT1oKF2y&ap=1",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/icon_100640403.png",
+      "num_guests": 2,
+      "rate_per_night": {
+        "lowest": "CN¥501",
+        "extracted_lowest": 501,
+        "before_taxes_fees": "CN¥472",
+        "extracted_before_taxes_fees": 472
+      },
+      "total_rate": {
+        "lowest": "CN¥501",
+        "extracted_lowest": 501,
+        "before_taxes_fees": "CN¥472",
+        "extracted_before_taxes_fees": 472
+      }
+    },
+    {
+      "source": "Travelocity.com",
+      "link": "https://www.google.com/travel/clk?pc=AA80OswJuzq_M3jx5cAcj3LVDBBb9f63LJUJdoChGN4GewxAHYhMWRfZqYGGzhQLjjtlAb5oIOSdo5km36BJVHStdvsxWbpmcEQsaoi0zL4GXvGc2_YKesc-6kFPDWCTa7kihoSNfGtaZz1KPZ4VFxY_BuNZCDg7niSxPNtD6rqshhQZbCWd96gIA9x6itGGp7tc&pcurl=https://www.travelocity.com/Hotel-Search?selected%3D100952179%26startDate%3D2026-04-19%26endDate%3D2026-04-20%26adults%3D2%26children%3D%26MDPCID%3Dtravelocity-US.META.HPA.ORGANIC.HOTEL%26MDPDTL%3DHTL.100952179.20260419.20260420.DDF.14.CID..AUDID..localuniversal%26mpg%3DCNY%26mpf%3D500.51%26mpj%3D71.30%26mpr%3D42.95%26mctc%3D10%26rateplanid%3D393189647%26mpm%3D24%26mpn%3D323942989%26mpo%3DEC%26mpp%3D1&s=AD1XQnm2hZbu4bLXR1swXkHzuGGf&ap=1",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/icon_185.png",
+      "num_guests": 2,
+      "rate_per_night": {
+        "lowest": "CN¥501",
+        "extracted_lowest": 501,
+        "before_taxes_fees": "CN¥472",
+        "extracted_before_taxes_fees": 472
+      },
+      "total_rate": {
+        "lowest": "CN¥501",
+        "extracted_lowest": 501,
+        "before_taxes_fees": "CN¥472",
+        "extracted_before_taxes_fees": 472
+      }
+    },
+    {
+      "source": "CheapTickets.com",
+      "link": "https://www.google.com/travel/clk?pc=AA80Osw1z9M7jsnUYH_Ftou6OgOfHDOEe6PIsMvrh2D9k_EW9x_XynEARi-VCRLxrQ5pAUblUm56sqeWcmp0etiqmPM2_lb3O2j7oJEuRfgymEACR4U4bxj3sqdfjOlzQbipMqATopS3S5Wp5cwT9DeX4qX52k5Laf5vBrn7aYIiIMHnkKVqxBo7jDglP2uPjX3lwKmHVFg&pcurl=https://www.cheaptickets.com/Hotel-Search?selected%3D100952179%26startDate%3D2026-04-19%26endDate%3D2026-04-20%26MDPCID%3DCHEAPTICKETS-US.META.HPA.ORGANIC-desktop.HOTEL%26langid%3D1033%26adults%3D2%26children%3D%26MDPDTL%3Dhtl.100952179.20260419.20260420.DDF.14.CID..AUDID..localuniversal%26mpg%3DCNY%26mpf%3D500.51%26mpj%3D71.30%26mpr%3D42.95%26mctc%3D10%26rateplanid%3D393189647%26rateplanid%3D393189647%26mpm%3D24%26mpn%3D323942989%26mpo%3DEC%26mpp%3D1&s=AD1XQnkjHwtRBaI11aPXJ2fS5eAX&ap=1",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/736aa480-c3ae-4b4d-ac2a-1c658f70d17a_%5BUngrouped%5D.png",
+      "num_guests": 2,
+      "rate_per_night": {
+        "lowest": "CN¥501",
+        "extracted_lowest": 501,
+        "before_taxes_fees": "CN¥472",
+        "extracted_before_taxes_fees": 472
+      },
+      "total_rate": {
+        "lowest": "CN¥501",
+        "extracted_lowest": 501,
+        "before_taxes_fees": "CN¥472",
+        "extracted_before_taxes_fees": 472
+      }
+    },
+    {
+      "source": "Wego",
+      "link": "https://www.google.com/travel/clk?pc=AA80OszjUsNQOcUL9bmednew7S19Vs1w4CmocvBPEEOBtQAU5r0ifjUtHlqo_KxMxuLD8TG4waKJNub7aqU91OdhGSO5nK12l3WgQyUipyXn5K6lvj5DtLBS2Grof285QeJG8kNeTEN7454NlCAGUbCwTDdGnPzOwnCEkvvKRGPVkiuCGyDTlQ&pcurl=https://www.wego.com/hotels-handoff/searches/CTU/2026-04-19/2026-04-20?guests%3D2%26wego_hotel_id%3D3181713%26bow_only%3Dtrue%26ts_code%3D2f2fc%26wg_source%3Dmeta_distribution%26wg_medium%3Dgha%26wg_campaign%3Dfbl%26wego_currency%3DCNY%26ulang%3Den%26wego_price%3DVVNEOjczLjMyOmZmMzY2NjhiMTVkZjRkY2JkZjEyMjViZDJlMDdjZDBjMzgxYjIyMzcxNDU0N2JiZDAyYWMzNzcwOWMyMGRlMzc6YXB5YWN3Z3Bhd3E6MTc3NTM0NTEwODpEOlVTOjEyOTBlMTA1YTM4YTVkNGY6MjowOnRydWU6ZmFsc2U6Ug%253D%253D%26provider%3DaG90ZWxzLndlZ28uY29t%26no_app_links%3Dtrue&s=AD1XQnkr7MVl38qr1BGZl3zhRFAw&ap=1",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/056bc8ad-af15-4ca3-b777-4ad816966428.png",
+      "num_guests": 2,
+      "rate_per_night": {
+        "lowest": "CN¥505",
+        "extracted_lowest": 505
+      },
+      "total_rate": {
+        "lowest": "CN¥505",
+        "extracted_lowest": 505
+      }
+    }
+  ],
+  "typical_price_range": {
+    "extracted_lowest": 189,
+    "extracted_highest": 252
+  },
+  "nearby_places": [
+    {
+      "category": "Point of interest",
+      "name": "Three Forks Lake Scenic Area",
+      "link": "https://www.google.com/search?q=Three+Forks+Lake+Scenic+Area&stick=H4sIAAAAAAAAAONgFmJQ4tZP1zcsScs2Kqo01VLMTrbSz8lPTizJzM-DM6wSS0qKEpNBzGIA8NT9rDQAAAA#fpstate=trskp&trifp=kpq%253DThree%252BForks%252BLake%252BScenic%252BArea%2526skpm%253D/g/1tfk2ry5%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwep3u7e_c6RbfziYklif8JPqBIob-zy_P7cqRHF4JoLEWGPOfMyMghYwUyDVkDPgau2W-ivVT-uUgc-RzqWI9VcMfe5VNMYWCpGt2zrQLhvBKtNx-odhSsJYcJxwSp4RHd7tGlLhfEEDdinQ=w160-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "10 min"
+        }
+      ],
+      "rating": 4.3,
+      "reviews": 3,
+      "gps_coordinates": {
+        "latitude": 30.297883,
+        "longitude": 104.29752599999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Danjingtai",
+      "link": "https://www.google.com/search?q=Danjingtai&stick=H4sIAAAAAAAAAONgFmJQ4tVP1zc0LDQxyykrMy7QUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgDrlRfVNgAAAA#fpstate=trskp&trifp=kpq%253DDanjingtai%2526skpm%253D/g/11q46lvv3p%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwermiAMZd77VbgaCi2NnXfetVNQD0OE2V30Jb0q07UqJFmfpiipgHjOZPdwLDrvlcAH6lphrtaWi4VJ0RAqIoam6a6swjWZLcHvnf-v0VlpYofG1Z87oZ464RLS8nA0XJ5R2Am3r=w160-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "19 min"
+        }
+      ],
+      "rating": 4,
+      "reviews": 4,
+      "gps_coordinates": {
+        "latitude": 30.3509748,
+        "longitude": 104.25518249999999
+      }
+    },
+    {
+      "category": "Airport",
+      "name": "Chengdu Tianfu International",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "30 min"
+        }
+      ],
+      "gps_coordinates": {
+        "latitude": 30.2908333,
+        "longitude": 104.44361099999999
+      }
+    },
+    {
+      "category": "Airport",
+      "name": "Chengdu Shuangliu International Airport",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "1 hr 4 min"
+        }
+      ],
+      "gps_coordinates": {
+        "latitude": 30.5786111,
+        "longitude": 103.947222
+      }
+    }
+  ],
+  "hotel_class": "5-star hotel",
+  "extracted_hotel_class": 5,
+  "images": [
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweqfIP7mexbvAPrGtSAamg2KViJdefpfj42Axs6ALNL7gmmNk8ZRBCFMea_5srSiYT1pfaiUNkPPOHb80L8DV-W-13lFRtW0oRGZidyJSRDEeY3zlXg6djRMh6YZySrJZiJQlug_=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweqfIP7mexbvAPrGtSAamg2KViJdefpfj42Axs6ALNL7gmmNk8ZRBCFMea_5srSiYT1pfaiUNkPPOHb80L8DV-W-13lFRtW0oRGZidyJSRDEeY3zlXg6djRMh6YZySrJZiJQlug_=s10000"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhFv4saCOfIeZpRzDWVEMYRkRnSPTd2AruTTxDBYPxOD8b8xbhdAfwuIynKrdGWj-fP2SZgJLxlwhidMo7E0fl30984VRCpBt1pbLW7bifLnmtrtbc1oRBRHdcw8BanOugY3m7bJs7KmP0sPvmblhm_eEsTTASTuJXxoWC4hxC4PWM0JbHh4y624=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://i.giatamedia.com/m.php?m=AQABAAAAla4KAPqZ8gYFAI6tWZdKgnta7KlwPL7UGls"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhFFAjPDrEkD8rfR3H2zulAQOmPwwxdCo1ecUIgyw4VNprkKjTg6ZPBDV-yg7IX_cCh0FpWGMeDeMNJQv4l6bv7a8jmBPd7ps5GFXA6jq7YI3cDYE28fop_eWJ4ZJ-WS-WoZyqGofTwA3Sp2qsQNOdQZZ1K8viIkbWZmPbeo_bdiQvb-w9mG3AnT=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://photos.hotelbeds.com/giata/original/10/1030412/1030412a_hb_a_011_20250312_074851.jpg?20250312084851?20250628114355"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhHrdBYpI14O802oh-79wYg1a-6b9YGKkXSlqWWsO2vsnBaZjz71dSuHc-5-3suon74JfZPTA30DcZj-ZiFtxQrLrdKQPDhI28vfAZh3_Ac_oj-zyqw9SupBGabMWJCug1fcEIl3Yv2wZqFFjkGaxyeuTcGedRf4hvtmVNnQRf8v5u9b4QHn4flBrg=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/1/0/205/787/97/AppmyAQYX0qAng80kpUMcg_c0b6_rs_01_p_3000x2250_O.jpg"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhEHaplaOEJxKgOfoVelGfhVs-O8G_vUlc79KE0xGtWKxBycUILOoCerT7Gu48zPBv8EwsqJKih5NWYfeJF3nrUqIcJoMUMxsfmLD-PF4YJXOOya6QcUAQoAtExsKgGG44N4E7kPPHBXftXDYJFUKO46I5lX3pWb1mLG6Jf0G9afMSGC7lAAeEzrCw=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://photos.hotelbeds.com/giata/original/10/1030412/1030412a_hb_k_010_20250312_074939.jpg?20250312084939?20250628114354"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhGxXvRa2h75b_gHLdzYISjOrDcmVAfh-ckGWQKfpPcMQvn-R71gRe-QwzBoQp2TaeFA1L21MZkhftuxyLt3dxfpXwN3iIdYDHdicmTjPj2JlBw49r-xcDa6TOHVda8llcWN4ZIv3ffuIfbcU-3EGBjNDZ4esHrU6aYxZEmXaElgavzkqSbXDQyk=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/1/0/205/787/913/Tlk575ZXuE67QD0Kf8UZAQ_c0b6_fi_00_p_3000x2250_O.jpg"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhEm1m2temQxjeh5A1CQKvoxyLRKKF6zb1o87JDVjNT1kX_CD_18aRrxBWv7pwpklspXbzFUWPl0ytuuzv6cckYbJj9eo37t2ozHRXggEyg8tmFYKHvlQpLyyR6FNnjy5YpDXaZmYZbtOAlvx7WVq4uz3yBQmnlz7dZ8vVQfeZ9eZud04MMqoqpD=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://photos.hotelbeds.com/giata/original/10/1030412/1030412a_hb_a_002.jpg?20241211090554?20250628114355"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhEar3d2iYWW0yViqymiOlTsC4ASKGIZ7swqZjkLLi8fJFywyVxVJPW_YFxFG2b1lA83ikPmzZo1RZ8IwVuPG2kWR3H7cjXQpsX8EV47jwyRsr_BNrpsyK1IPgvj-hFJ_QA0Os8tUbdQqgYJpUBTH9OeHSy1nP7dMdKxqAyuUNIosqftC6bbtfrr-w=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://photos.hotelbeds.com/giata/original/10/1030412/1030412a_hb_ro_033_20250312_074904.jpg?20250312084904?20250628114355"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhGdo_N7wXCpunmh6J6O6o6hPz4iwxGTPUJyXj1g3mPMtKHWrugcMrc4dUJHTIDW9iZGMMWxXHUu0xiY40cTtm9h3NEs01F-Gf1ug8o4bZJ4dONDJcJfC6010aGm3QHcGdqQq1bWOWEWTM5Vlv9vFDnREsT45Px57VYItdUChdrhdodYxkHjlm-GCw=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/1/0/205/788/96/UGo0RhgkiQTzwCnKLJjg_c0b6_de_01_p_3000x2250_O.jpg"
+    }
+  ],
+  "overall_rating": 4.4,
+  "reviews": 22,
+  "ratings": [
+    {
+      "stars": 5,
+      "count": 14
+    },
+    {
+      "stars": 4,
+      "count": 5
+    },
+    {
+      "stars": 3,
+      "count": 1
+    },
+    {
+      "stars": 2,
+      "count": 1
+    },
+    {
+      "stars": 1,
+      "count": 1
+    }
+  ],
+  "location_rating": 2.4,
+  "amenities": [
+    "Wi-Fi",
+    "Wi-Fi in public areas",
+    "Restaurant",
+    "Breakfast",
+    "Breakfast buffet",
+    "Smoke-free property",
+    "Front desk",
+    "Concierge",
+    "Full-service laundry",
+    "Elevator",
+    "Wake up calls",
+    "Pool",
+    "Fitness center",
+    "Parking",
+    "English",
+    "Accessible",
+    "Shower",
+    "Air conditioning"
+  ],
+  "excluded_amenities": [
+    "Hot tub"
+  ],
+  "amenities_detailed": {
+    "groups": [
+      {
+        "title": "Internet",
+        "list": [
+          {
+            "title": "Wi-Fi",
+            "label": "free",
+            "available": true
+          },
+          {
+            "title": "Wi-Fi in public areas",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Food & drink",
+        "list": [
+          {
+            "title": "Restaurant",
+            "available": true
+          },
+          {
+            "title": "Breakfast",
+            "available": true
+          },
+          {
+            "title": "Breakfast buffet",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Policies & payments",
+        "list": [
+          {
+            "title": "Smoke-free property",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Services",
+        "list": [
+          {
+            "title": "Front desk",
+            "label": "24 hour",
+            "available": true
+          },
+          {
+            "title": "Concierge",
+            "available": true
+          },
+          {
+            "title": "Full-service laundry",
+            "available": true
+          },
+          {
+            "title": "Elevator",
+            "available": true
+          },
+          {
+            "title": "Wake up calls",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Pools",
+        "list": [
+          {
+            "title": "Pool",
+            "available": true
+          },
+          {
+            "title": "Hot tub",
+            "available": false
+          }
+        ]
+      },
+      {
+        "title": "Wellness",
+        "list": [
+          {
+            "title": "Fitness center",
+            "label": "free",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Parking & transportation",
+        "list": [
+          {
+            "title": "Parking",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Languages spoken",
+        "list": [
+          {
+            "title": "English",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Accessibility",
+        "list": [
+          {
+            "title": "Accessible",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Bathrooms",
+        "list": [
+          {
+            "title": "Shower",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Rooms",
+        "list": [
+          {
+            "title": "Air conditioning",
+            "available": true
+          }
+        ]
+      }
+    ],
+    "popular": [
+      {
+        "title": "Pool",
+        "available": true
+      },
+      {
+        "title": "Wi-Fi",
+        "label": "free",
+        "available": true
+      },
+      {
+        "title": "Air conditioning",
+        "available": true
+      },
+      {
+        "title": "Breakfast",
+        "available": true
+      }
+    ]
+  },
+  "sustainability": {
+    "groups": [
+      {
+        "title": "Eco certifications",
+        "list": [
+          {
+            "title": "China Hospitality Association",
+            "available": true
+          }
+        ]
+      }
+    ]
+  },
+  "eco_certified": true,
+  "other_reviews": [
+    {
+      "source": "all.accor.com",
+      "source_icon": "//www.gstatic.com/travel-hotels/branding/icon_default.png",
+      "source_rating": {
+        "score": 4.599999904632568,
+        "max_score": 5
+      },
+      "reviews": 115,
+      "user_review": {
+        "username": "Y. Y. S.",
+        "date": "3 months ago",
+        "rating": {
+          "score": 5,
+          "max_score": 5
+        },
+        "comment": "Great service, convenient location."
+      },
+      "source_number": 100235301,
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkI047nj9ar36IiGg0vZy8xMWxja3R3N25nEAE&source_number=100235301"
+    },
+    {
+      "source": "Trip.com",
+      "source_icon": "https://www.gstatic.com/travel-hotels/branding/b8089cb0-34b4-458c-8749-9bc4614baba4.png",
+      "source_rating": {
+        "score": 4.800000190734863,
+        "max_score": 5
+      },
+      "reviews": 763,
+      "user_review": {
+        "username": "Trip.com Member",
+        "date": "3 months ago",
+        "rating": {
+          "score": 4.199999809265137,
+          "max_score": 5
+        },
+        "comment": "the room was clean and the hotel service is good. Location is near to the airport too"
+      },
+      "source_number": 84,
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkI047nj9ar36IiGg0vZy8xMWxja3R3N25nEAE&source_number=84"
+    }
+  ],
+  "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkI047nj9ar36IiGg0vZy8xMWxja3R3N25nEAE",
+  "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkI047nj9ar36IiGg0vZy8xMWxja3R3N25nEAE"
+}

@@ -1,0 +1,2475 @@
+{
+  "count": 3221,
+  "per_page": 30,
+  "current_page": 6,
+  "total_pages": 108,
+  "next": "https://tripadvisor-scraper-api.omkar.cloud/restaurants/list?query=297463&page=7&establishment_types=restaurants&locale=en-US",
+  "previous": "https://tripadvisor-scraper-api.omkar.cloud/restaurants/list?query=297463&page=5&establishment_types=restaurants&locale=en-US",
+  "results": [
+    {
+      "tripadvisor_entity_id": 11815734,
+      "name": "McDonald's (Guangchang)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d11815734-Reviews-McDonald_s_Guangchang-Chengdu_Sichuan.html",
+      "rating": 3.7,
+      "reviews": 3,
+      "phone": "+86 28 8671 7828",
+      "menu_link": "http://www.mcdonalds.com.cn/index/Food/menu/burger",
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/99/82/55/mcdonald-s-guangchang.jpg",
+      "award": null,
+      "address": {
+        "address": "2/F, Xiangxieli Shopping Mall, No.61 Renmin East Road, Chengdu 3450014 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "3450014"
+      },
+      "coordinates": null,
+      "price_range": null,
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": null,
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Average food but very friendly customer service",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d11815734-r549393054-McDonald_s_Guangchang-Chengdu_Sichuan.html"
+        },
+        {
+          "snippet_text": "草莓冰淇淋颜值爆棚！",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d11815734-r680438495-McDonald_s_Guangchang-Chengdu_Sichuan.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 3380743,
+      "name": "Gingko Jinge",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d3380743-Reviews-Gingko_Jinge-Chengdu_Sichuan.html",
+      "rating": 4.6,
+      "reviews": 7,
+      "phone": null,
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0a/fa/4c/7b/view-from-outside.jpg",
+      "award": null,
+      "address": {
+        "address": "2 Jinli Zhong Lu, Chengdu China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 30.64981,
+        "longitude": 104.05665
+      },
+      "price_range": null,
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "Italian",
+        "Chinese",
+        "Japanese"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Being in the Szechwan province we wanted spicy local food. We got our tour...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d3380743-r582607213-Gingko_Jinge-Chengdu_Sichuan.html"
+        },
+        {
+          "snippet_text": "Dim Sum Heaven",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d3380743-r947551466-Gingko_Jinge-Chengdu_Sichuan.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 25360838,
+      "name": "Crescendo@Fields",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d25360838-Reviews-Crescendo_Fields-Chengdu_Sichuan.html",
+      "rating": 5,
+      "reviews": 10,
+      "phone": "+86 28 8587 3303",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/1e/22/40/caption.jpg",
+      "award": null,
+      "address": {
+        "address": "No. 777, Tianfu Second Street Shop 02, Regular Field, Floor B1, Chengdu 610095 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "610095"
+      },
+      "coordinates": {
+        "latitude": 30.57209,
+        "longitude": 104.06631
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "10:30",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "10:30",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "10:30",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "10:30",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "10:30",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "10:30",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "10:30",
+              "close": "23:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Cafe",
+        "European",
+        "Asian",
+        "Fusion",
+        "Dining bars"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Crescendo Chengdu",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d25360838-r964244635-Crescendo_Fields-Chengdu_Sichuan.html"
+        },
+        {
+          "snippet_text": "成都必打卡店铺！",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d25360838-r914893590-Crescendo_Fields-Chengdu_Sichuan.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 21344571,
+      "name": "Spark Rooftop Bar",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d21344571-Reviews-Spark_Rooftop_Bar-Chengdu_Sichuan.html",
+      "rating": -1,
+      "reviews": 0,
+      "phone": "+86 28 8861 7799",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1c/36/d7/ff/w.jpg",
+      "award": null,
+      "address": {
+        "address": "300 Jiaozi Avenue Gaoxin District, Chengdu 610000 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "610000"
+      },
+      "coordinates": {
+        "latitude": 30.58314,
+        "longitude": 104.055
+      },
+      "price_range": "$$$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "18:30",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "18:30",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "18:30",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "18:30",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "18:30",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "18:30",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "18:30",
+              "close": "01:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Bar",
+        "Pub"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": null,
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 7007827,
+      "name": "The Lobby Lounge Ritz-Carlton Chengdu",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d7007827-Reviews-The_Lobby_Lounge_Ritz_Carlton_Chengdu-Chengdu_Sichuan.html",
+      "rating": 4.9,
+      "reviews": 77,
+      "phone": "+86 28 8359 9229",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/19/4d/fd/b2/sakura-momoko-afternoon.jpg",
+      "award": null,
+      "address": {
+        "address": "25/F, Ritz-Carlton Chengdu, No.269 Shuncheng Main Street, Qingyang District, Chengdu 610017 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "610017"
+      },
+      "coordinates": {
+        "latitude": 30.663908,
+        "longitude": 104.07027
+      },
+      "price_range": "$$$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": false,
+      "status_text": "Closed now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "14:00",
+              "close": "17:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "14:00",
+              "close": "17:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "14:00",
+              "close": "17:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "14:00",
+              "close": "17:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "14:00",
+              "close": "17:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "14:00",
+              "close": "17:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "14:00",
+              "close": "17:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Bar",
+        "Cafe",
+        "Pub"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "The service by Alice was an amazing 5 Star. I highly recommend it on a visit to...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d7007827-r717900242-The_Lobby_Lounge_Ritz_Carlton_Chengdu-Chengdu_Sichuan.html"
+        },
+        {
+          "snippet_text": "Very Special Afternoon Tea",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d7007827-r941981599-The_Lobby_Lounge_Ritz_Carlton_Chengdu-Chengdu_Sichuan.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 23716072,
+      "name": "Dim Dou Duk Restaurant",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d23716072-Reviews-Dim_Dou_Duk_Restaurant-Chengdu_Sichuan.html",
+      "rating": 4,
+      "reviews": 1,
+      "phone": null,
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/21/1e/e8/44/img-20211024-191301-largejpg.jpg",
+      "award": null,
+      "address": {
+        "address": "Unit 607, 6th Floor, Chengdu Ifs Building, Chengdu China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 30.860407,
+        "longitude": 104.41457
+      },
+      "price_range": null,
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "22:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Chinese",
+        "Contemporary"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Cantonese Style with plenty of substance",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d23716072-r816242335-Dim_Dou_Duk_Restaurant-Chengdu_Sichuan.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 1475222,
+      "name": "BaGuo BuYi (RenMin Nan Road XiaoQu)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d1475222-Reviews-BaGuo_BuYi_RenMin_Nan_Road_XiaoQu-Chengdu_Sichuan.html",
+      "rating": 3.9,
+      "reviews": 13,
+      "phone": "+86 28 8553 1688",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/18/ed/2b/6c/caption.jpg",
+      "award": null,
+      "address": {
+        "address": "63 Shenxianshu South Road, Chengdu China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": ""
+      },
+      "coordinates": {
+        "latitude": 30.60655,
+        "longitude": 104.04944
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "Chinese",
+        "Szechuan"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "you may feel, the girl is having any bones or not in body. Superb Fourth and...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d1475222-r160747229-BaGuo_BuYi_RenMin_Nan_Road_XiaoQu-Chengdu_Sichuan.html"
+        },
+        {
+          "snippet_text": "Good dinning experience",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d1475222-r225203479-BaGuo_BuYi_RenMin_Nan_Road_XiaoQu-Chengdu_Sichuan.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 10772677,
+      "name": "LiXue Hotpot Restaurant (Main Branch)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d10772677-Reviews-LiXue_Hotpot_Restaurant_Main_Branch-Chengdu_Sichuan.html",
+      "rating": 4.5,
+      "reviews": 2,
+      "phone": "+86 153 9762 8901",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/15/a1/f7/1a/capti_r.jpg",
+      "award": null,
+      "address": {
+        "address": "Crossing of Kuanxiangzi, No. 72 Xiatongren Road, Qingyang District, Chengdu China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 30.665281,
+        "longitude": 104.05187
+      },
+      "price_range": null,
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "23:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Chinese"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Our local guide suggest the Hot Pot for lunch. It was very unique as all the...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d10772677-r628552292-LiXue_Hotpot_Restaurant_Main_Branch-Chengdu_Sichuan.html"
+        },
+        {
+          "snippet_text": "辣味極濃",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d10772677-r637830030-LiXue_Hotpot_Restaurant_Main_Branch-Chengdu_Sichuan.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 10586543,
+      "name": "Yue Man Da Jiang Hotpot (Ke Hua)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d10586543-Reviews-Yue_Man_Da_Jiang_Hotpot_Ke_Hua-Chengdu_Sichuan.html",
+      "rating": 4.7,
+      "reviews": 3,
+      "phone": "+86 28 6181 3333",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/19/6c/4a/f1/dancers-celebrating-autumn.jpg",
+      "award": null,
+      "address": {
+        "address": "No. 3 Kehua Middle Road, Wuhou District, Chengdu China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 30.615908,
+        "longitude": 104.07681
+      },
+      "price_range": null,
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Chinese"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "At this meal, we were given insights into the heart and soul of Sichuan...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d10586543-r713717736-Yue_Man_Da_Jiang_Hotpot_Ke_Hua-Chengdu_Sichuan.html"
+        },
+        {
+          "snippet_text": "成都火锅大牌之一",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d10586543-r636667752-Yue_Man_Da_Jiang_Hotpot_Ke_Hua-Chengdu_Sichuan.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 3408713,
+      "name": "HongXing Restaurant (MingZhu)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d3408713-Reviews-HongXing_Restaurant_MingZhu-Chengdu_Sichuan.html",
+      "rating": 4.5,
+      "reviews": 8,
+      "phone": "+86 28 8325 3388",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0d/2b/cb/a2/photo1jpg.jpg",
+      "award": null,
+      "address": {
+        "address": "JianShe North Road 3rd Section 7-9, Chengdu China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": null,
+      "price_range": null,
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "Chinese",
+        "Szechuan"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "I'd visited the Hong Xing Restaurant (Zi Jing branch) on a October Saturday...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d3408713-r424266717-HongXing_Restaurant_MingZhu-Chengdu_Sichuan.html"
+        },
+        {
+          "snippet_text": "Good food at good price in a nice clean restaurant.",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d3408713-r268838550-HongXing_Restaurant_MingZhu-Chengdu_Sichuan.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 13317852,
+      "name": "Yi Ye Yi Shi Jie Vegetarian Hot Pot (Chunuxi)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d13317852-Reviews-Yi_Ye_Yi_Shi_Jie_Vegetarian_Hot_Pot_Chunuxi-Chengdu_Sichuan.html",
+      "rating": 4.7,
+      "reviews": 3,
+      "phone": "+86 28 6249 9711",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/12/b4/3e/4f/photo3jpg.jpg",
+      "award": null,
+      "address": {
+        "address": "1/F, Building 1, No.46 South Kanshi Street, Chengdu China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": null,
+      "price_range": null,
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "Chinese"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "By Happy Cow, I found this little gem. Vegan hotpot for 1 person, cant go...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d13317852-r574681486-Yi_Ye_Yi_Shi_Jie_Vegetarian_Hot_Pot_Chunuxi-Chengdu_Sichuan.html"
+        },
+        {
+          "snippet_text": "Great vegetarian hot pot",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d13317852-r923179129-Yi_Ye_Yi_Shi_Jie_Vegetarian_Hot_Pot_Chunuxi-Chengdu_Sichuan.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 26842195,
+      "name": "Six Senses Hotel Qing Cheng Mountain Moon Bar",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g681034-d26842195-Reviews-Six_Senses_Hotel_Qing_Cheng_Mountain_Moon_Bar-Dujiangyan_Sichuan.html",
+      "rating": 5,
+      "reviews": 1,
+      "phone": "+86 28 8712 6666",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2a/d9/88/38/caption.jpg",
+      "award": null,
+      "address": {
+        "address": "No. 2 Neusoft Avenue, Dujiangyan China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 30.57209,
+        "longitude": 104.06631
+      },
+      "price_range": null,
+      "parent_location": {
+        "tripadvisor_entity_id": 681034,
+        "name": "Dujiangyan"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "14:30",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "14:30",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "14:30",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "14:30",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "14:30",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "14:30",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "14:30",
+              "close": "23:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Bar",
+        "Pub",
+        "Wine Bar",
+        "Gastropub",
+        "Dining bars"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 11776,
+          "name": "Bars & Pubs"
+        },
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Fun and comfortable",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g681034-d26842195-r930246039-Six_Senses_Hotel_Qing_Cheng_Mountain_Moon_Bar-Dujiangyan_Sichuan.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 13287698,
+      "name": "Good Good Mexican Grill (Tongzilin)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d13287698-Reviews-Good_Good_Mexican_Grill_Tongzilin-Chengdu_Sichuan.html",
+      "rating": 4.8,
+      "reviews": 5,
+      "phone": "+86 177 1613 7735",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/88/a8/39/getlstd-property-photo.jpg",
+      "award": null,
+      "address": {
+        "address": "No.9-14 Tongzilin South Road, Chengdu China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": null,
+      "price_range": "$",
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "08:00",
+              "close": "23:30"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "08:00",
+              "close": "23:30"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "08:00",
+              "close": "23:30"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "08:00",
+              "close": "23:30"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "08:00",
+              "close": "23:30"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "08:00",
+              "close": "23:30"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "08:00",
+              "close": "23:30"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Mexican",
+        "American",
+        "Southwestern",
+        "Latin",
+        "Fast Food"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Good Good gets us through our taco craving periods ( until we can head back to...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d13287698-r591541936-Good_Good_Mexican_Grill_Tongzilin-Chengdu_Sichuan.html"
+        },
+        {
+          "snippet_text": "Best burrito I’ve had in china",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d13287698-r792471511-Good_Good_Mexican_Grill_Tongzilin-Chengdu_Sichuan.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 14889453,
+      "name": "Din Tai Fung - Chengdu Yuan Yang Tai Gu Li Dian",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d14889453-Reviews-Din_Tai_Fung_Chengdu_Yuan_Yang_Tai_Gu_Li_Dian-Chengdu_Sichuan.html",
+      "rating": -1,
+      "reviews": 0,
+      "phone": "+86 28 8658 6878",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/daodao/photo-o/1a/11/9e/a9/caption.jpg",
+      "award": null,
+      "address": {
+        "address": "No. 8, Zhong Sha Mao Street, Jinjiang District Shop 2340 2nd floor, Chengdu 610000 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "610000"
+      },
+      "coordinates": null,
+      "price_range": "$$$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "Chinese"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": null,
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 4107777,
+      "name": "JinYue By Christophe Dufosse French restaurant",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d4107777-Reviews-JinYue_By_Christophe_Dufosse_French_restaurant-Chengdu_Sichuan.html",
+      "rating": 4.7,
+      "reviews": 12,
+      "phone": null,
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/04/51/4f/7c/jinyue-by-christophe.jpg",
+      "award": null,
+      "address": {
+        "address": "5F VIP Building of JingJiang Hotel N.80 Renmin Road South Av., Chengdu China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 30.648018,
+        "longitude": 104.06393
+      },
+      "price_range": "$$$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "French"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "The atmosphere is sober yet elegant and and tableware excellent with white...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d4107777-r431666812-JinYue_By_Christophe_Dufosse_French_restaurant-Chengdu_Sichuan.html"
+        },
+        {
+          "snippet_text": "The Best meal I ever had in my Life ",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d4107777-r371322916-JinYue_By_Christophe_Dufosse_French_restaurant-Chengdu_Sichuan.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 15293179,
+      "name": "1982 Lobby Lounge",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d15293179-Reviews-1982_Lobby_Lounge-Chengdu_Sichuan.html",
+      "rating": 5,
+      "reviews": 41,
+      "phone": "+86 28 8782 6666",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/16/16/f1/69/1982-1982-lobby-lounge.jpg",
+      "award": null,
+      "address": {
+        "address": "No.1 Xixin Avenue, Jinniu District 1/F, Crowne Plaza Chengdu West, Chengdu 610000 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "610000"
+      },
+      "coordinates": null,
+      "price_range": "$$$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "Cafe"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "点心",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d15293179-r843621601-1982_Lobby_Lounge-Chengdu_Sichuan.html"
+        },
+        {
+          "snippet_text": "旅游",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d15293179-r762253562-1982_Lobby_Lounge-Chengdu_Sichuan.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 12707089,
+      "name": "Table- All day Dining Restaurant",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d12707089-Reviews-Table_All_day_Dining_Restaurant-Chengdu_Sichuan.html",
+      "rating": 4.5,
+      "reviews": 2,
+      "phone": "+86 28 6101 3777",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/10/3b/2c/c7/table-all-day-dining.jpg",
+      "award": null,
+      "address": {
+        "address": "No.19 Dongyu Street, Jinjiang District 8/F, JW Marriott Hotel Chengdu, Chengdu 610000 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "610000"
+      },
+      "coordinates": null,
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "Steakhouse",
+        "Seafood",
+        "Barbecue",
+        "Sushi"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Fabulous Food",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d12707089-r578001563-Table_All_day_Dining_Restaurant-Chengdu_Sichuan.html"
+        },
+        {
+          "snippet_text": "豐盛的早餐選擇",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d12707089-r699844912-Table_All_day_Dining_Restaurant-Chengdu_Sichuan.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 3679795,
+      "name": "A Boluza",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d3679795-Reviews-A_Boluza-Chengdu_Sichuan.html",
+      "rating": 4.2,
+      "reviews": 13,
+      "phone": "+86 28 6138 0372",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0d/f1/e0/47/photo0jpg.jpg",
+      "award": null,
+      "address": {
+        "address": "31A-48 Section 4 Renmin South Road, Chengdu 610000 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "610000"
+      },
+      "coordinates": {
+        "latitude": 30.61588,
+        "longitude": 104.0511
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:00"
+            },
+            {
+              "open": "17:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:00"
+            },
+            {
+              "open": "17:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:00"
+            },
+            {
+              "open": "17:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:00"
+            },
+            {
+              "open": "17:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:00"
+            },
+            {
+              "open": "17:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:00"
+            },
+            {
+              "open": "17:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:00"
+            },
+            {
+              "open": "17:00",
+              "close": "22:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Italian",
+        "Pizza",
+        "European"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Place doesn’t look much from the outside and it’s a bit rough and ready but the...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d3679795-r683837054-A_Boluza-Chengdu_Sichuan.html"
+        },
+        {
+          "snippet_text": "Best Italian in Chengdu ",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d3679795-r524205741-A_Boluza-Chengdu_Sichuan.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 3408956,
+      "name": "Renhe Spring Four Seasons Gourmet Promenade",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d3408956-Reviews-Renhe_Spring_Four_Seasons_Gourmet_Promenade-Chengdu_Sichuan.html",
+      "rating": 4,
+      "reviews": 3,
+      "phone": "+86 28 6150 0888",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/daodao/photo-s/04/44/73/60/caption.jpg",
+      "award": null,
+      "address": {
+        "address": "2nd Ring Road West 2nd Section 19, RenHe ChunTian Plaza 6 Floor, Chengdu China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 30.667732,
+        "longitude": 104.1115
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "02:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "02:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "02:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "02:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "02:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "02:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "02:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Japanese",
+        "International",
+        "Sushi",
+        "Fusion",
+        "Healthy"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "菜品豐富多樣，自助餐首選",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d3408956-r456814444-Renhe_Spring_Four_Seasons_Gourmet_Promenade-Chengdu_Sichuan.html"
+        },
+        {
+          "snippet_text": "还不错",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d3408956-r193703762-Renhe_Spring_Four_Seasons_Gourmet_Promenade-Chengdu_Sichuan.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 15012373,
+      "name": "Nanmen Craft Brewery & Restaurant",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d15012373-Reviews-Nanmen_Craft_Brewery_Restaurant-Chengdu_Sichuan.html",
+      "rating": 3.8,
+      "reviews": 12,
+      "phone": "+86 28 8508 2366",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/27/f7/2d/6a/caption.jpg",
+      "award": null,
+      "address": {
+        "address": "No. 8 Tongzilin South Road Close to the Tongzilin Road and Tongxi Road Intersection, Chengdu 610000 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "610000"
+      },
+      "coordinates": {
+        "latitude": 30.612156,
+        "longitude": 104.06036
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "American",
+        "Brew Pub",
+        "Bar",
+        "Fast Food",
+        "Pub",
+        "Gastropub"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "I wasn't expecting much at first because craft beer in CHina isn't big but boy...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d15012373-r605588203-Nanmen_Craft_Brewery_Restaurant-Chengdu_Sichuan.html"
+        },
+        {
+          "snippet_text": "Beer yes, Food No.",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d15012373-r747904227-Nanmen_Craft_Brewery_Restaurant-Chengdu_Sichuan.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 3408914,
+      "name": "PanSunShi",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d3408914-Reviews-PanSunShi-Chengdu_Sichuan.html",
+      "rating": 4.2,
+      "reviews": 5,
+      "phone": "+86 28 8675 0609",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/15/30/ea/0f/reservation-card.jpg",
+      "award": null,
+      "address": {
+        "address": "HuaXing Street 64, Chengdu China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 30.65951,
+        "longitude": 104.08017
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "Chinese",
+        "Szechuan"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "The restaurant was nice and clean and the servers were very efficient in taking...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d3408914-r720598217-PanSunShi-Chengdu_Sichuan.html"
+        },
+        {
+          "snippet_text": "Excellent Schezuan dinner ",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d3408914-r629348752-PanSunShi-Chengdu_Sichuan.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 15263915,
+      "name": "Cai Feng Lou (Crowne Plaza Chengdu Wenjiang)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d15263915-Reviews-Cai_Feng_Lou_Crowne_Plaza_Chengdu_Wenjiang-Chengdu_Sichuan.html",
+      "rating": 5,
+      "reviews": 70,
+      "phone": "+86 28 8262 8888",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/15/37/92/c0/caption.jpg",
+      "award": null,
+      "address": {
+        "address": "No.619A North Phoenix Street, Wenjiang District 1/F, Crowne Plaza Chengdu Wenjiang, Chengdu 611130 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "611130"
+      },
+      "coordinates": {
+        "latitude": 30.730862,
+        "longitude": 103.971085
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Chinese"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "很不错的点心自助",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d15263915-r788556047-Cai_Feng_Lou_Crowne_Plaza_Chengdu_Wenjiang-Chengdu_Sichuan.html"
+        },
+        {
+          "snippet_text": "出差",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d15263915-r786616606-Cai_Feng_Lou_Crowne_Plaza_Chengdu_Wenjiang-Chengdu_Sichuan.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 3408945,
+      "name": "South Beauty (ZiJing North Road)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d3408945-Reviews-South_Beauty_ZiJing_North_Road-Chengdu_Sichuan.html",
+      "rating": 4.4,
+      "reviews": 18,
+      "phone": "+86 28 8517 1122",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0b/7e/99/2f/chicken.jpg",
+      "award": null,
+      "address": {
+        "address": "2/F, Zijing Cinema, No.2 Zijing North Road, High-tech Zone, Chengdu China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 30.62111,
+        "longitude": 104.05433
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Chinese",
+        "Szechuan"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "South Beauty is a chain of upscale restaurants all over China. The food is...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d3408945-r255860131-South_Beauty_ZiJing_North_Road-Chengdu_Sichuan.html"
+        },
+        {
+          "snippet_text": "Reliable Sichuan restaurant...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d3408945-r642785000-South_Beauty_ZiJing_North_Road-Chengdu_Sichuan.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 22639266,
+      "name": "Tao De Casserole (Shuhan Road)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d22639266-Reviews-Tao_De_Casserole_Shuhan_Road-Chengdu_Sichuan.html",
+      "rating": 4,
+      "reviews": 1,
+      "phone": "+86 28 8351 8889",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1d/f4/f8/51/img-20210916-185754-largejpg.jpg",
+      "award": null,
+      "address": {
+        "address": "No. 494, Shuhan Road, Section No. 2 Jinniu District, Chengdu China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": null,
+      "price_range": null,
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": null,
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "地元で人気の四川料理店",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d22639266-r810230263-Tao_De_Casserole_Shuhan_Road-Chengdu_Sichuan.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 4675749,
+      "name": "ChuanXi BaZi Hotpot (ShuHan)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d4675749-Reviews-ChuanXi_BaZi_Hotpot_ShuHan-Chengdu_Sichuan.html",
+      "rating": 4.4,
+      "reviews": 12,
+      "phone": "+86 28 8779 9517",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/daodao/photo-o/0f/c4/f1/13/caption.jpg",
+      "award": null,
+      "address": {
+        "address": "JinNiuQu Shu Xing XiJie 16Hao, Chengdu China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 30.68787,
+        "longitude": 104.02667
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "Chinese",
+        "Szechuan"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Excellent Chengdu Style Hotpot",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d4675749-r437910065-ChuanXi_BaZi_Hotpot_ShuHan-Chengdu_Sichuan.html"
+        },
+        {
+          "snippet_text": "美味的火鍋，四川的誘惑",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d4675749-r634750152-ChuanXi_BaZi_Hotpot_ShuHan-Chengdu_Sichuan.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 7003710,
+      "name": "Da DongBei",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d7003710-Reviews-Da_DongBei-Chengdu_Sichuan.html",
+      "rating": 5,
+      "reviews": 4,
+      "phone": "+86 28 6672 5380",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/10/7b/61/66/da-dongbei.jpg",
+      "award": null,
+      "address": {
+        "address": "2/F, No.12-2 Wuhouci Heng Street, Wuhou District, Chengdu China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 30.64064,
+        "longitude": 104.04736
+      },
+      "price_range": null,
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "Chinese",
+        "NorthEastern Chinese"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "The food was great and not expensive, a 3 big dishes meal and rice cost 41...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d7003710-r243779398-Da_DongBei-Chengdu_Sichuan.html"
+        },
+        {
+          "snippet_text": "Yummy",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d7003710-r449459377-Da_DongBei-Chengdu_Sichuan.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 7053735,
+      "name": "Tan Yu -Tan Huo Kao Yu (ChengDu Raffles)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d7053735-Reviews-Tan_Yu_Tan_Huo_Kao_Yu_ChengDu_Raffles-Chengdu_Sichuan.html",
+      "rating": 4,
+      "reviews": 12,
+      "phone": "+86 28 8510 1783",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/09/c1/9d/b5/caption.jpg",
+      "award": null,
+      "address": {
+        "address": "B211, Raffles Plaza, No.3 Section 4, Renmin South Road, Wuhou District, Chengdu China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 30.61973,
+        "longitude": 104.06694
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "Seafood",
+        "Barbecue"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Great place for mala fish and meat skewers",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d7053735-r1023429360-Tan_Yu_Tan_Huo_Kao_Yu_ChengDu_Raffles-Chengdu_Sichuan.html"
+        },
+        {
+          "snippet_text": "Taste Very Good",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d7053735-r282911929-Tan_Yu_Tan_Huo_Kao_Yu_ChengDu_Raffles-Chengdu_Sichuan.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 4675693,
+      "name": "Pankoo (FuLi TianHui)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d4675693-Reviews-Pankoo_FuLi_TianHui-Chengdu_Sichuan.html",
+      "rating": 4.3,
+      "reviews": 7,
+      "phone": "+86 28 8671 7079",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/daodao/photo-s/05/e6/93/c0/caption.jpg",
+      "award": null,
+      "address": {
+        "address": "QingYangQu Shun Cheng DaJie 289Hao Fu LiTian Hui mall6 Lou 6029c PuWei, Chengdu China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 30.6659,
+        "longitude": 104.07094
+      },
+      "price_range": null,
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "Asian",
+        "Korean"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "比較有特色哦",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d4675693-r421775989-Pankoo_FuLi_TianHui-Chengdu_Sichuan.html"
+        },
+        {
+          "snippet_text": "好吃",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d4675693-r209137269-Pankoo_FuLi_TianHui-Chengdu_Sichuan.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 3408493,
+      "name": "Eight Trees",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d3408493-Reviews-Eight_Trees-Chengdu_Sichuan.html",
+      "rating": 4.4,
+      "reviews": 19,
+      "phone": "+86 28 8669 9060",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0d/88/78/86/photo3jpg.jpg",
+      "award": null,
+      "address": {
+        "address": "XiHuaMen Street 25, PingAn Alley 9, Chengdu China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 30.66454,
+        "longitude": 104.06245
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "21:30"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Asian",
+        "Wine Bar"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "8 Trees has a relaxing, pleasant interior with dark wood, long stand-up bar...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d3408493-r237527130-Eight_Trees-Chengdu_Sichuan.html"
+        },
+        {
+          "snippet_text": "Very good",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d3408493-r385973080-Eight_Trees-Chengdu_Sichuan.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 28148614,
+      "name": "Fang Xian Jing",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g297463-d28148614-Reviews-Fang_Xian_Jing-Chengdu_Sichuan.html",
+      "rating": 3,
+      "reviews": 3,
+      "phone": null,
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/51/97/c2/caption.jpg",
+      "award": null,
+      "address": {
+        "address": "Courtyard 5, 16 Majia Garden Road, Chengdu China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 30.68132,
+        "longitude": 104.05287
+      },
+      "price_range": null,
+      "parent_location": {
+        "tripadvisor_entity_id": 297463,
+        "name": "Chengdu"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "Chinese"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Worst Michelin Restaurant ever",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d28148614-r1035780516-Fang_Xian_Jing-Chengdu_Sichuan.html"
+        },
+        {
+          "snippet_text": "An experience",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g297463-d28148614-r1023436012-Fang_Xian_Jing-Chengdu_Sichuan.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    }
+  ]
+}

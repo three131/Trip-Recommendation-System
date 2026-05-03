@@ -1,0 +1,3832 @@
+{
+  "count": 10000,
+  "per_page": 30,
+  "current_page": 1,
+  "total_pages": 334,
+  "next": "https://tripadvisor-scraper-api.omkar.cloud/restaurants/list?query=308272&establishment_types=restaurants&locale=en-US&page=2",
+  "previous": null,
+  "results": [
+    {
+      "tripadvisor_entity_id": 10839793,
+      "name": "The Fellas Terrace",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d10839793-Reviews-The_Fellas_Terrace-Shanghai.html",
+      "rating": 4.7,
+      "reviews": 549,
+      "phone": "+86 189 1615 8480",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/e9/d0/5f/classy-glamour-atmosphere.jpg",
+      "award": {
+        "award_name": "Travelers Choice",
+        "year": 2025,
+        "award_type": "travelers_choice"
+      },
+      "address": {
+        "address": "7/F, No.7 Yan'an East Road, Huangpu District At The Bund, Shanghai 200002 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "200002"
+      },
+      "coordinates": {
+        "latitude": 31.234648,
+        "longitude": 121.486755
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "02:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "02:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "01:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Italian",
+        "Mediterranean"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "All was perfect at the fellas from the food to the service and the atmosphere...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d10839793-r784589650-The_Fellas_Terrace-Shanghai.html"
+        },
+        {
+          "snippet_text": "... food and the best ￹limoncello￻ in town.",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d10839793-r953084654-The_Fellas_Terrace-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 2661749,
+      "name": "Jin Xuan Chinese Restaurant",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d2661749-Reviews-Jin_Xuan_Chinese_Restaurant-Shanghai.html",
+      "rating": 4.9,
+      "reviews": 1257,
+      "phone": "+86 21 2020 1717",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/07/ab/96/32/jin-xuan.jpg",
+      "award": null,
+      "address": {
+        "address": "PudongShanghai ifc mall, No.8 Century Avenue, Lujiazui, Pudong 53 Floor, The Ritz-Carlton Shanghai, Pudong, Shanghai 200120 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "200120"
+      },
+      "coordinates": {
+        "latitude": 31.23663,
+        "longitude": 121.501305
+      },
+      "price_range": "$$$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:00"
+            },
+            {
+              "open": "17:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:00"
+            },
+            {
+              "open": "17:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:00"
+            },
+            {
+              "open": "17:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:00"
+            },
+            {
+              "open": "17:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:00"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "00:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "00:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "21:30"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Chinese",
+        "Asian",
+        "Cantonese",
+        "Shanghai",
+        "Hong Kong"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "The server gave us two Chinese desserts, chilled mango ￹soup￻, as a birthday gi...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d2661749-r983811938-Jin_Xuan_Chinese_Restaurant-Shanghai.html"
+        },
+        {
+          "snippet_text": "Jin Xuan is the exception. Fantastic...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d2661749-r701795873-Jin_Xuan_Chinese_Restaurant-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 1533218,
+      "name": "Yang' s Fry-Dumpling（Wujiang Store)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d1533218-Reviews-Yang_s_Fry_Dumpling_Wujiang_Store-Shanghai.html",
+      "rating": 4.4,
+      "reviews": 624,
+      "phone": "+86 21 6136 1391",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/b9/de/4c/caption.jpg",
+      "award": null,
+      "address": {
+        "address": "No.269, Wujiang Road F2, Huangpuhui, Shanghai China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": ""
+      },
+      "coordinates": {
+        "latitude": 31.229143,
+        "longitude": 121.45925
+      },
+      "price_range": "$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "22:30"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Chinese",
+        "Shanghai"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Others like their beef noodles is just normal. Will be back again for their...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d1533218-r708097072-Yang_s_Fry_Dumpling_Wujiang_Store-Shanghai.html"
+        },
+        {
+          "snippet_text": "Great taste",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d1533218-r631199019-Yang_s_Fry_Dumpling_Wujiang_Store-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 2293276,
+      "name": "Lost Heaven on the Bund",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d2293276-Reviews-Lost_Heaven_on_the_Bund-Shanghai.html",
+      "rating": 4.3,
+      "reviews": 2085,
+      "phone": "+86 21 6330 0967",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/21/86/98/19/caption.jpg",
+      "award": null,
+      "address": {
+        "address": "No.17a Yanan East Road Huangpu District, Shanghai 200002 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "200002"
+      },
+      "coordinates": {
+        "latitude": 31.232433,
+        "longitude": 121.490654
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "13:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "13:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "13:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "13:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "13:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "13:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "13:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Chinese",
+        "Asian",
+        "Yunnan"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "￹Yunnan￻",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d2293276-r996006628-Lost_Heaven_on_the_Bund-Shanghai.html"
+        },
+        {
+          "snippet_text": "But you need to visit Lost Heaven to see...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d2293276-r727602446-Lost_Heaven_on_the_Bund-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 2257238,
+      "name": "Flair Rooftop",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d2257238-Reviews-Flair_Rooftop-Shanghai.html",
+      "rating": 4.8,
+      "reviews": 2643,
+      "phone": "+86 21 2020 1717",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/29/7a/51/55/terrace.jpg",
+      "award": {
+        "award_name": "Travelers Choice",
+        "year": 2025,
+        "award_type": "travelers_choice"
+      },
+      "address": {
+        "address": "58F, The Ritz Carlton Shanghai, Pudong, No. 8 Century Avenue, Lujiazui, Pudong, Shanghai 200120 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "200120"
+      },
+      "coordinates": {
+        "latitude": 31.236746,
+        "longitude": 121.501144
+      },
+      "price_range": "$$$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "14:00",
+              "close": "16:30"
+            },
+            {
+              "open": "17:30",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "14:00",
+              "close": "16:30"
+            },
+            {
+              "open": "17:30",
+              "close": "01:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Bar"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Flair is still as good as ever，The drinks are pretty good，The service is very...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d2257238-r773741352-Flair_Rooftop-Shanghai.html"
+        },
+        {
+          "snippet_text": "-",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d2257238-r1052137673-Flair_Rooftop-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 25233314,
+      "name": "7 Yakitori Bistro",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d25233314-Reviews-7_Yakitori_Bistro-Shanghai.html",
+      "rating": 4.9,
+      "reviews": 71,
+      "phone": "+86 136 7178 3808",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/28/24/ed/09/dining-table.jpg",
+      "award": null,
+      "address": {
+        "address": "1st Floor, No.7 Yan An Dong Lu Huangpu District, Shanghai 200001 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "200001"
+      },
+      "coordinates": {
+        "latitude": 31.232576,
+        "longitude": 121.4916
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "01:30"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "01:30"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "00:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Japanese",
+        "Sushi",
+        "Asian",
+        "Grill",
+        "Fusion",
+        "Diner",
+        "Japanese Fusion"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "... welcome back experience at 7 ￹Yakitori￻",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d25233314-r1027080103-7_Yakitori_Bistro-Shanghai.html"
+        },
+        {
+          "snippet_text": "an exceptional dining experience!",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d25233314-r1050014229-7_Yakitori_Bistro-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 33346211,
+      "name": "Taste Of  China",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d33346211-Reviews-Taste_Of_China-Shanghai.html",
+      "rating": 4.9,
+      "reviews": 78,
+      "phone": "+86 150 2148 8899",
+      "menu_link": "https://www.trip.com/tasteofchina",
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/31/6a/94/b5/caption.jpg",
+      "award": null,
+      "address": {
+        "address": "No.270, Henan Middle Road B1, Lg1 - 03, Huangpu District, Shanghai 200001 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "200001"
+      },
+      "coordinates": {
+        "latitude": 31.22222,
+        "longitude": 121.45806
+      },
+      "price_range": "$$$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "15:00"
+            },
+            {
+              "open": "17:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "15:00"
+            },
+            {
+              "open": "17:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "15:00"
+            },
+            {
+              "open": "17:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "15:00"
+            },
+            {
+              "open": "17:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "15:00"
+            },
+            {
+              "open": "17:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "15:00"
+            },
+            {
+              "open": "17:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "15:00"
+            },
+            {
+              "open": "17:00",
+              "close": "22:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Chinese",
+        "Asian",
+        "Shanghai"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "￹beijing duck￻ good taste i love it",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d33346211-r1030847585-Taste_Of_China-Shanghai.html"
+        },
+        {
+          "snippet_text": "A very interesting dining experience",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d33346211-r1042665286-Taste_Of_China-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": true
+    },
+    {
+      "tripadvisor_entity_id": 17487289,
+      "name": "ROOF (The Shanghai EDITION)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d17487289-Reviews-ROOF_The_Shanghai_EDITION-Shanghai.html",
+      "rating": 5,
+      "reviews": 338,
+      "phone": "+86 21 5368 9537",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/daodao/photo-o/17/80/51/40/caption.jpg",
+      "award": null,
+      "address": {
+        "address": "199 East Nanjing Road 29/F, The Shanghai Edition, Huangpu District, Shanghai 200002 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "200002"
+      },
+      "coordinates": {
+        "latitude": 31.2375,
+        "longitude": 121.485886
+      },
+      "price_range": "$$$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "14:30",
+              "close": "17:00"
+            },
+            {
+              "open": "17:30",
+              "close": "00:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "14:30",
+              "close": "17:00"
+            },
+            {
+              "open": "17:30",
+              "close": "00:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "14:30",
+              "close": "17:00"
+            },
+            {
+              "open": "17:30",
+              "close": "00:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "14:30",
+              "close": "17:00"
+            },
+            {
+              "open": "17:30",
+              "close": "00:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "14:30",
+              "close": "17:00"
+            },
+            {
+              "open": "17:30",
+              "close": "00:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "14:30",
+              "close": "17:00"
+            },
+            {
+              "open": "17:30",
+              "close": "00:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "14:30",
+              "close": "17:00"
+            },
+            {
+              "open": "17:30",
+              "close": "00:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Bar",
+        "Gastropub"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "This is the bar you wanna be. The best view of the city and enjoying cocktails...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d17487289-r758724793-ROOF_The_Shanghai_EDITION-Shanghai.html"
+        },
+        {
+          "snippet_text": "A Drink with a view",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d17487289-r1044593489-ROOF_The_Shanghai_EDITION-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [
+        {
+          "provider_id": "15910",
+          "provider_name": "OpenTable",
+          "link": "https://www.tripadvisor.com/Commerce?p=OpenTable&src=232176926&geo=17487289&from=Restaurants&area=reservation_button&slot=1&matchID=1&oos=0&cnt=1&silo=45582&bucket=979641&nrank=1&crank=1&clt=R&ttype=Restaurant&tm=353142720&managed=false&capped=false&gosox=9DMvibDTWdNaFeGYL8QTakyv1LBYZaGpeB4MEHn-hv2mZBN376EHVCGusTIRxmJ8cNwACngSnlc3MS3z8BLVweL6FTuOnnU9MAVkzFtd7LM&cs=1802f398eaa655fd0d3f714d5891764b5",
+          "has_timeslots": true
+        }
+      ],
+      "has_reservation": true,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 6510103,
+      "name": "Hakkasan",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d6510103-Reviews-Hakkasan-Shanghai.html",
+      "rating": 4.5,
+      "reviews": 1137,
+      "phone": "+86 21 6321 5888",
+      "menu_link": "https://hakkasan.com/shanghai/menu/#a-la-carte",
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/06/08/c7/6e/private-dining-room.jpg",
+      "award": null,
+      "address": {
+        "address": "Bund 18, 5/F 18 Zhongshan Dong Yi Lu, Shanghai 200002 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "200002"
+      },
+      "coordinates": {
+        "latitude": 31.23845,
+        "longitude": 121.48973
+      },
+      "price_range": "$$$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:00",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:00",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:00",
+              "close": "22:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Chinese",
+        "Asian",
+        "Contemporary",
+        "Cantonese",
+        "Shanghai",
+        "Hong Kong"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "I had my usual staples, the duck salad, the dim sum and the ribeye. Now for...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d6510103-r713371429-Hakkasan-Shanghai.html"
+        },
+        {
+          "snippet_text": "Amazing experience",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d6510103-r1033772638-Hakkasan-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 5040332,
+      "name": "Latina Brazilian Steakhouse (lujiazui)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d5040332-Reviews-Latina_Brazilian_Steakhouse_lujiazui-Shanghai.html",
+      "rating": 4.7,
+      "reviews": 168,
+      "phone": "+86 21 3383 0577",
+      "menu_link": "https://www.latina-grill.net/latinabrchurrasco",
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/da/0c/7e/restaurant.jpg",
+      "award": null,
+      "address": {
+        "address": "No.165 Lujiazui Huan Road, Shanghai 200120 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "200120"
+      },
+      "coordinates": {
+        "latitude": 31.235327,
+        "longitude": 121.50079
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "15:00"
+            },
+            {
+              "open": "17:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "15:00"
+            },
+            {
+              "open": "17:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "15:00"
+            },
+            {
+              "open": "17:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "15:00"
+            },
+            {
+              "open": "17:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "15:00"
+            },
+            {
+              "open": "17:00",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "15:30"
+            },
+            {
+              "open": "17:00",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "15:30"
+            },
+            {
+              "open": "17:00",
+              "close": "22:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Steakhouse",
+        "Brazilian",
+        "Latin",
+        "Barbecue"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "We like the fresh orange juice more and also Brazilian soft drinks. Personally...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d5040332-r565279254-Latina_Brazilian_Steakhouse_lujiazui-Shanghai.html"
+        },
+        {
+          "snippet_text": "Very good!",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d5040332-r1052183239-Latina_Brazilian_Steakhouse_lujiazui-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 1119977,
+      "name": "Din Tai Fung",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d1119977-Reviews-Din_Tai_Fung-Shanghai.html",
+      "rating": 4.4,
+      "reviews": 1846,
+      "phone": "+86 21 6385 0030",
+      "menu_link": "https://dintaifungusa.com/menu/appetizers/",
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/05/19/d2/67/din-tai-fung-xintiandi.jpg",
+      "award": null,
+      "address": {
+        "address": "Lane 123, Xinye Rd 2/F-15. House 6,South Block Xintiandi,, Shanghai China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 31.219185,
+        "longitude": 121.475395
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "Chinese",
+        "Taiwanese",
+        "Shanghai"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Great food - nice range from ￹dim sum￻, noodles and rice.",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d1119977-r1036722222-Din_Tai_Fung-Shanghai.html"
+        },
+        {
+          "snippet_text": "Their dumplings are wonderful. The...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d1119977-r703997029-Din_Tai_Fung-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 4452229,
+      "name": "Goodfellas",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d4452229-Reviews-Goodfellas-Shanghai.html",
+      "rating": 4.6,
+      "reviews": 1633,
+      "phone": "+86 21 6323 2188",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2e/bd/a4/b4/goodfellas-is-located.jpg",
+      "award": null,
+      "address": {
+        "address": "Waitan, No.7 Yan'an East Road, Huangpu District, Shanghai China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 31.232885,
+        "longitude": 121.49122
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "23:30"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "23:30"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "23:30"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "23:30"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "23:30"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "23:30"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "23:30"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Italian",
+        "Pizza",
+        "European",
+        "Tuscan",
+        "Romana",
+        "Lazio",
+        "Sicilian",
+        "Central-Italian",
+        "Southern-Italian"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "If you miss authentic European food and atmosphere you should definitely visit...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d4452229-r776423469-Goodfellas-Shanghai.html"
+        },
+        {
+          "snippet_text": "Had a ￹tuna￻ carpacia and lamp - all well...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d4452229-r983361495-Goodfellas-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 1550812,
+      "name": "Mr & Mrs Bund - Seafood & Steak House by Paul Pairet",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d1550812-Reviews-Mr_Mrs_Bund_Seafood_Steak_House_by_Paul_Pairet-Shanghai.html",
+      "rating": 4.4,
+      "reviews": 2032,
+      "phone": "+86 21 6323 9898",
+      "menu_link": "http://www.mmbund.com/food/",
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1c/54/d5/ab/mmb-seafood-bar-full.jpg",
+      "award": null,
+      "address": {
+        "address": "No.18 Zhongshan East 1st Road, Huangpu District 6th Floor, Shanghai 200002 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "200002"
+      },
+      "coordinates": {
+        "latitude": 31.240307,
+        "longitude": 121.485245
+      },
+      "price_range": "$$$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "French",
+        "International",
+        "European"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "... toast, the cod bag and the ￹lobster￻ (in lieu of steak as we don't eat meat...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d1550812-r1012759455-Mr_Mrs_Bund_Seafood_Steak_House_by_Paul_Pairet-Shanghai.html"
+        },
+        {
+          "snippet_text": "The ￹fillet steak￻ was perfection and am...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d1550812-r942272876-Mr_Mrs_Bund_Seafood_Steak_House_by_Paul_Pairet-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 15056379,
+      "name": "Yone Restaurant & Bar (the Shanghai Edition)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d15056379-Reviews-Yone_Restaurant_Bar_the_Shanghai_Edition-Shanghai.html",
+      "rating": 4.9,
+      "reviews": 304,
+      "phone": "+86 21 5368 9531",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/16/1e/0e/4e/hiya.jpg",
+      "award": null,
+      "address": {
+        "address": "199 Nanjing Road East, Huangpu District 27F, The Shanghai EDITION, Shanghai 200002 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "200002"
+      },
+      "coordinates": {
+        "latitude": 31.23752,
+        "longitude": 121.485985
+      },
+      "price_range": "$$$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "16:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "16:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "16:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "16:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "16:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "16:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "16:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Japanese"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "We had a great time at Hiya. Location and set up are top notch, trendy place...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d15056379-r720428324-Yone_Restaurant_Bar_the_Shanghai_Edition-Shanghai.html"
+        },
+        {
+          "snippet_text": "Elegant Food with a Great View",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d15056379-r1032631963-Yone_Restaurant_Bar_the_Shanghai_Edition-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [
+        {
+          "provider_id": "15910",
+          "provider_name": "OpenTable",
+          "link": "https://www.tripadvisor.com/Commerce?p=OpenTable&src=232196610&geo=15056379&from=Restaurants&area=reservation_button&slot=1&matchID=1&oos=0&cnt=1&silo=45582&bucket=979641&nrank=1&crank=1&clt=R&ttype=Restaurant&tm=353142720&managed=false&capped=false&gosox=9DMvibDTWdNaFeGYL8QTakyv1LBYZaGpeB4MEHn-hv2mZBN376EHVCGusTIRxmJ8_k6nySVWugKpSGplOQuPvjI1aVUuKzx7k_RfcDj3EB0&cs=10eb278f5619f564ed0ba41d57cfc572d",
+          "has_timeslots": true
+        }
+      ],
+      "has_reservation": true,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 7227449,
+      "name": "Aura Lounge & Jazz Bar (The Ritz-Carlton Shanghai Pudong)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d7227449-Reviews-Aura_Lounge_Jazz_Bar_The_Ritz_Carlton_Shanghai_Pudong-Shanghai.html",
+      "rating": 4.9,
+      "reviews": 1492,
+      "phone": "+86 21 2020 1717",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/ef/ff/c5/aura-lounge-night-view.jpg",
+      "award": null,
+      "address": {
+        "address": "No.8 Century Avenue 52/F, The Ritz-Carlton Shanghai Pudong, Shanghai ifc, Lujiazui, Pudong, Shanghai 200120 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "200120"
+      },
+      "coordinates": {
+        "latitude": 31.236658,
+        "longitude": 121.501335
+      },
+      "price_range": "$$$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "10:00",
+              "close": "23:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Bar",
+        "European"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "No doubt this restaurant and Aura lounge just nearby are among best restaurants...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d7227449-r727427485-Aura_Lounge_Jazz_Bar_The_Ritz_Carlton_Shanghai_Pudong-Shanghai.html"
+        },
+        {
+          "snippet_text": "... the ￹Saint Jacques￻ and Creme Brulee.",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d7227449-r887082595-Aura_Lounge_Jazz_Bar_The_Ritz_Carlton_Shanghai_Pudong-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 1065414,
+      "name": "Ye ShangHai ShangHai (Xintiandi)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d1065414-Reviews-Ye_ShangHai_ShangHai_Xintiandi-Shanghai.html",
+      "rating": 4,
+      "reviews": 385,
+      "phone": "+86 21 6311 2323",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/10/9b/be/11/photo4jpg.jpg",
+      "award": null,
+      "address": {
+        "address": "3/F, Infinitus Plaza, 168 Hubing Rd, Shanghai 200021 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "200021"
+      },
+      "coordinates": {
+        "latitude": 31.220024,
+        "longitude": 121.47802
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:00",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:00",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:00",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:00",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:00",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:00",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:00",
+              "close": "21:30"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Chinese",
+        "Asian",
+        "Shanghai"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Good Shanghai ￹food restaurant￻",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d1065414-r944759984-Ye_ShangHai_ShangHai_Xintiandi-Shanghai.html"
+        },
+        {
+          "snippet_text": "... dishes, the ￹duck￻ is superb and the ...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d1065414-r973404344-Ye_ShangHai_ShangHai_Xintiandi-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 806220,
+      "name": "YICAFE at Pudong Shangri-La",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d806220-Reviews-YICAFE_at_Pudong_Shangri_La-Shanghai.html",
+      "rating": 4.7,
+      "reviews": 760,
+      "phone": "+86 21 6882 8888",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2c/da/c1/cf/caption.jpg",
+      "award": null,
+      "address": {
+        "address": "33 Fu Cheng Road, Shanghai 200120 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "200120"
+      },
+      "coordinates": {
+        "latitude": 31.23553,
+        "longitude": 121.500015
+      },
+      "price_range": "$$$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": "Closes in 17 min",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "06:00",
+              "close": "20:30"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "06:00",
+              "close": "20:30"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "06:00",
+              "close": "20:30"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "06:00",
+              "close": "20:30"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "06:00",
+              "close": "20:30"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "06:00",
+              "close": "20:30"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "06:00",
+              "close": "20:30"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Seafood",
+        "International",
+        "Asian",
+        "Cantonese",
+        "Shanghai",
+        "Hong Kong"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "This is my second time, first for lunch, going to Yi Cafe and was very happy...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d806220-r777834758-YICAFE_at_Pudong_Shangri_La-Shanghai.html"
+        },
+        {
+          "snippet_text": "Elegant & Delicious Buffet Dinner",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d806220-r1023304422-YICAFE_at_Pudong_Shangri_La-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 2102063,
+      "name": "The Ritz-Carlton Shanghai, Pudong",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d2102063-Reviews-The_Ritz_Carlton_Shanghai_Pudong-Shanghai.html",
+      "rating": 4.8,
+      "reviews": 1622,
+      "phone": "+86 21 2020 1888",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/27/e5/cd/78/scena-venue.jpg",
+      "award": null,
+      "address": {
+        "address": "Shanghai IFC No.8 Century Avenue, Shanghai 200120 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "200120"
+      },
+      "coordinates": {
+        "latitude": 31.236675,
+        "longitude": 121.50133
+      },
+      "price_range": "$$$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "06:30",
+              "close": "10:00"
+            },
+            {
+              "open": "11:45",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "06:30",
+              "close": "10:00"
+            },
+            {
+              "open": "11:45",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "06:30",
+              "close": "10:00"
+            },
+            {
+              "open": "11:45",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "06:30",
+              "close": "10:00"
+            },
+            {
+              "open": "11:45",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "06:30",
+              "close": "10:00"
+            },
+            {
+              "open": "11:45",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "07:00",
+              "close": "11:00"
+            },
+            {
+              "open": "12:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "07:00",
+              "close": "11:00"
+            },
+            {
+              "open": "12:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "21:30"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Italian",
+        "European"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "The scallop and the black August ￹beef￻ were stand outs finished with a not ove...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d2102063-r1050640289-The_Ritz_Carlton_Shanghai_Pudong-Shanghai.html"
+        },
+        {
+          "snippet_text": "We had brunch at the scena. It was our...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d2102063-r788905129-The_Ritz_Carlton_Shanghai_Pudong-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 17306919,
+      "name": "Polux by Paul Pairet",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d17306919-Reviews-Polux_by_Paul_Pairet-Shanghai.html",
+      "rating": 4.4,
+      "reviews": 84,
+      "phone": "+86 21 6333 9897",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/5a/8d/c3/polux-terrace.jpg",
+      "award": null,
+      "address": {
+        "address": "No. 5, Lane 181, Taicang Lu Xintiandi North Block, Shanghai 200000 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "200000"
+      },
+      "coordinates": {
+        "latitude": 31.22124,
+        "longitude": 121.474945
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:00",
+              "close": "22:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "French",
+        "Mediterranean",
+        "European"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "My wife had the grilled ￹turbot￻ which was excellent.",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d17306919-r987438781-Polux_by_Paul_Pairet-Shanghai.html"
+        },
+        {
+          "snippet_text": "Decent French bistro style food in...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d17306919-r737967358-Polux_by_Paul_Pairet-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 2399881,
+      "name": "Shanghai Haidilao Hot Pot (Zhangyang Road)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d2399881-Reviews-Shanghai_Haidilao_Hot_Pot_Zhangyang_Road-Shanghai.html",
+      "rating": 4.5,
+      "reviews": 422,
+      "phone": "+86 21 3871 3936",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/03/42/58/8a/good-spacious-environment.jpg",
+      "award": null,
+      "address": {
+        "address": "6F,588 Zhangyang Road, Shanghai China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": ""
+      },
+      "coordinates": {
+        "latitude": 31.22769,
+        "longitude": 121.51863
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "Chinese",
+        "Asian"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Waiters are attentive and polite. The ingredients for the hotpot are fresh and...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d2399881-r595099970-Shanghai_Haidilao_Hot_Pot_Zhangyang_Road-Shanghai.html"
+        },
+        {
+          "snippet_text": "Lovely experience",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d2399881-r971665590-Shanghai_Haidilao_Hot_Pot_Zhangyang_Road-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 2464658,
+      "name": "Cuivre",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d2464658-Reviews-Cuivre-Shanghai.html",
+      "rating": 4.5,
+      "reviews": 244,
+      "phone": "+86 21 6437 4219",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/17/ea/73/75/burnt-onion-hummus-iberico.jpg",
+      "award": null,
+      "address": {
+        "address": "1502 Huáihǎi Middle Rd, Shanghai 200031 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "200031"
+      },
+      "coordinates": {
+        "latitude": 31.209059,
+        "longitude": 121.44586
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:00"
+            },
+            {
+              "open": "17:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:00"
+            },
+            {
+              "open": "17:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:00"
+            },
+            {
+              "open": "17:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:00"
+            },
+            {
+              "open": "17:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:00"
+            },
+            {
+              "open": "17:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:00"
+            },
+            {
+              "open": "17:30",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:00"
+            },
+            {
+              "open": "17:30",
+              "close": "21:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "French",
+        "European"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Whether it’s a beautifully executed ￹duck￻ confit or an indulgent slice of tart...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d2464658-r1008278994-Cuivre-Shanghai.html"
+        },
+        {
+          "snippet_text": "... by the ￹truffle￻ risotto and the choc...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d2464658-r986933508-Cuivre-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 3393807,
+      "name": "Mercato by Jean-Georges",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d3393807-Reviews-Mercato_by_Jean_Georges-Shanghai.html",
+      "rating": 4.3,
+      "reviews": 929,
+      "phone": "+86 21 6321 9922",
+      "menu_link": "https://www.threeonthebund.com/en/restaurant/102008183384",
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/10/03/02/cb/interior.jpg",
+      "award": null,
+      "address": {
+        "address": "HuangPu District ZhongShan DongYi Road 3, 6 Floor Three on the Bund, Shanghai China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 31.234207,
+        "longitude": 121.49099
+      },
+      "price_range": "$$$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Italian",
+        "European"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "The food, ambience and wine was great. I thought it was well priced. It has...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d3393807-r725612710-Mercato_by_Jean_Georges-Shanghai.html"
+        },
+        {
+          "snippet_text": "Fancy ￹Italian restaurant￻ with Huangpu R...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d3393807-r1033586517-Mercato_by_Jean_Georges-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 1925951,
+      "name": "The Cathay Room",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d1925951-Reviews-The_Cathay_Room-Shanghai.html",
+      "rating": 4.5,
+      "reviews": 236,
+      "phone": "+86 21 6321 6881",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/6c/ae/7f/sassoon-balcony.jpg",
+      "award": null,
+      "address": {
+        "address": "9F, Fairmont Peace Hotel, 20 Nanjing Road East, Shanghai China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": ""
+      },
+      "coordinates": {
+        "latitude": 31.239107,
+        "longitude": 121.48972
+      },
+      "price_range": "$$$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "14:00",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "14:00",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "14:00",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "14:00",
+              "close": "23:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "14:00",
+              "close": "17:00"
+            },
+            {
+              "open": "18:00",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "06:00",
+              "close": "21:30"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:30"
+            },
+            {
+              "open": "16:00",
+              "close": "23:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Seafood",
+        "Contemporary"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "We were three friends enjoying time together for dinner at the Cathay Room...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d1925951-r731726008-The_Cathay_Room-Shanghai.html"
+        },
+        {
+          "snippet_text": "Fabulous at the Peace Hotel!",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d1925951-r966293949-The_Cathay_Room-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 2177921,
+      "name": "CHAR bar and grill",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d2177921-Reviews-CHAR_bar_and_grill-Shanghai.html",
+      "rating": 4.5,
+      "reviews": 906,
+      "phone": "+86 21 3302 9995",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/22/c7/b2/char-bar-and-grill.jpg",
+      "award": null,
+      "address": {
+        "address": "No.585 Zhongshan Dong Er Road 29-31 Floors, top of Hotel Indigo Shanghai on the Bund, Shanghai 200010 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "200010"
+      },
+      "coordinates": {
+        "latitude": 31.226229,
+        "longitude": 121.5
+      },
+      "price_range": "$$$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "14:30"
+            },
+            {
+              "open": "17:30",
+              "close": "22:30"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Steakhouse",
+        "European"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Top notch international ￹steak￻ house.",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d2177921-r976427684-CHAR_bar_and_grill-Shanghai.html"
+        },
+        {
+          "snippet_text": "Definitely can recommend the egg & beef...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d2177921-r683572862-CHAR_bar_and_grill-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 4771373,
+      "name": "Windows on the Park",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d4771373-Reviews-Windows_on_the_Park-Shanghai.html",
+      "rating": 4.8,
+      "reviews": 361,
+      "phone": "+86 21 6359 9999",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/16/f1/bc/bf/windows-on-the-park.jpg",
+      "award": null,
+      "address": {
+        "address": "No.88 Nanjing West Road 1/F, Radisson Blu Hotel Shanghai New World, Shanghai 200003 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "200003"
+      },
+      "coordinates": {
+        "latitude": 31.23405,
+        "longitude": 121.473274
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "06:00",
+              "close": "23:30"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "06:00",
+              "close": "23:30"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "06:00",
+              "close": "23:30"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "06:00",
+              "close": "23:30"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "06:00",
+              "close": "23:30"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "06:00",
+              "close": "23:30"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "06:00",
+              "close": "23:30"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "European",
+        "Asian"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "As a vegetarian it can be harder to source food, however, the managers at the...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d4771373-r701366240-Windows_on_the_Park-Shanghai.html"
+        },
+        {
+          "snippet_text": "Nice setting, nice location, nice food,",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d4771373-r778763930-Windows_on_the_Park-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 3786795,
+      "name": "Efes Restaurant Turkish & Mediterranean Cuisine",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d3786795-Reviews-Efes_Restaurant_Turkish_Mediterranean_Cuisine-Shanghai.html",
+      "rating": 4.7,
+      "reviews": 1218,
+      "phone": "+86 21 5067 7716",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0f/35/98/39/fresh-pide.jpg",
+      "award": null,
+      "address": {
+        "address": "1 Floor, Block B, No. 665 Shang Cheng Road, Lujiazui 1885 Culture Center, Lujiazui, Pudong New Area Metro Line 2 South Pudong Road Station Exit 6; Metro Line 9 Shang Cheng Road Exit 2, Shanghai 200122 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "200122"
+      },
+      "coordinates": {
+        "latitude": 31.231462,
+        "longitude": 121.51794
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "12:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:00",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "12:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:00",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "12:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:00",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "12:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:00",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "12:00",
+              "close": "14:30"
+            },
+            {
+              "open": "17:00",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "12:00",
+              "close": "15:00"
+            },
+            {
+              "open": "17:00",
+              "close": "22:30"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "12:00",
+              "close": "15:00"
+            },
+            {
+              "open": "17:00",
+              "close": "22:30"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Pizza",
+        "Mediterranean",
+        "Turkish",
+        "Middle Eastern",
+        "Barbecue"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Efes is very affordable as well. My friend and I shared 3 dishes and a dessert...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d3786795-r783206639-Efes_Restaurant_Turkish_Mediterranean_Cuisine-Shanghai.html"
+        },
+        {
+          "snippet_text": "Wow the Ali Pasha ￹Kebab￻ with Yogurt was...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d3786795-r1016028702-Efes_Restaurant_Turkish_Mediterranean_Cuisine-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 2457164,
+      "name": "The MEAT - Kerry Hotel Pudong",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d2457164-Reviews-The_MEAT_Kerry_Hotel_Pudong-Shanghai.html",
+      "rating": 4.8,
+      "reviews": 687,
+      "phone": "+86 21 6169 8886",
+      "menu_link": "http://www.shangri-la.com/uploadedFiles/Shangri-la_Hotels/New_Website/The%2520MEAT%2520a%2520la%2520carte%2520menu.pdf",
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/04/21/0e/33/the-meat.jpg",
+      "award": null,
+      "address": {
+        "address": "No.1388 Huamu Road Kerry Hotel, Pudong, Shanghai 201204 China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": "201204"
+      },
+      "coordinates": {
+        "latitude": 31.2132,
+        "longitude": 121.56331
+      },
+      "price_range": "$$$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "15:00"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "15:00"
+            },
+            {
+              "open": "17:30",
+              "close": "22:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "American",
+        "Steakhouse",
+        "Grill"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "First time, we want back to The Meat for brunch since the covid-19 outbreak. It...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d2457164-r752746144-The_MEAT_Kerry_Hotel_Pudong-Shanghai.html"
+        },
+        {
+          "snippet_text": "... and ok The ￹lobster￻ pasta was ok The...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d2457164-r880905997-The_MEAT_Kerry_Hotel_Pudong-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 3337259,
+      "name": "The Captain",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d3337259-Reviews-The_Captain-Shanghai.html",
+      "rating": 4.3,
+      "reviews": 307,
+      "phone": "+86 159 0173 6115",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/9e/7e/49/the-captain-terrace.jpg",
+      "award": null,
+      "address": {
+        "address": "No.37 Fuzhou Road 6F near the Bund Huangpu District, Shanghai China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 31.235321,
+        "longitude": 121.48936
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": "Open now",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "14:00",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "14:00",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "14:00",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "14:00",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "14:00",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "01:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "11:30",
+              "close": "01:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Bar",
+        "International",
+        "European"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Take the elevator to the last floor and after take the stairs. Try to get a...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d3337259-r709530787-The_Captain-Shanghai.html"
+        },
+        {
+          "snippet_text": "The atmosphere is nice ",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d3337259-r785381263-The_Captain-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 5260581,
+      "name": "Sky Dome Bar",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d5260581-Reviews-Sky_Dome_Bar-Shanghai.html",
+      "rating": 4.7,
+      "reviews": 329,
+      "phone": "+86 21 6359 9999",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/16/f1/bd/2b/sky-dome-bar.jpg",
+      "award": null,
+      "address": {
+        "address": "47/F, Radisson Blu Hotel Shanghai New World, No.88 Nanjing West Road, Huangpu Road, Shanghai China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 31.234793,
+        "longitude": 121.47275
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": null,
+      "hours": null,
+      "cuisines": [
+        "Bar",
+        "International",
+        "Pub"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "On the 47th floor the bar offers a 360 degrees view of Shanghai. It was quiet...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d5260581-r717029976-Sky_Dome_Bar-Shanghai.html"
+        },
+        {
+          "snippet_text": "... and ￹bar food￻ added to the amazing v...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d5260581-r1017802830-Sky_Dome_Bar-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    },
+    {
+      "tripadvisor_entity_id": 1024911,
+      "name": "Nanxiang Mantou Dian (YuYuan)",
+      "link": "https://www.tripadvisor.com/Restaurant_Review-g308272-d1024911-Reviews-Nanxiang_Mantou_Dian_YuYuan-Shanghai.html",
+      "rating": 3.6,
+      "reviews": 821,
+      "phone": "+86 21 6355 4206",
+      "menu_link": null,
+      "featured_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/15/1e/7f/8e/cimg0771-largejpg.jpg",
+      "award": null,
+      "address": {
+        "address": "No.85 Yuyuan Road, Huangpu District, Shanghai China",
+        "country": "China",
+        "country_code": "CN",
+        "postal_code": null
+      },
+      "coordinates": {
+        "latitude": 31.226725,
+        "longitude": 121.491356
+      },
+      "price_range": "$$ - $$$",
+      "parent_location": {
+        "tripadvisor_entity_id": 308272,
+        "name": "Shanghai"
+      },
+      "is_open_now": true,
+      "status_text": "Closes in 47 min",
+      "hours": [
+        {
+          "day": "Monday",
+          "times": [
+            {
+              "open": "07:00",
+              "close": "21:00"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "times": [
+            {
+              "open": "07:00",
+              "close": "21:00"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "times": [
+            {
+              "open": "07:00",
+              "close": "21:00"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "times": [
+            {
+              "open": "07:00",
+              "close": "21:00"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "times": [
+            {
+              "open": "07:00",
+              "close": "21:00"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "times": [
+            {
+              "open": "07:00",
+              "close": "21:00"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "times": [
+            {
+              "open": "07:00",
+              "close": "21:00"
+            }
+          ]
+        }
+      ],
+      "cuisines": [
+        "Chinese",
+        "Asian",
+        "Shanghai"
+      ],
+      "establishment_types": [
+        {
+          "tag_id": 10591,
+          "name": "Restaurants"
+        }
+      ],
+      "review_snippets": [
+        {
+          "snippet_text": "Well worth visiting, especially if you are going to YU Garden. The dumplings...",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d1024911-r624881868-Nanxiang_Mantou_Dian_YuYuan-Shanghai.html"
+        },
+        {
+          "snippet_text": "Food Menu & Management",
+          "review_link": "https://www.tripadvisor.com/ShowUserReviews-g308272-d1024911-r987084152-Nanxiang_Mantou_Dian_YuYuan-Shanghai.html"
+        }
+      ],
+      "reservation_providers": [],
+      "has_reservation": false,
+      "has_delivery": false,
+      "is_ad": null,
+      "on_paid_tripadvisor_plan": false
+    }
+  ]
+}

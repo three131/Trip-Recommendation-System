@@ -1,0 +1,79 @@
+{
+  "samples_evaluated": 120,
+  "constrained_samples": 101,
+  "structure_correctness": {
+    "agent_count": 102,
+    "agent_rate": 0.85
+  },
+  "budget_summary_presence": {
+    "agent_count": 97,
+    "agent_rate": 0.8083333333333333
+  },
+  "estimated_daily_cost_presence": {
+    "agent_count": 93,
+    "agent_rate": 0.775
+  },
+  "average_generated_days": {
+    "agent": 3.6
+  },
+  "average_output_length_words": {
+    "agent": 377.03333333333336
+  },
+  "constraint_satisfaction_all": {
+    "agent_count": 54,
+    "agent_rate": 0.5346534653465347
+  },
+  "constraint_match_rate": {
+    "agent_matched": 67,
+    "agent_total": 120,
+    "agent_rate": 0.5583333333333333
+  },
+  "constraint_satisfaction_by_type": {
+    "Avoid crowded places": {
+      "agent_matched": 6,
+      "agent_total": 13,
+      "agent_rate": 0.46153846153846156
+    },
+    "Avoid long walking": {
+      "agent_matched": 4,
+      "agent_total": 19,
+      "agent_rate": 0.21052631578947367
+    },
+    "Child-friendly activities": {
+      "agent_matched": 17,
+      "agent_total": 21,
+      "agent_rate": 0.8095238095238095
+    },
+    "Elderly-friendly (slow pace)": {
+      "agent_matched": 13,
+      "agent_total": 23,
+      "agent_rate": 0.5652173913043478
+    },
+    "Halal food only": {
+      "agent_matched": 5,
+      "agent_total": 17,
+      "agent_rate": 0.29411764705882354
+    },
+    "Public transport only": {
+      "agent_matched": 16,
+      "agent_total": 16,
+      "agent_rate": 1.0
+    },
+    "Vegetarian only": {
+      "agent_matched": 6,
+      "agent_total": 11,
+      "agent_rate": 0.5454545454545454
+    }
+  },
+  "agent_structured_extras": {
+    "grounded_usage_rate_mean": 0.6047699075063739,
+    "structured_constraint_rate_mean": 0.902915666157514,
+    "structured_constraint_min_rate_mean": 0.8817491268125325,
+    "budget_feasible_110_rate": 0.49166666666666664,
+    "budget_feasible_130_rate": 0.5333333333333333,
+    "average_over_budget_ratio": 1.883000579226403,
+    "weather_available_rate": 1.0,
+    "weather_reflected_rate": 0.23333333333333334,
+    "average_latency_sec": 72.8408671895663
+  }
+}

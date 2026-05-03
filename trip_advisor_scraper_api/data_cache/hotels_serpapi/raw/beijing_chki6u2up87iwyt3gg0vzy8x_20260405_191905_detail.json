@@ -1,0 +1,617 @@
+{
+  "search_metadata": {
+    "id": "69d23d0be3e176e40904468c",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/u6_CYfiUF3RDFqO1rbW3vg/69d23d0be3e176e40904468c.json",
+    "created_at": "2026-04-05T10:44:27.358Z",
+    "processed_at": "2026-04-05T10:44:27.360Z",
+    "google_hotels_url": "https://www.google.com/_/TravelFrontendUi/data/batchexecute?rpcids=AtySUc&source-path=/travel/search&hl=en&gl=us&rt=c&soc-app=162&soc-platform=1&soc-device=1",
+    "raw_html_file": "https://serpapi.com/searches/u6_CYfiUF3RDFqO1rbW3vg/69d23d0be3e176e40904468c.html",
+    "prettify_html_file": "https://serpapi.com/searches/u6_CYfiUF3RDFqO1rbW3vg/69d23d0be3e176e40904468c.prettify",
+    "total_time_taken": {
+      "float": 1.3540916442871094
+    }
+  },
+  "search_parameters": {
+    "engine": "google_hotels",
+    "q": "Beijing",
+    "gl": "us",
+    "hl": "en",
+    "currency": "CNY",
+    "check_in_date": "2026-04-19",
+    "check_out_date": "2026-04-20",
+    "adults": 2,
+    "children": 0,
+    "property_token": "ChkI6u2Up87iwYt3Gg0vZy8xMXF3cjgwZnJiEAE"
+  },
+  "type": "hotel",
+  "name": "Crowne Plaza Beijing Badaling",
+  "property_token": "ChkI6u2Up87iwYt3Gg0vZy8xMXF3cjgwZnJiEAE",
+  "address": "No, 1 妫水北街 Beijing, China",
+  "directions": "https://maps.google.com/maps?hl=en&gl=ZZ&um=1&ie=UTF-8&fb=1&sa=X&geocode=KbtQtRJavvA1Meo25eQUBxd3&daddr=Crowne+Plaza+Beijing+Badaling,+No,+1+%E5%A6%AB%E6%B0%B4%E5%8C%97%E8%A1%97+Beijing,+China",
+  "phone": "+86 10 5736 6666",
+  "phone_link": "tel:+861057366666",
+  "gps_coordinates": {
+    "latitude": 40.482155,
+    "longitude": 115.981445
+  },
+  "check_in_time": "3:00 PM",
+  "check_out_time": "12:00 PM",
+  "rate_per_night": {
+    "lowest": "CN¥502",
+    "extracted_lowest": 502
+  },
+  "total_rate": {
+    "lowest": "CN¥502",
+    "extracted_lowest": 502
+  },
+  "prices": [
+    {
+      "source": "Crowne Plaza Beijing Badaling",
+      "link": "https://www.google.com/travel/clk?pc=AA80OszhrA6oJWn7OyfwiWuXJ4OoQ7FlHCDoNfMRNV0HjzrQNBLm8WaPURbdb7sxPaLBRe_YuL9p0Xg9H691A1WXSfNn8K4LqFRNIoSVeKq5B-dyEOPndLtASBgCMxwa0h-zC2wV2Pv8O0gu1K2tCRsm-PAxjiKgx78um683pq7VSrwKNxv6&pcurl=https://www.ihg.com/redirect?path%3Drates%26brandCode%3D6c%26localeCode%3Den%26regionCode%3DDZ%26currency%3DCNY%26rate%3D450.00%26hotelCode%3DBJSBD%26checkInDate%3D19%26checkInMonthYear%3D042026%26checkOutDate%3D20%26checkOutMonthYear%3D042026%26numberOfAdults%3D2%26numberOfChildren%3D0%26numberOfRooms%3D1%26cm_mmc%3Dhpa_free_META_CP_BJSBD_desktop%26trso%3DMT_Google_BJSBD_DZ_Free-Meta%26glat%3DFREE%26selectedRatePlan%3DCSTGIDAPF%26prid%3D%26partnerAdType%3Dfree%26userDeviceType%3Ddesktop%26userCountryCode%3DDZ%26partnerAdSite%3Dlocaluniversal%26partnerCurrencyCode%3DCNY%26partnerDateType%3Dselected%26userSelectedRatePlan%3DCSTGIDAPF%26partnerClickType%3Dhotel%26partnerVerification%3Dfalse%26userBookingWindow%3D14%26partnerRateShown%3D450.00%26partnerTotalRateShown%3D524.70%26adjustMonth%3Dtrue%26mktgvar%3Dhpa_free_DZ_desktop_BJSBD_localuniversal_1_CNY_2026-04-19_selected___FALSE_CSTGIDAPF%26clk_src%3D%26isHotelCampaign%3Dtrue%26channel%3DGHPA&s=AD1XQnl2jGvvXHASL7j9FbAzS0wP&ap=1",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/10240345193364607657.png",
+      "official": true,
+      "num_guests": 2,
+      "original_rate_per_night": {
+        "lowest": "CN¥525",
+        "extracted_lowest": 525
+      },
+      "original_total_rate": {
+        "lowest": "CN¥525",
+        "extracted_lowest": 525
+      },
+      "discount_remarks": [
+        "Get a lower price plus free Wi-Fi with free enrollment"
+      ],
+      "rate_per_night": {
+        "lowest": "CN¥525",
+        "extracted_lowest": 525
+      },
+      "total_rate": {
+        "lowest": "CN¥525",
+        "extracted_lowest": 525
+      }
+    },
+    {
+      "source": "Wingontravel.com",
+      "link": "https://www.google.com/travel/clk?pc=AA80OsytS4XSE0f6igBB9Ots9tdJw5EeHojWL1tEnNtCDf8zoJSf_LFAxv52GSsOaA33uIhtKJIgos-_gXUL_p2sIQ2vXHqAUxL6uicqYLqISN6f5ZYAGkLnsPXKIpW9Z1Yz99_UXXZErcEEsmISNZXFWE5YrEIB_NoR_OAGWH8v41bDH2Gba9XHnU1_3mE9lg&pcurl=https://www.wingontravel.com/hotel/list?HotelID%3D70849543%26CityID%3D1%26CheckInDate%3D2026-04-19%26CheckOutDate%3D2026-04-20%26Person%3D2%26AllianceID%3D60%26SID%3D4%26RoomID%3D1653090026%26Price%3D502.30%26Currency%3DCNY%26utm_source%3DHPA%26utm_medium%3Dreferral%26display%3Dexavg%26Stand%3DH4sIAAAAAAAA_xNgkGI2NTdSYLDo5HRYHOfFaAAA1LxnfBIAAAA%3D%26RATERULEID%3D%26click_source%3Dlocaluniversal&s=AD1XQnkZ_MtfQpNRrJzh9E8pVYKb&ap=1",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/9311cb04-0b28-4c4f-9305-8787ce8ef1ab.png",
+      "num_guests": 2,
+      "rate_per_night": {
+        "lowest": "CN¥502",
+        "extracted_lowest": 502
+      },
+      "total_rate": {
+        "lowest": "CN¥502",
+        "extracted_lowest": 502
+      }
+    },
+    {
+      "source": "Agoda",
+      "link": "https://www.google.com/travel/clk?pc=AA80Osw3w4bYHD1KE8FhN50cpyRj4Ov-Br46tdVQ37ewh76-MthagzjvLZuXr0RJE42WdwuKODiYWEYWtrwXxeKzDMf2WMdchB1B1oRbQbiqaTKInltrm6_Ot5wS5E_RqfjleQ9a67OKFDMTqdf6yu9CnWRPtt6Azz3yue2vDo587KgY7WVH8bQwxIRn-k1sKA&pcurl=https://www.agoda.com/partners/partnersearch.aspx?site_id%3D1917614%26CkInDay%3D19%26CkInMonth%3D04%26CkInYear%3D2026%26CkOutDay%3D20%26campaignid%3D%26CkOutMonth%3D04%26CkOutYear%3D2026%26SearchDateType%3Dselected%26NumberOfAdults%3D2%26LT%3D14%26NumberOfChildren%3D0%26childages%3D%26NumberOfRooms%3D1%26gsite%3Dlocaluniversal%26los%3D1%26PartnerCurrency%3DCNY%26hid%3D19114922%26RoomID%3D281984514%26masterRoomId%3D281984514%26PriceTax%3D74.69%26PriceTotal%3D524.69%26RatePlan%3D97296ae4-48c0-b110-49c2-12ece16339b1%26UserCountry%3DDZ%26Currency%3DCNY%26UserDevice%3Ddesktop%26Verif%3Dfalse%26rr%3Drow_desktop%26audience_list%3D%26mcid%3D27800%26booking_source%3Dcpc%26adType%3D0%26mpt%3DajNvYWtsbWhURjc0bno4Ym5jWW8wRFRuZTVDTnpqNXpxUlExN202eTdiK0J6YkRHNDgyMnQ5dWlzb2xHV3JyZldqeGJ2TVN4SUMwaGRRPT0%26original_rr%3D&s=AD1XQnkxDV5KVeSpv-W3mosgSckb&ap=1",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/b13642de-d476-41bd-8254-3edc2e567aa6.png",
+      "num_guests": 2,
+      "rate_per_night": {
+        "lowest": "CN¥525",
+        "extracted_lowest": 525
+      },
+      "total_rate": {
+        "lowest": "CN¥525",
+        "extracted_lowest": 525
+      }
+    },
+    {
+      "source": "Trip.com",
+      "link": "https://www.google.com/travel/clk?pc=AA80OsySNY1RBcxETtnTficbjLjgGHR3qd5Vij-7zYVUOjvFmktLPvkLkJ9VbaEGUTguHDvd9hmT0eMb5wHWuuNkZaBepJhIcVrnVno9nVcS3m1zJdBkVnztNrbWKlY3EREfI7H1tcu8qM8KJW5r8jsUsm6JxN5orVFXZJ7yN_82b7uiGiSrWDQ&pcurl=https://www.trip.com/hotels/redirect?hotelid%3D70849543%26city%3D1%26shoppingid%3DMHVSHQLXfwGl%26adult%3D2%26children%3D0%26ages%3D%26checkin%3D2026-04-19%26checkout%3D2026-04-20%26curr%3DCNY%26Allianceid%3D15214%26Sid%3D148969087%26prid%3DLANG_EN%26trip_sub1%3D19_04_2026_1_localuniversal_70849543_DZ_desktop_selected___0_0-LANG_EN-landing%26hpaopts%3Dstand%5BH4sIAAAAAAAA_-Oy52KSYBJi4mCUMuV423tvDovBHUaLW1IBHDMY21c8UdzByHSR8ZtGTP-h0ACHh4xvAnfItXIHO7xgfNb8o59xAQujFI-vR1iwR6BPRFq5e44Co8b1j4fPsXkwBrEZujkbO7tGyXAxO_tFCjKAwQd7KebQYBdFTul5cZrd0g5JrKl5uhERGS9FuhiZPBhXMTJ8YuRHNjDe0BgA5SsooqMAAAA%5Dfgt%5B1%5D%26br%3D524.32%26tf%3D74.61%26display%3Dincavg%26locale%3Den_xx%26crn%3D1%26roomid%3D1134003949&s=AD1XQnn-VKI4HtSB-miWsq-Xy8xM&ap=1",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/b8089cb0-34b4-458c-8749-9bc4614baba4.png",
+      "num_guests": 2,
+      "rate_per_night": {
+        "lowest": "CN¥524",
+        "extracted_lowest": 524
+      },
+      "total_rate": {
+        "lowest": "CN¥524",
+        "extracted_lowest": 524
+      }
+    }
+  ],
+  "typical_price_range": {
+    "lowest": "CN¥509",
+    "extracted_lowest": 509,
+    "highest": "CN¥888",
+    "extracted_highest": 888
+  },
+  "deal": "28% less than usual",
+  "deal_description": "Great Deal",
+  "nearby_places": [
+    {
+      "category": "Point of interest",
+      "name": "Great Wall of Badaling",
+      "link": "https://www.google.com/search?q=Great+Wall+of+Badaling&stick=H4sIAAAAAAAAAONgFmJQ4tTP1TcwzsnNztZSzE620s_JT04syczPgzOsEktKihKTQcxiAH_Zb4syAAAA#fpstate=trskp&trifp=kpq%253DGreat%252BWall%252Bof%252BBadaling%2526skpm%253D/m/03lmkk%2526t%253Dd",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4Nk2UfUg5rRkYgsaLq6SQhBmDSV5qBJb-IcZ2f-ebeAfVxoH9",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "44 min"
+        }
+      ],
+      "rating": 4.7,
+      "reviews": 1473,
+      "description": "Part of the Great Wall of China built during the Ming Dynasty & rising on a mountain to 3,282 feet.",
+      "gps_coordinates": {
+        "latitude": 40.3597596,
+        "longitude": 116.02002039999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Shijinglong Ski Resort",
+      "link": "https://www.google.com/search?q=Shijinglong+Ski+Resort&stick=H4sIAAAAAAAAAONgFmJQ4tZP1zcsKTQpMI_P1VLMTrbSz8lPTizJzM-DM6wSS0qKEpNBzGIAjpo6_jQAAAA#fpstate=trskp&trifp=kpq%253DShijinglong%252BSki%252BResort%2526skpm%253D/g/1tq4p7_m%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwertlYl6tT9YVFABF5QIDdas1oOnwiP30EebFJ9ah_z1-0Gz75frPohwdnVB5YzbdCNwz0wruwk7rUiIdWjXwcRInPdlLIB7_nwzGDYdViG30DoiOJWZDBlU-_BDDc2K7iO9tNKR=w274-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "14 min"
+        }
+      ],
+      "rating": 4.3,
+      "reviews": 6,
+      "gps_coordinates": {
+        "latitude": 40.522121999999996,
+        "longitude": 115.969235
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "The Great Wall Museum of China",
+      "link": "https://www.google.com/search?q=The+Great+Wall+Museum+of+China&stick=H4sIAAAAAAAAAONgFmJQ4tVP1zc0TDI3ySivKizQUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgDBS5d-NgAAAA#fpstate=trskp&trifp=kpq%253DThe%252BGreat%252BWall%252BMuseum%252Bof%252BChina%2526skpm%253D/g/11b74hwzqp%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwer6TYqdr3xRU36xm3ghmq5EWF57zZdZYoCvUjE2jas5nXBPI-mxIBv2ALSeuEX61bq5XMJZQQdWXoh50_M9mSISfoxGCrA3U3CZIEl_pXTpAurTfb3vW7KFxJgxxETaFEUV8d00=w181-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "43 min"
+        }
+      ],
+      "rating": 4.6,
+      "reviews": 116,
+      "gps_coordinates": {
+        "latitude": 40.358239999999995,
+        "longitude": 116.00975
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Badaling Wildlife World",
+      "link": "https://www.google.com/search?q=Badaling+Wildlife+World&stick=H4sIAAAAAAAAAONgFmJQ4tFP1zesLExOLjQoytZSzE620s_JT04syczPgzOsEktKihKTQcxiAPfCkN81AAAA#fpstate=trskp&trifp=kpq%253DBadaling%252BWildlife%252BWorld%2526skpm%253D/g/1yqccq0rk%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweoP1xdj2EvOOwF2fjsx1g9RBfw_8WTFky6qZbx_RstUULky80I1LmL7k4IX44RHwVNgR4U-EJv0xs-S4lMA57XkFqVhjez0jxffpVwgbUGk_sO0dkm-EQKs7ncztqv0odrOFwMM=w212-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "41 min"
+        }
+      ],
+      "rating": 4.1,
+      "reviews": 91,
+      "description": "Drive-through wildlife park of ~6,000 acres, featuring lions, giraffes, pandas & monkeys.",
+      "gps_coordinates": {
+        "latitude": 40.360650199999995,
+        "longitude": 115.99054369999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Yudushan Scenic Area",
+      "link": "https://www.google.com/search?q=Yudushan+Scenic+Area&stick=H4sIAAAAAAAAAONgFmJQ4tZP1zcsyTYztMgw01LMTrbSz8lPTizJzM-DM6wSS0qKEpNBzGIAeyrvcjQAAAA#fpstate=trskp&trifp=kpq%253DYudushan%252BScenic%252BArea%2526skpm%253D/g/1tk618h6%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweq_vT0yIgAvKCSmfU23TqCjImv1QMAkQTGEN-HfTSjy-hxE5qrvK04sAxh6mfpkYjWbctoAJMU9RngedaPQT8_0HFUdI7kFGkNunkf41tIUm7WHyYnW-nPaAZlGtm_UM13k7tU=w160-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "23 min"
+        }
+      ],
+      "rating": 4,
+      "reviews": 4,
+      "gps_coordinates": {
+        "latitude": 40.515204,
+        "longitude": 115.89764299999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "North 8th Building",
+      "link": "https://www.google.com/search?q=North+8th+Building&stick=H4sIAAAAAAAAAONgFmJQ4tZP1zcsqcqpMM410FLMTrbSz8lPTizJzM-DM6wSS0qKEpNBzGIAoY156jQAAAA#fpstate=trskp&trifp=kpq%253DNorth%252B8th%252BBuilding%2526skpm%253D/g/1tzlx3m0%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweosbwCFy6WMfVA4jPcu62FwXOct90m4m9qaYVOXMx7psvw7FYkMbHycSJHjuRBnHDv22HwIH_rL9eoVF-Vsxxaohy9LvWBYCFdOvSnStaww49Xetl-SmKZG2Ly3683lsyOjDC9UUw=w160-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "44 min"
+        }
+      ],
+      "rating": 4.6,
+      "reviews": 164,
+      "gps_coordinates": {
+        "latitude": 40.359604999999995,
+        "longitude": 116.01800399999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Yeyahu Wetland Park",
+      "link": "https://www.google.com/search?q=Yeyahu+Wetland+Park&stick=H4sIAAAAAAAAAONgFmJQ4tVP1zc0TDJLLzYoKInXUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgB2Ct4iNgAAAA#fpstate=trskp&trifp=kpq%253DYeyahu%252BWetland%252BPark%2526skpm%253D/g/11b6gs0pt_%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepohNULt-K0FMT8ypxKU29GYirjv3AhWidijqQAStBFWx_g1HPz6Fk4K1Qh-Im2yC-yyWRmfsbo1y21G-Whm92F_twA2AJEOEs5E9PuFxRZ8EgLL-3i-R4KPwGvoPU0mcrK6Als=w213-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "43 min"
+        }
+      ],
+      "rating": 4.5,
+      "reviews": 139,
+      "gps_coordinates": {
+        "latitude": 40.360265999999996,
+        "longitude": 116.009248
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Badaling Ski Resort",
+      "link": "https://www.google.com/search?q=Badaling+Ski+Resort&stick=H4sIAAAAAAAAAONgFmJQ4tZP1zcsScs2yslL01LMTrbSz8lPTizJzM-DM6wSS0qKEpNBzGIA93S21TQAAAA#fpstate=trskp&trifp=kpq%253DBadaling%252BSki%252BResort%2526skpm%253D/g/1tfk2lnf%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweqxW4YwVlct56d8EXD3rOrOJIyQ6XIUC9fEucAUL1RGmYMPdQ-MO3Zk4IZ6gk-HlslJNtmdnJJOmBgMZskLkHE42hxJrI5na2wT8hX1emETJJqIAkO2wjbjKaU5_8yX-9zyq-Av=w180-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "39 min"
+        }
+      ],
+      "rating": 3,
+      "reviews": 6,
+      "gps_coordinates": {
+        "latitude": 40.349613,
+        "longitude": 115.956198
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Shuiguan Great Wall",
+      "link": "https://www.google.com/search?q=Shuiguan+Great+Wall&stick=H4sIAAAAAAAAAONgFmJQ4tZP1zcsM403z8nJ1VLMTrbSz8lPTizJzM-DM6wSS0qKEpNBzGIAjpJtMjQAAAA#fpstate=trskp&trifp=kpq%253DShuiguan%252BGreat%252BWall%2526skpm%253D/g/1v5_7llm%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweoN7rcCMn7M86mwuJAvtn6DK8QPaNk3DuXolGJhHdWRaGCecwS98d4Q5GF3OuYOWhckuSkmjSDzx_jFUIZzfis2ClfM_KFqBgTQteDPw00JMuf-CcDMwAUjaH7qS5t1UbNvUXzw=w179-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "49 min"
+        }
+      ],
+      "rating": 4.5,
+      "reviews": 32,
+      "gps_coordinates": {
+        "latitude": 40.338283,
+        "longitude": 116.038035
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Longqingxia Scenic Area",
+      "link": "https://www.google.com/search?q=Longqingxia+Scenic+Area&stick=H4sIAAAAAAAAAONgFmJQ4tZP1zcsSTEqNkwv0lLMTrbSz8lPTizJzM-DM6wSS0qKEpNBzGIAtrnh8DQAAAA#fpstate=trskp&trifp=kpq%253DLongqingxia%252BScenic%252BArea%2526skpm%253D/g/1td2s1gr%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweqfirpmqVKIxJhnnLW59zK3e8fBWEDn73-nd1YV19f6XhBO3J6wylO452MScIbCjWfZ8Kjs2ZZ0Is7ZV7QJKVnW3yC99x_wYTO4y_qYVYsd45g4XagN173teRpy2Wzjt16aqRVP=w160-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "21 min"
+        }
+      ],
+      "rating": 4.4,
+      "reviews": 111,
+      "description": "A series of gorges with mountains & attractions such as bungee jumping & a huge dragon escalator.",
+      "gps_coordinates": {
+        "latitude": 40.5457294,
+        "longitude": 116.0086652
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "The Great Wall at Badaling",
+      "link": "https://www.google.com/search?q=The+Great+Wall+at+Badaling&stick=H4sIAAAAAAAAAONgFmJQ4tVP1zc0rDDIMys0L7TUUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgD5lGvcNgAAAA#fpstate=trskp&trifp=kpq%253DThe%252BGreat%252BWall%252Bat%252BBadaling%2526skpm%253D/g/11x0n6q7q9%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweoHtv35HxbnJibSNA4r1FM4b8m4RMq5abEoOl1HhZTXrocR6CeqkJItPU2hPbWu9T3XJHmOYHeXBTCRjs5SMH1n_nuel2bdxAh8RES1Zd1qLTWCcecU08APllgKiXscOhinPp5lFBXpSHnB=w160-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "47 min"
+        }
+      ],
+      "rating": 5,
+      "reviews": 1,
+      "gps_coordinates": {
+        "latitude": 40.3572348,
+        "longitude": 116.02070049999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "South No.4 Building",
+      "link": "https://www.google.com/search?q=South+No.4+Building&stick=H4sIAAAAAAAAAONgFmJQ4tZP1zcsNyisMrLM0VLMTrbSz8lPTizJzM-DM6wSS0qKEpNBzGIAdZKjYDQAAAA#fpstate=trskp&trifp=kpq%253DSouth%252BNo.4%252BBuilding%2526skpm%253D/g/1w0qz29l%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwertOIejZUxehnVzcgczDH3OXl-FLwHaVtDCWvt0EfXRQNDd1kJhjN9AtyyMG6BgidXJvl4_AFCzQ3l6-7TYcbYeKMTLG_hhPnEPnKoIT2g6V4dCClRbEK4veVFoCiD_rdbntDTTNw=w160-h213-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "48 min"
+        }
+      ],
+      "rating": 4.6,
+      "reviews": 90,
+      "gps_coordinates": {
+        "latitude": 40.352165,
+        "longitude": 116.00885299999999
+      }
+    },
+    {
+      "category": "Airport",
+      "name": "Beijing Capital International Airport",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "1 hr 34 min"
+        }
+      ],
+      "gps_coordinates": {
+        "latitude": 40.08,
+        "longitude": 116.58444399999999
+      }
+    },
+    {
+      "category": "Airport",
+      "name": "Beijing Daxing International Airport",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "2 hr 27 min"
+        }
+      ],
+      "gps_coordinates": {
+        "latitude": 39.508611099999996,
+        "longitude": 116.410833
+      }
+    }
+  ],
+  "hotel_class": "4-star hotel",
+  "extracted_hotel_class": 4,
+  "images": [
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhGpORKnntCUPeN04KK0yBqVhNlkCX1bhE7ef6oyFfqR2pe_V0yR3s9M3ocS2anFJTU-VsRJdiJOjE4Tj_a74geBSii2aXldkruxlDe5gQmzILLpk2m1PByBQjPlPenUW5xcPESh1utG0AKcnF3-G0d_qpdLm9xTIuY9iEZHI0BBeUZMD4rElBMk=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/7/0/134/609/284/BJSBD_6800723169_O.jpg"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhECtG1I4q80SqEQ5LsuTRO-ntKpvhA0AMyrd93C79_A-fvxjNi2IzOAta9XKvye_t9c-RYHO9jGf1m68uzeydvAr2F4PgUzCynPfSHf105IkvuRAy1jZyfDm8ijoB_65ETsA0TVlHkAGukFo8WErMmMvWzxRjtGIeJ6yxUNtIIxB_cYvf8e41Wz6w=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/7/0/134/550/316/BJSBD_6800540026_O.jpg"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhGhvtYQyxivzgPWrMfvZbbfSu1fH1VAc0Jxl9bCFGZCH_9IQ9I60P4MoLGRb3q07Fzr0cwodrcD9FZCKSYHcWCuRnRn8FgkLTAkSYJC_94xoYpAbUlcO0cpfVuInFF5lem-Lb7oO9U-yH1Llc2SKciE-HSZHC79FwT37qwVP3DnQRUckUOhJyIf=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/7/0/134/550/335/BJSBD_6800257515_O.jpg"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhGcFBTltpZVoGNNE4WQzsi9H-DX3ZW1ojLha_TkeaVVoFVy6grvahnX1IIl8KxGsOb6gESw-CGs_75JXqbiPUSXOkolxFIuDiShol_u30n6rMMlaRDI1kx3hjdJC9yUGKWbEtJUzx_ZTPMVXxI4do9GbOt2zEcSrIQJdQA9tQto8kQ1Rs3Xc8nwqQ=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://photos.hotelbeds.com/giata/original/86/868722/868722a_hb_ro_008_20250610_124324.jpg?20250610144324?20250615192418"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhEGCRCFbGghYZR1cihkPLNuDgD0RGBrRG6Y2uptVmN8CF7DBjAzYIdqR7kANaoxAq7KsC59zUbQQ6XLwHQYZ8pwdBLdqyrGYfNZHxy5Xmw0d1RlwqCGaINGaeIGtZCKAgZF_9E9BkX6V2JXcZwqW2NPgkH6fT13G0zacDb4Au2-ns-h0i9YxIXWnQ=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://photos.hotelbeds.com/giata/original/86/868722/868722a_hb_ro_101_20250610_202014.jpg"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhEWvwhD_NOl3f2GNOJq6lDjL5TKN16U8iweQBdXYEIEwl0L6fIU42nSF2JOvCrYIsrWi_4RaycG9mUtlxYV-r5j5bOZlfDY40QmCeBzLvjkRMEIcMIKqC4z22tPSzW01N94cSG1QtyLv9uAr7673Y2WgClXxcEzYt6sq87m4K9fH7SY_gESF0o9=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/1/0/207/237/220/BJSBD_10899717587_O.jpg"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhHCBJk0HOU-zGWfhwyjf5Xabq-ZCp9NAZ9uyVcZ5t1hjG3VzoUmQcxUryKqJ2uyv7DzHFw9uP_DjxmvSFIMR1I82V-GHljKAsWUYahBK26X-k-gr_R2B883FS1GfPw9QCIemRAFeAebzrSnJMW8hpgxrY9erDQuUPukTt79OIBP0VCZ6t6pCnkBdQ=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://photos.hotelbeds.com/giata/original/86/868722/868722a_hb_ro_012_20250610_190427.jpg"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhEBlchu87tITS6Tqt8csNJY4YUB7CMJnOWikdvWcCkYm--Zap2r1Gs_RK3BQ9dlo9vRSLuNKUHGGke6qoyRoZdEix2otwvbaTTI54Ni4lNp--R1i53NbntoAooYY4pxzBWTz8SmQoO4A33yw3CqS7AhfOQCI_enFaUmB_OcOYOcLTMvAEznV-Xevw=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://photos.hotelbeds.com/giata/original/86/868722/868722a_hb_ro_007_20250610_124330.jpg?20250610144330?20250615192417"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhHMelMaITuGTp2K-K3UJ1W2xmmUYmqwDJ2ZuFrkt_kMgmZWVdg1PO0HEPy0FAbpta0BQbrOpf0beWnkdDHQ_PxljCExv8z6HiKFLFoDIuX9x30Y5wp3xJNQw5Q7ipkAzqRJhLCePiB7ZAVTUfrqvWoSisWF3bElLA-YXSTDyOy0sy7BiUWomhA5Qg=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://photos.hotelbeds.com/giata/original/86/868722/868722a_hb_ro_009_20250610_130250.jpg?20250610150250?20250615192417"
+    }
+  ],
+  "location_rating": 2.0,
+  "amenities": [
+    "Wi-Fi",
+    "Wi-Fi in public areas",
+    "Tennis",
+    "Activities for kids",
+    "Concierge",
+    "Convenience store",
+    "Currency exchange",
+    "Housekeeping",
+    "Private car service",
+    "Accessible parking",
+    "Business center",
+    "Meeting rooms",
+    "English",
+    "Air conditioning",
+    "Coffee maker",
+    "Minibar",
+    "Private bathroom",
+    "Bathtub"
+  ],
+  "amenities_detailed": {
+    "groups": [
+      {
+        "title": "Internet",
+        "list": [
+          {
+            "title": "Wi-Fi",
+            "available": true
+          },
+          {
+            "title": "Wi-Fi in public areas",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Activities",
+        "list": [
+          {
+            "title": "Tennis",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Children",
+        "list": [
+          {
+            "title": "Activities for kids",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Services",
+        "list": [
+          {
+            "title": "Concierge",
+            "available": true
+          },
+          {
+            "title": "Convenience store",
+            "available": true
+          },
+          {
+            "title": "Currency exchange",
+            "available": true
+          },
+          {
+            "title": "Housekeeping",
+            "label": "daily",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Parking & transportation",
+        "list": [
+          {
+            "title": "Private car service",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Accessibility",
+        "list": [
+          {
+            "title": "Accessible parking",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Business & events",
+        "list": [
+          {
+            "title": "Business center",
+            "available": true
+          },
+          {
+            "title": "Meeting rooms",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Languages spoken",
+        "list": [
+          {
+            "title": "English",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Rooms",
+        "list": [
+          {
+            "title": "Air conditioning",
+            "available": true
+          },
+          {
+            "title": "Coffee maker",
+            "available": true
+          },
+          {
+            "title": "Minibar",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Bathrooms",
+        "list": [
+          {
+            "title": "Private bathroom",
+            "available": true
+          },
+          {
+            "title": "Bathtub",
+            "available": true
+          }
+        ]
+      }
+    ],
+    "popular": [
+      {
+        "title": "Air conditioning",
+        "available": true
+      },
+      {
+        "title": "Wi-Fi",
+        "available": true
+      }
+    ]
+  },
+  "other_reviews": [
+    {
+      "source": "Trip.com",
+      "source_icon": "https://www.gstatic.com/travel-hotels/branding/b8089cb0-34b4-458c-8749-9bc4614baba4.png",
+      "source_rating": {
+        "score": 4.699999809265137,
+        "max_score": 5
+      },
+      "reviews": 2706,
+      "user_review": {
+        "username": "Trip.com Member",
+        "date": "4 months ago",
+        "rating": {
+          "score": 5,
+          "max_score": 5
+        },
+        "comment": "The Hotel  was lovely"
+      },
+      "source_number": 84,
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkI6u2Up87iwYt3Gg0vZy8xMXF3cjgwZnJiEAE&source_number=84"
+    },
+    {
+      "source": "IHG",
+      "source_icon": "//www.gstatic.com/travel-hotels/branding/10240345193364607657.png",
+      "source_rating": {
+        "score": 4.875,
+        "max_score": 5
+      },
+      "reviews": 16,
+      "user_review": {
+        "username": "sasha",
+        "date": "a year ago",
+        "rating": {
+          "score": 5,
+          "max_score": 5
+        },
+        "comment": "great..................too mach question!d\n!djdhsidhsjsjdyejdhdhwuwjsbysgwgsgsydh"
+      },
+      "source_number": 20,
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkI6u2Up87iwYt3Gg0vZy8xMXF3cjgwZnJiEAE&source_number=20"
+    }
+  ],
+  "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkI6u2Up87iwYt3Gg0vZy8xMXF3cjgwZnJiEAE",
+  "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkI6u2Up87iwYt3Gg0vZy8xMXF3cjgwZnJiEAE"
+}

@@ -1,0 +1,623 @@
+{
+  "search_metadata": {
+    "id": "69d23de31a29fe1c4d168005",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/OIqg3xoOl6nBvoeG_sj2-g/69d23de31a29fe1c4d168005.json",
+    "created_at": "2026-04-05T10:48:03.683Z",
+    "processed_at": "2026-04-05T10:48:03.685Z",
+    "google_hotels_url": "https://www.google.com/_/TravelFrontendUi/data/batchexecute?rpcids=AtySUc&source-path=/travel/search&hl=en&gl=us&rt=c&soc-app=162&soc-platform=1&soc-device=1",
+    "raw_html_file": "https://serpapi.com/searches/OIqg3xoOl6nBvoeG_sj2-g/69d23de31a29fe1c4d168005.html",
+    "prettify_html_file": "https://serpapi.com/searches/OIqg3xoOl6nBvoeG_sj2-g/69d23de31a29fe1c4d168005.prettify",
+    "total_time_taken": {
+      "float": 3.0068068504333496
+    }
+  },
+  "search_parameters": {
+    "engine": "google_hotels",
+    "q": "Shanghai",
+    "gl": "us",
+    "hl": "en",
+    "currency": "CNY",
+    "check_in_date": "2026-04-19",
+    "check_out_date": "2026-04-20",
+    "adults": 2,
+    "children": 0,
+    "property_token": "ChoIvpXooNSe3aiMARoNL2cvMTFiNmQyOWZwYhAB"
+  },
+  "type": "hotel",
+  "name": "维也纳酒店",
+  "property_token": "ChoIvpXooNSe3aiMARoNL2cvMTFiNmQyOWZwYhAB",
+  "address": "833 Xiupu Rd, Pudong, Shanghai, China, 201315",
+  "directions": "https://maps.google.com/maps?hl=en&gl=ZZ&um=1&ie=UTF-8&fb=1&sa=X&geocode=Kds6oUP7eLI1Mb4KGkT1dFGM&daddr=%E7%BB%B4%E4%B9%9F%E7%BA%B3%E9%85%92%E5%BA%97833+Xiupu+Rd,+Pudong,+Shanghai,+China,+201315",
+  "phone": "+86 21 8013 1666",
+  "phone_link": "tel:+862180131666",
+  "gps_coordinates": {
+    "latitude": 31.127146699999994,
+    "longitude": 121.56849309999998
+  },
+  "check_in_time": "10:00 AM",
+  "featured_prices": [
+    {
+      "source": "au.Bluepillow.com",
+      "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwi59vDHxNaTAxV-qmYCHdYCNdMYACICCAEQARoCc20&co=1&gclid=EAIaIQobChMIufbwx8TWkwMVfqpmAh3WAjXTEAoYASABEgK_W_D_BwE&cid=CAASugHkaEvHLN7mYabgXUCkF1aJkcFdWHmTx-aaCEs1j_1MzyfU97LRqwGnroyTqX_QEwQjk_2-VNsRtCpDqpn8c_tfTG1pC6Qba8mVps-xiKQs1gYWTFCRt7CHewvRUm9KrwqV38VwqHJfZ_OxsjjKYlmquzheyaSMeFn5gqlvuBH5al0cXTSD6EmbJOnHbQxvz-2H8t4_-6DSYn6C8oaNW9y2N8n7g0o46CRNSpVWC17AxPE_I4FWhzUaxuU&sig=AOD64_1dzGIeTycJANql947ojs0lSq2f2A&adurl",
+      "logo": "https://www.gstatic.com/travel-hotels/branding/c770e909-af04-45dd-8ad7-335bc5055826.png",
+      "num_guests": 2,
+      "rate_per_night": {
+        "lowest": "CN¥273",
+        "extracted_lowest": 273
+      },
+      "total_rate": {
+        "lowest": "CN¥273",
+        "extracted_lowest": 273
+      },
+      "free_cancellation": true,
+      "free_cancellation_until_date": "Apr 18",
+      "free_cancellation_until_time": "4:00 AM"
+    }
+  ],
+  "typical_price_range": {
+    "extracted_lowest": 168,
+    "extracted_highest": 252
+  },
+  "nearby_places": [
+    {
+      "category": "Point of interest",
+      "name": "Shanghai Disneyland Park",
+      "link": "https://www.google.com/search?q=Shanghai+Disneyland+Park&stick=H4sIAAAAAAAAAONgFmJQ4tLP1TdILyk3MDDSUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgCFTeYSMwAAAA#fpstate=trskp&trifp=kpq%253DShanghai%252BDisneyland%252BPark%2526skpm%253D/m/0gtw002%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepeOce6IWxkSfQ4rA72pOgb2jZIay1luAin-uz4Dd8QfrPtuSXAJIzbvZdwXb2ILn872JbbdN50hZL-aS6Lwx9CFikGvtHN8oMkQU-wvRNRQL1z2t7idCp_GZx6O8xmNJJVsF450w=w180-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "19 min"
+        }
+      ],
+      "rating": 4.5,
+      "reviews": 3169,
+      "description": "Famed resort with rides & shows modeled on Disney movies, plus souvenir stores & theme restaurants.",
+      "gps_coordinates": {
+        "latitude": 31.1433969,
+        "longitude": 121.6578713
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "The Bund",
+      "link": "https://www.google.com/search?q=The+Bund&stick=H4sIAAAAAAAAAONgFmJQ4tTP1TcwSkqqKtRSzE620s_JT04syczPgzOsEktKihKTQcxiAAUTM2IyAAAA#fpstate=trskp&trifp=kpq%253DThe%252BBund%2526skpm%253D/m/02bbzq%2526t%253Dd",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_P4fQ60VbaLleCSIAU83RWXvP58WNuRoINm9hLpigX8QS89Uv",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "30 min"
+        }
+      ],
+      "rating": 4.7,
+      "reviews": 7009,
+      "description": "Historic, 1,500-meter-long waterside promenade showcasing distinctive modern & colonial buildings.",
+      "gps_coordinates": {
+        "latitude": 31.240261099999998,
+        "longitude": 121.49057699999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Yu Garden",
+      "link": "https://www.google.com/search?q=Yu+Garden&stick=H4sIAAAAAAAAAONgFmJQ4tTP1TewqDC2yNZSzE620s_JT04syczPgzOsEktKihKTQcxiANG2xUAyAAAA#fpstate=trskp&trifp=kpq%253DYu%252BGarden%2526skpm%253D/m/08x38k%2526t%253Dd",
+      "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYTLl2xuE7UCJsAQk3ytdTWNglpB1oNr7IRC4-kb8373X-4nBE",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "29 min"
+        }
+      ],
+      "rating": 4.5,
+      "reviews": 4894,
+      "description": "5-acre garden built in 1577 that features Ming dynasty pavilions, ponds, rockeries & arched bridges.",
+      "gps_coordinates": {
+        "latitude": 31.2272355,
+        "longitude": 121.492094
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Shanghai Tower",
+      "link": "https://www.google.com/search?q=Shanghai+Tower&stick=H4sIAAAAAAAAAONgFmJQ4tLP1TcwrjTJNU3WUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgDAkS8wMwAAAA#fpstate=trskp&trifp=kpq%253DShanghai%252BTower%2526skpm%253D/m/03y4m5c%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweqxSun70TpFogc8WfV9K8_1VLNY_oOz8iS33dzPG5VHRTSwiHGApTPvgJa4_mRxvsZ64usvqTq4_c9mEgeccRAoml-Dwy5v9RSLKCYGoFI1kDZ98sV2whHUMkVSS9WYGpruqSJlzg=w160-h239-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "29 min"
+        }
+      ],
+      "rating": 4.6,
+      "reviews": 3013,
+      "description": "632-m. megatall skyscraper with 2 observation decks, plus restaurants, bars, shops & a hotel.",
+      "gps_coordinates": {
+        "latitude": 31.233518,
+        "longitude": 121.505618
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Oriental Pearl TV Tower",
+      "link": "https://www.google.com/search?q=Oriental+Pearl+TV+Tower&stick=H4sIAAAAAAAAAONgFmJQ4tTP1TcwMi3MMdVSzE620s_JT04syczPgzOsEktKihKTQcxiAEc4gogyAAAA#fpstate=trskp&trifp=kpq%253DOriental%252BPearl%252BTV%252BTower%2526skpm%253D/m/025ql5%2526t%253Dd",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS-gfdoywEaP5YM7js0sNu3tdTPKtPcZpfwzqjFCjavtXxCZd5",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "33 min"
+        }
+      ],
+      "rating": 4.6,
+      "reviews": 7358,
+      "description": "Futuristic TV tower (468-meters tall) offering city vistas, a history museum & revolving restaurant.",
+      "gps_coordinates": {
+        "latitude": 31.239688899999997,
+        "longitude": 121.49975529999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Shanghai Museum",
+      "link": "https://www.google.com/search?q=Shanghai+Museum&stick=H4sIAAAAAAAAAONgFmJQ4tTP1TcwMi3MK9JSzE620s_JT04syczPgzOsEktKihKTQcxiAKO2RD0yAAAA#fpstate=trskp&trifp=kpq%253DShanghai%252BMuseum%2526skpm%253D/m/025qnr%2526t%253Dd",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxRWLMkhsDN4v-fUP-d6dM1Knv6Hy8B-jVmSSN5NH_i8pZ0N-Q",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "27 min"
+        }
+      ],
+      "rating": 4.3,
+      "reviews": 1248,
+      "description": "Huge, free museum with extensive displays including bronze & jade artifacts, sculptures & paintings.",
+      "gps_coordinates": {
+        "latitude": 31.228330699999997,
+        "longitude": 121.4755278
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Shanghai World Financial Center",
+      "link": "https://www.google.com/search?q=Shanghai+World+Financial+Center&stick=H4sIAAAAAAAAAONgFmJQ4tLP1TcwMiuwNLbQUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgDhfvk1MwAAAA#fpstate=trskp&trifp=kpq%253DShanghai%252BWorld%252BFinancial%252BCenter%2526skpm%253D/m/026p938%2526t%253Dd",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShkB4jQn3UbtJZYLyI1iRzuhmmQl1-emol5SdiYqOhEA15FE7_",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "31 min"
+        }
+      ],
+      "gps_coordinates": {
+        "latitude": 31.2343843,
+        "longitude": 121.5078265
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Tianzifang",
+      "link": "https://www.google.com/search?q=Tianzifang&stick=H4sIAAAAAAAAAONgFmJQ4tLP1TewMMgwtCjTUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgDL9-rXMwAAAA#fpstate=trskp&trifp=kpq%253DTianzifang%2526skpm%253D/m/080h18v%2526t%253Dd",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSS4u7YEcXMzEX8Y26zLeUtQLZdigvYVCCkdEb-P9f40dOO_aPd",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "29 min"
+        }
+      ],
+      "rating": 4.2,
+      "reviews": 1936,
+      "description": "This former French Concession area with narrow alleys is known for its quaint shops, cafes & bars.",
+      "gps_coordinates": {
+        "latitude": 31.208811999999998,
+        "longitude": 121.468898
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Jin Mao Tower",
+      "link": "https://www.google.com/search?q=Jin+Mao+Tower&stick=H4sIAAAAAAAAAONgFmJQ4tTP1TcwMi3MKtFSzE620s_JT04syczPgzOsEktKihKTQcxiAOAX15oyAAAA#fpstate=trskp&trifp=kpq%253DJin%252BMao%252BTower%2526skpm%253D/m/025qjt%2526t%253Dd",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT12dnpjQ0JK7keRSX1LDsQT2K1sI25c6ypnJBLVOlD5zQS2Hcf",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "31 min"
+        }
+      ],
+      "rating": 4.6,
+      "reviews": 560,
+      "description": "88-story, spired skyscraper offering restaurants, offices, a Grand Hyatt hotel & observation deck.",
+      "gps_coordinates": {
+        "latitude": 31.235251499999997,
+        "longitude": 121.50574909999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Century Park",
+      "link": "https://www.google.com/search?q=Century+Park&stick=H4sIAAAAAAAAAONgFmJQ4tTP1TcwT47PS9dSzE620s_JT04syczPgzOsEktKihKTQcxiAF-_bhMyAAAA#fpstate=trskp&trifp=kpq%253DCentury%252BPark%2526skpm%253D/m/07c_ng%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweq4uUJTnUJ9zjS3YV9Qk3WsDRY25THD6e_EWAYtuJlHLDcu89cpA5PGm35ZjsgWTfXB_y1B8tRznU9IwheTmdbbWcQ_goJyLmmFhphLPJ_pgYL032iuiT3xPE2aX5HWT_zG1wyx=w160-h120-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "20 min"
+        }
+      ],
+      "rating": 4.4,
+      "reviews": 1582,
+      "description": "Urban 140-hectare park featuring lawns & lakes, plus a bird sanctuary & a famous flower clock.",
+      "gps_coordinates": {
+        "latitude": 31.212134,
+        "longitude": 121.543724
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Jade Buddha Temple",
+      "link": "https://www.google.com/search?q=Jade+Buddha+Temple&stick=H4sIAAAAAAAAAONgFmJQ4tTP1TcwMstJLtFSzE620s_JT04syczPgzOsEktKihKTQcxiACi48cEyAAAA#fpstate=trskp&trifp=kpq%253DJade%252BBuddha%252BTemple%2526skpm%253D/m/026lct%2526t%253Dd",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZcVnFN98M-sAFBGEAZJs6pdU48czD4AgSWJw0ybBHq981CN42",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "35 min"
+        }
+      ],
+      "rating": 4.7,
+      "reviews": 881,
+      "description": "Active Buddhist temple known for its large, ornate jade Buddha sculptures.",
+      "gps_coordinates": {
+        "latitude": 31.2413465,
+        "longitude": 121.4451206
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Shanghai Science and Technology Museum",
+      "link": "https://www.google.com/search?q=Shanghai+Science+and+Technology+Museum&stick=H4sIAAAAAAAAAONgFmJQ4tTP1TcwT47PTdNSzE620s_JT04syczPgzOsEktKihKTQcxiAKpUf9wyAAAA#fpstate=trskp&trifp=kpq%253DShanghai%252BScience%252Band%252BTechnology%252BMuseum%2526skpm%253D/m/07c_mf%2526t%253Dd",
+      "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBftB80y7Dvef_KdSM4jsm2hl60MyZ0lO0oiE751va2F3ZVtoY",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "21 min"
+        }
+      ],
+      "rating": 4.2,
+      "reviews": 1794,
+      "description": "Modern museum focusing on technology, with educational programs, multimedia exhibits & theaters.",
+      "gps_coordinates": {
+        "latitude": 31.217969999999998,
+        "longitude": 121.541078
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "China Art Museum",
+      "link": "https://www.google.com/search?q=China+Art+Museum&stick=H4sIAAAAAAAAAONgFmJQ4tLP1TfISy8xzTLQUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgBu7GrKMwAAAA#fpstate=trskp&trifp=kpq%253DChina%252BArt%252BMuseum%2526skpm%253D/m/0ngt5j0%2526t%253Dd",
+      "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHU-dmO2RelyaRUM7RBXGVkTg69o8iBknDd03XPkuDBy1agrFv",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "24 min"
+        }
+      ],
+      "rating": 4.5,
+      "reviews": 377,
+      "description": "Free museum featuring modern & contemporary works by Chinese artists in a 2010 World Expo pavilion.",
+      "gps_coordinates": {
+        "latitude": 31.184669999999997,
+        "longitude": 121.49476899999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "China Pavilion",
+      "link": "https://www.google.com/search?q=China+Pavilion&stick=H4sIAAAAAAAAAONgFmJQ4tLP1TdINzXJyDLTUsxOttLPyU9OLMnMz4MzrBJLSooSk0HMYgAJR81zMwAAAA#fpstate=trskp&trifp=kpq%253DChina%252BPavilion%2526skpm%253D/m/0g54hj6%2526t%253Dd",
+      "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweo1wVjkh6Z03LDxpRwr9s6kLMlIlpsNzFL-Qo3O1-SCiVHobSUhGVDCZT-zd88DwfNA-LqAheUVFelHGngZln00VCB3whwLc-pvH5VG0uw5CsvRzfUqPX-t3HyMiMvcKhxE12Bu=w160-h213-k-no",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "24 min"
+        }
+      ],
+      "rating": 4.2,
+      "reviews": 58,
+      "description": "Vast structure designed for the 2010 World Expo to resemble an ancient crown, now with art exhibits.",
+      "gps_coordinates": {
+        "latitude": 31.184475,
+        "longitude": 121.49477499999999
+      }
+    },
+    {
+      "category": "Point of interest",
+      "name": "Longhua Temple",
+      "link": "https://www.google.com/search?q=Longhua+Temple&stick=H4sIAAAAAAAAAONgFmJQ4tTP1TcwTTfMNdJSzE620s_JT04syczPgzOsEktKihKTQcxiAA082XUyAAAA#fpstate=trskp&trifp=kpq%253DLonghua%252BTemple%2526skpm%253D/m/05g1m2%2526t%253Dd",
+      "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSuzmR0pV8BrNKuB5mj_6I8usKm_qByjvJBdo5d0BONr_BAiTiM",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "30 min"
+        }
+      ],
+      "rating": 4.7,
+      "reviews": 244,
+      "description": "This reconstructed 3rd-century Buddhist temple features towers, a library & a traditional garden.",
+      "gps_coordinates": {
+        "latitude": 31.173807,
+        "longitude": 121.451911
+      }
+    },
+    {
+      "category": "Airports",
+      "name": "Shanghai Hongqiao International Airport",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "39 min"
+        }
+      ],
+      "gps_coordinates": {
+        "latitude": 31.197777799999997,
+        "longitude": 121.336389
+      }
+    },
+    {
+      "category": "Airports",
+      "name": "Shanghai Pudong International Airport",
+      "transportations": [
+        {
+          "type": "Taxi",
+          "duration": "26 min"
+        }
+      ],
+      "gps_coordinates": {
+        "latitude": 31.1433333,
+        "longitude": 121.805278
+      }
+    }
+  ],
+  "hotel_class": "3-star hotel",
+  "extracted_hotel_class": 3,
+  "images": [
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhEROf7_e1WyJaGsGcq6v-QlCqpdo9dI_Yp-C8m-aUllMrn4TWeTebhsWJbNCIWvdL6nIDKrwts-MbpB8dyM_58LBt8DpRerlWHlkFF0G1eVwzUtUEYvVaNf2qraqtqVpUsa8ugQIzixdT6mzP6fTwcPaD7xXbEHyUmvYuBo8pRc7RTshzu8Rsmw3g=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://cdn.worldota.net/t/1024x768/content/d7/ea/d7ea91b508f6389d9d2d1c341a827a462b51164e.jpeg"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhEVNyz6C79MSvvBkRt8il8ZdfpYxv53_O6cSRhzhaxPHmcZ7sTzkkyG9JxPdlFDTiI_8NpczC6ny2bTjDAZKUdRpwPOibOriUhcigqoDYNaVVuJ_K_4Lndp0Q3Rv9j194IgEtrXQ0uSb_HJ8zLCN8RI-aga5gV2EKORkTdwuEsjoA6ARkqc2og=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://cdn.worldota.net/t/1024x768/content/e3/0b/e30bb2c5320c098974ff913b6cdc27051f1be77e.jpeg"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhFgqkNO7L1OlgMfbFswuA2B4x4BQlcEJmtEyk6CM3TlK31CeBZJmsT_qHQvBI88SRcLtJY9f0HMu31zjF2ainRMBYC5XdVCsCLcOD0dFRv92eKd-ihCR3b8V5jCxuLLsC2mzyKLvSWt3RigywFY5Z_azEXpj7Yvi9lcY_Vy-DDstrP80etCFt93sw=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://cdn.worldota.net/t/1024x768/content/ba/d3/bad3568dbe44f68504be7ebf825b669f70512fc3.jpeg"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhHe2LwVGdSTPbO3zII7MoxlVnaoSd69LaALRgf23uYjs9UDws2yO4tnKIH7Eaj98EQ2MqlDelCJTKIR12v9tl8NfGBpKNvs4O0ANN6gd78np4QU70m5BN35zSp-sxYRn4Qxzw7rx6DU8qdVyNC9jBBBaueTGISoMOYJtWT8-vfC1OVjCgE5KxELGQ=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://cdn.worldota.net/t/1024x768/content/29/d8/29d835d0eafcee17f4ebaf3150740cf9167ec1e8.jpeg"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhEm80aVIZFyZW8Zf8qFiIkbBdtFVAMZ4Dqfk1d9-JkpieNrh7n-B9Ef9bzv4Oilvrrrc_rwXRChqBKJe7tWQMtg48CwVsVfVh9ZZ4BnzjcyWIcPBjGKaI5hjwAg1zgH8cb2vfLJAY74WCMivcW0Ef1EsOeo22o7k3f3Ec2-jYYe34I0FM3gCxM=s287-w287-h192-n-k-no-v1",
+      "original_image": "http://pix8.agoda.net/property/71475689/0/1a01cd6f1a748ae8e575f33b495ec780.jpeg?ce=2"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhFv0vAo8bSB45gVL09wjOFQYcdOxmXH-K-GFnG4hOGbVbY6Ui6ga56z7dU0w3zGpuv31I66wdeABHlIAR4fn878qCwlb67Re4ODC20qoQtqdEUSfy9Kam-HE4W5ohtlxzyaP_oygC7S-wmTDPFs-hHJb0mkcRmB5m5ViwtFr-0iJx4zUI_3Th-S=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://cdn.worldota.net/t/1024x768/content/33/89/3389a091a45ff92342e51419deab81b266eaeab7.JPEG"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhFbrHFz2zy8Tb9XFOCQfGc-U3UmeGENl7q1SubKiVKQ8igsArRHz0YGNDwC0d4vvcmGK7yyfy1T5EQgnST0fjzo7eh-Ni3DseAmfAgXAOVItB2CvgOoRMM9CB4OhIxXecZOsycnmve5e4br79cbPriuYhgc8cqmn2qGAzwsaBbMKV3-tSrD6LiwDg=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://cdn.worldota.net/t/1024x768/carsolize/c2/a7/c2a71f65d3dde2e07b8ea0a2bf63a6f33218ca2d.jpeg"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhH2W2yibUCrcE19yxkXsxeHqXvUQXQtcSzaiTLLC2lvC6nXqsNAJKEtAvAR3LhVqwpIXsdgpX37is110Ap0susEdR1yg9Pi1tsHr9i_vMZBZrtxiIwbsibtIYHsHyG32onvuP-WTwbHeIvmVW3uSUOqg_n_45twKeJ2Ka76EJ1-2qUpfCbwRNpqEA=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://cdn.worldota.net/t/1024x768/content/07/c2/07c2770b4e94d7aa4507639594a8a04f27a1375c.jpeg"
+    },
+    {
+      "thumbnail": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhGy73iPS5UQ5ibam3l9_XUtngZzF26Kr68vpttZcUpK6Gb3kWLPfrPuTQjKyk3vn4xbeEbpAXpDZ3v9up80yVhbESoxh5ik7D3SSmjcUq9gg-L-Hmc98BcIdPY0ZJWbWUypfFTXfKZ3H2zVjbMZ1jN_Weh612W1y9NT6EmkL314zmyIIBRT3OM=s287-w287-h192-n-k-no-v1",
+      "original_image": "https://cdn.worldota.net/t/1024x768/content/79/51/7951b45f02aede5b101cd5369d0d19f9ba04745e.jpeg"
+    }
+  ],
+  "overall_rating": 4.3,
+  "reviews": 30,
+  "ratings": [
+    {
+      "stars": 5,
+      "count": 15
+    },
+    {
+      "stars": 4,
+      "count": 12
+    },
+    {
+      "stars": 3,
+      "count": 0
+    },
+    {
+      "stars": 2,
+      "count": 2
+    },
+    {
+      "stars": 1,
+      "count": 1
+    }
+  ],
+  "location_rating": 3.7,
+  "amenities": [
+    "Wi-Fi",
+    "Restaurant",
+    "Breakfast",
+    "Breakfast buffet",
+    "Front desk",
+    "Full-service laundry",
+    "Kid-friendly",
+    "Parking",
+    "Air conditioning"
+  ],
+  "excluded_amenities": [
+    "Pool",
+    "Hot tub",
+    "Spa",
+    "Pet-friendly"
+  ],
+  "amenities_detailed": {
+    "groups": [
+      {
+        "title": "Internet",
+        "list": [
+          {
+            "title": "Wi-Fi",
+            "label": "free",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Food & drink",
+        "list": [
+          {
+            "title": "Restaurant",
+            "available": true
+          },
+          {
+            "title": "Breakfast",
+            "available": true
+          },
+          {
+            "title": "Breakfast buffet",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Services",
+        "list": [
+          {
+            "title": "Front desk",
+            "label": "24 hour",
+            "available": true
+          },
+          {
+            "title": "Full-service laundry",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Children",
+        "list": [
+          {
+            "title": "Kid-friendly",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Pools",
+        "list": [
+          {
+            "title": "Pool",
+            "available": false
+          },
+          {
+            "title": "Hot tub",
+            "available": false
+          }
+        ]
+      },
+      {
+        "title": "Parking & transportation",
+        "list": [
+          {
+            "title": "Parking",
+            "available": true
+          }
+        ]
+      },
+      {
+        "title": "Wellness",
+        "list": [
+          {
+            "title": "Spa",
+            "available": false
+          }
+        ]
+      },
+      {
+        "title": "Pets",
+        "list": [
+          {
+            "title": "Pet-friendly",
+            "available": false
+          }
+        ]
+      },
+      {
+        "title": "Rooms",
+        "list": [
+          {
+            "title": "Air conditioning",
+            "available": true
+          }
+        ]
+      }
+    ],
+    "popular": [
+      {
+        "title": "Wi-Fi",
+        "label": "free",
+        "available": true
+      },
+      {
+        "title": "Air conditioning",
+        "available": true
+      },
+      {
+        "title": "Breakfast",
+        "available": true
+      },
+      {
+        "title": "Parking",
+        "available": true
+      }
+    ]
+  },
+  "other_reviews": [
+    {
+      "source": "Trip.com",
+      "source_icon": "https://www.gstatic.com/travel-hotels/branding/b8089cb0-34b4-458c-8749-9bc4614baba4.png",
+      "source_rating": {
+        "score": 4.5,
+        "max_score": 5
+      },
+      "reviews": 2074,
+      "user_review": {
+        "username": "Trip.com Member",
+        "date": "5 months ago",
+        "rating": {
+          "score": 5,
+          "max_score": 5
+        },
+        "comment": "good day for me to be a great day for me to be a great day for me to"
+      },
+      "source_number": 84,
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoIvpXooNSe3aiMARoNL2cvMTFiNmQyOWZwYhAB&source_number=84"
+    },
+    {
+      "source": "Tripadvisor",
+      "source_icon": "https://www.gstatic.com/travel-hotels/branding/icon_100532569.png",
+      "source_rating": {
+        "score": 2.799999952316284,
+        "max_score": 5
+      },
+      "reviews": 10,
+      "user_review": {
+        "username": "714samih",
+        "date": "6 years ago",
+        "rating": {
+          "score": 3,
+          "max_score": 5
+        },
+        "comment": "Single Rooms are so tinny can’t move. Always ask for a suite room. Very noisy in the corridor between the rooms. Staff English is poor. Nothing around the hotel to roam around. Only plus is its location near the airport with free airport transportation.",
+        "link": "https://www.tripadvisor.com/Hotel_Review-g308272-d7007437-r672670702?m=68573&staydates=2026_04_19_2026_04_20&uguests=1_2_0&supdv=desktop&supuc=AU&supul=en"
+      },
+      "source_number": 100532569,
+      "serpapi_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoIvpXooNSe3aiMARoNL2cvMTFiNmQyOWZwYhAB&source_number=100532569"
+    }
+  ],
+  "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoIvpXooNSe3aiMARoNL2cvMTFiNmQyOWZwYhAB",
+  "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoIvpXooNSe3aiMARoNL2cvMTFiNmQyOWZwYhAB"
+}

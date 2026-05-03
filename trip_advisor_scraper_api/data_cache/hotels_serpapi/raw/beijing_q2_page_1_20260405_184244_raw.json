@@ -1,0 +1,3885 @@
+{
+  "search_metadata": {
+    "id": "69d23cb1d3c51252440336fc",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/JlTEKX4BNZysebwvTxiOTQ/69d23cb1d3c51252440336fc.json",
+    "created_at": "2026-04-05T10:42:57.375Z",
+    "processed_at": "2026-04-05T10:42:57.376Z",
+    "google_hotels_url": "https://www.google.com/_/TravelFrontendUi/data/batchexecute?rpcids=AtySUc&source-path=/travel/search&hl=en&gl=us&rt=c&soc-app=162&soc-platform=1&soc-device=1",
+    "raw_html_file": "https://serpapi.com/searches/JlTEKX4BNZysebwvTxiOTQ/69d23cb1d3c51252440336fc.html",
+    "prettify_html_file": "https://serpapi.com/searches/JlTEKX4BNZysebwvTxiOTQ/69d23cb1d3c51252440336fc.prettify",
+    "total_time_taken": {
+      "float": 2.3749916553497314
+    }
+  },
+  "search_parameters": {
+    "engine": "google_hotels",
+    "q": "hotels in Beijing",
+    "gl": "us",
+    "hl": "en",
+    "currency": "CNY",
+    "check_in_date": "2026-04-19",
+    "check_out_date": "2026-04-20",
+    "adults": 2,
+    "children": 0
+  },
+  "search_information": {
+    "total_results": 15000
+  },
+  "brands": [
+    {
+      "id": 33,
+      "name": "Accor Live Limitless",
+      "children": [
+        {
+          "id": 8,
+          "name": "Fairmont Hotels and Resorts"
+        },
+        {
+          "id": 101,
+          "name": "Grand Mercure"
+        },
+        {
+          "id": 21,
+          "name": "Ibis"
+        },
+        {
+          "id": 91,
+          "name": "Mercure"
+        },
+        {
+          "id": 90,
+          "name": "Pullman Hotels and Resorts"
+        },
+        {
+          "id": 84,
+          "name": "Sofitel"
+        },
+        {
+          "id": 32,
+          "name": "Swissôtel"
+        }
+      ]
+    },
+    {
+      "id": 258,
+      "name": "Bvlgari"
+    },
+    {
+      "id": 20,
+      "name": "Choice Hotels",
+      "children": [
+        {
+          "id": 27,
+          "name": "Comfort"
+        }
+      ]
+    },
+    {
+      "id": 289,
+      "name": "Four Seasons"
+    },
+    {
+      "id": 9,
+      "name": "Hanting"
+    },
+    {
+      "id": 28,
+      "name": "Hilton Honors",
+      "children": [
+        {
+          "id": 7,
+          "name": "Conrad"
+        },
+        {
+          "id": 81,
+          "name": "DoubleTree by Hilton"
+        },
+        {
+          "id": 115,
+          "name": "Hampton by Hilton"
+        },
+        {
+          "id": 71,
+          "name": "Hilton Garden Inn"
+        },
+        {
+          "id": 54,
+          "name": "Hilton Hotels & Resorts"
+        },
+        {
+          "id": 36,
+          "name": "Home2 Suites"
+        },
+        {
+          "id": 41,
+          "name": "Waldorf Astoria"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Hyatt",
+      "children": [
+        {
+          "id": 117,
+          "name": "Grand Hyatt"
+        },
+        {
+          "id": 121,
+          "name": "Hyatt Place"
+        },
+        {
+          "id": 122,
+          "name": "Hyatt Regency"
+        },
+        {
+          "id": 118,
+          "name": "Park Hyatt"
+        },
+        {
+          "id": 262,
+          "name": "Unbound Collection"
+        },
+        {
+          "id": 410,
+          "name": "urCove"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "IHG Hotels & Resorts",
+      "children": [
+        {
+          "id": 42,
+          "name": "Crowne Plaza"
+        },
+        {
+          "id": 64,
+          "name": "Holiday Inn"
+        },
+        {
+          "id": 56,
+          "name": "Holiday Inn Express"
+        },
+        {
+          "id": 126,
+          "name": "Hualuxe"
+        },
+        {
+          "id": 2,
+          "name": "InterContinental Hotels & Resorts"
+        },
+        {
+          "id": 297,
+          "name": "Regent"
+        }
+      ]
+    },
+    {
+      "id": 325,
+      "name": "Kempinski"
+    },
+    {
+      "id": 46,
+      "name": "Marriott Bonvoy",
+      "children": [
+        {
+          "id": 60,
+          "name": "Aloft Hotels"
+        },
+        {
+          "id": 86,
+          "name": "Courtyard by Marriott"
+        },
+        {
+          "id": 134,
+          "name": "Element"
+        },
+        {
+          "id": 58,
+          "name": "Fairfield Inn by Marriott"
+        },
+        {
+          "id": 135,
+          "name": "Four Points by Sheraton"
+        },
+        {
+          "id": 26,
+          "name": "JW Marriott Hotels"
+        },
+        {
+          "id": 257,
+          "name": "Marriott Executive Apartments"
+        },
+        {
+          "id": 61,
+          "name": "Marriott Hotels & Resorts"
+        },
+        {
+          "id": 131,
+          "name": "Renaissance Hotels"
+        },
+        {
+          "id": 3,
+          "name": "Ritz-Carlton Hotel Company"
+        },
+        {
+          "id": 12,
+          "name": "Sheraton Hotels and Resorts"
+        },
+        {
+          "id": 136,
+          "name": "St. Regis"
+        },
+        {
+          "id": 39,
+          "name": "Westin Hotels & Resorts"
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "name": "Radisson Hotel Group",
+      "children": [
+        {
+          "id": 45,
+          "name": "Park Plaza"
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "name": "Wyndham Hotels & Resorts",
+      "children": [
+        {
+          "id": 19,
+          "name": "Days Inn"
+        },
+        {
+          "id": 38,
+          "name": "Howard Johnson"
+        },
+        {
+          "id": 50,
+          "name": "Ramada"
+        },
+        {
+          "id": 93,
+          "name": "Super 8 Motels"
+        },
+        {
+          "id": 150,
+          "name": "Wyndham"
+        }
+      ]
+    }
+  ],
+  "ads": [
+    {
+      "name": "Renaissance Beijing Wangfujing Hotel",
+      "source": "Booking.com",
+      "source_icon": "https://www.gstatic.com/travel-hotels/branding/icon_184.png",
+      "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiZ-Ne1w9aTAxUXONQBHT8EFHsYACICCAEQBxoCb2E&co=1&gclid=EAIaIQobChMImfjXtcPWkwMVFzjUAR0_BBR7EA0YASABEgKuDfD_BwE&cid=CAASugHkaN7ct5nbe6wsnk8RCiRWDGzOAbjfjWa3j0AWZowkMo73tTBsmI_nwgNO5p_oD7yqAVQCVk5pBEwkMBwKzgdh8D8rWBaaFXdVqaZQt-SYr5YSFDLOL89l3vuFHQAXyShFF6UCVppOalxvyA4oksFeucON90sEUvERZuKHKA3AchKT9RHTLqQK_JD2rizlPx5wXt5S1n15sspl1EEm4WsA4ID5rBEkltWYIh15Q4eFqRqI9dqCMquyRPs&sig=AOD64_2qG6LNZi5SzO4dzDrZ-65LjyaE8Q&adurl=",
+      "property_token": "CgoI9qSD_pOG_uMEEAE",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=CgoI9qSD_pOG_uMEEAE&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 39.921223,
+        "longitude": 116.41006999999998
+      },
+      "hotel_class": 5,
+      "thumbnail": "https://lh6.googleusercontent.com/proxy/b5--aHxbxLwQpetR3kbOVUu32x8We7dAabxemSp8UVf8sQkn9415atYJxrbhTuM9QFfq8ktt3OGhrmzxaTG_VDpIdTWDv_FHOzy2EpJ_BNXw6_HgXNBKxAsXU--kRfgqewktr59JlQg4emzb25W56yP2F5Qm-nw=w225-h150-k-no",
+      "overall_rating": 4.3,
+      "reviews": 280,
+      "price": "CN¥1,224",
+      "extracted_price": 1224,
+      "amenities": [
+        "Hot tub",
+        "Spa",
+        "Pool",
+        "Kid-friendly",
+        "Restaurant",
+        "Bar",
+        "Room service",
+        "Airport shuttle",
+        "Fitness center",
+        "Air conditioning"
+      ],
+      "free_cancellation": true
+    },
+    {
+      "name": "InterContinental Beijing Beichen",
+      "source": "InterContinental Beijing Beichen",
+      "source_icon": "https://www.gstatic.com/travel-hotels/branding/8621728485584542106.png",
+      "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiZ-Ne1w9aTAxUXONQBHT8EFHsYACICCAEQDRoCb2E&co=1&gclid=EAIaIQobChMImfjXtcPWkwMVFzjUAR0_BBR7EA0YAiABEgLX2vD_BwE&cid=CAASugHkaN7ct5nbe6wsnk8RCiRWDGzOAbjfjWa3j0AWZowkMo73tTBsmI_nwgNO5p_oD7yqAVQCVk5pBEwkMBwKzgdh8D8rWBaaFXdVqaZQt-SYr5YSFDLOL89l3vuFHQAXyShFF6UCVppOalxvyA4oksFeucON90sEUvERZuKHKA3AchKT9RHTLqQK_JD2rizlPx5wXt5S1n15sspl1EEm4WsA4ID5rBEkltWYIh15Q4eFqRqI9dqCMquyRPs&sig=AOD64_18kfEdc9EhxIBbCvrg8Ysecq_Q3w&adurl=",
+      "property_token": "CgoI06yLtoaBqv9AEAE",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=CgoI06yLtoaBqv9AEAE&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 39.996483,
+        "longitude": 116.38081000000001
+      },
+      "hotel_class": 5,
+      "thumbnail": "https://lh6.googleusercontent.com/proxy/uReH8Bx56L_6oG6_tlNm9wZRv9AFbHiC3K817saUuMsIxZi1ZnRKYfSvhgvb7d0rT-JYdll-vlE-C3unQlPz9WWREPrDWt1b94VpBS83ZsxEIQ4VusGR6CUj9QPXuvlzE_HN6LYPvjmfhKeIU653jE36eTx-o0w=w225-h150-k-no",
+      "overall_rating": 4.3,
+      "reviews": 209,
+      "price": "CN¥2,039",
+      "extracted_price": 2039,
+      "amenities": [
+        "Hot tub",
+        "Pool",
+        "Kid-friendly",
+        "Restaurant",
+        "Bar",
+        "Room service",
+        "Airport shuttle",
+        "Golf",
+        "Fitness center",
+        "Air conditioning"
+      ],
+      "free_cancellation": true
+    },
+    {
+      "name": "Crowne Plaza Beijing Lido",
+      "source": "Crowne Plaza Beijing Lido",
+      "source_icon": "https://www.gstatic.com/travel-hotels/branding/10240345193364607657.png",
+      "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiZ-Ne1w9aTAxUXONQBHT8EFHsYACICCAEQCxoCb2E&co=1&gclid=EAIaIQobChMImfjXtcPWkwMVFzjUAR0_BBR7EA0YAyABEgI1ZfD_BwE&cid=CAASugHkaN7ct5nbe6wsnk8RCiRWDGzOAbjfjWa3j0AWZowkMo73tTBsmI_nwgNO5p_oD7yqAVQCVk5pBEwkMBwKzgdh8D8rWBaaFXdVqaZQt-SYr5YSFDLOL89l3vuFHQAXyShFF6UCVppOalxvyA4oksFeucON90sEUvERZuKHKA3AchKT9RHTLqQK_JD2rizlPx5wXt5S1n15sspl1EEm4WsA4ID5rBEkltWYIh15Q4eFqRqI9dqCMquyRPs&sig=AOD64_1UadgHG_rt6Ppzoh9y1JXFaTK2UQ&adurl=",
+      "property_token": "CgsImtvSsO3L2KD1ARAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=CgsImtvSsO3L2KD1ARAB&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 39.977852,
+        "longitude": 116.479234
+      },
+      "hotel_class": 5,
+      "thumbnail": "https://lh5.googleusercontent.com/proxy/6_VoQhFGAKPccejfcI6_EcHRZZmTeYMocIRQ5CC0CUmb3VC6GJkB7J3iPZPhQAj3X2UfXt6XMx_5ltWh3FvvdQUBy9IqINNOTjBZ-TDHoO-jGalyi-VGgSmnAkzFOpmHEbc_hSsnFlWy-IbWXXwtqYViHWOyKw=w267-h150-k-no",
+      "overall_rating": 4.5,
+      "reviews": 123,
+      "price": "CN¥732",
+      "extracted_price": 732,
+      "amenities": [
+        "Hot tub",
+        "Pool",
+        "Kid-friendly",
+        "Restaurant",
+        "Bar",
+        "Room service",
+        "Airport shuttle",
+        "Fitness center",
+        "Air conditioning"
+      ]
+    },
+    {
+      "name": "Shangri-La Hotel, Beijing",
+      "source": "Expedia.com",
+      "source_icon": "https://www.gstatic.com/travel-hotels/branding/ac238c97-1652-4830-8da8-bb8d8883af88.png",
+      "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiZ-Ne1w9aTAxUXONQBHT8EFHsYACICCAEQCRoCb2E&co=1&gclid=EAIaIQobChMImfjXtcPWkwMVFzjUAR0_BBR7EA0YBCABEgKkzPD_BwE&cid=CAASugHkaN7ct5nbe6wsnk8RCiRWDGzOAbjfjWa3j0AWZowkMo73tTBsmI_nwgNO5p_oD7yqAVQCVk5pBEwkMBwKzgdh8D8rWBaaFXdVqaZQt-SYr5YSFDLOL89l3vuFHQAXyShFF6UCVppOalxvyA4oksFeucON90sEUvERZuKHKA3AchKT9RHTLqQK_JD2rizlPx5wXt5S1n15sspl1EEm4WsA4ID5rBEkltWYIh15Q4eFqRqI9dqCMquyRPs&sig=AOD64_3JeK85nfMWBNS73IHYHVUzPzA5QQ&adurl=",
+      "property_token": "CgsIoPHxhsTgs4f_ARAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=CgsIoPHxhsTgs4f_ARAB&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 39.944285,
+        "longitude": 116.30831300000001
+      },
+      "hotel_class": 5,
+      "thumbnail": "https://lh6.googleusercontent.com/proxy/uaUqY5_ttlyaPV5VSWp5ti2rMHxPyuPoz2mJw3Gl2dHBvDd3sfrsHJHz6X-KeMJigSGfd3lQj-6dTaj_Xa4ZbpNvclTSYaNbLgsOKnuVcIA93orBNSUZ45xnqyt1kbdqd2RkDeD9PfJwybI561Os5Vi3bpnQtw=w225-h150-k-no",
+      "overall_rating": 4.4,
+      "reviews": 490,
+      "price": "CN¥955",
+      "extracted_price": 955,
+      "amenities": [
+        "Spa",
+        "Pool",
+        "Kid-friendly",
+        "Restaurant",
+        "Bar",
+        "Room service",
+        "Airport shuttle",
+        "Fitness center",
+        "Air conditioning"
+      ]
+    },
+    {
+      "name": "Holiday Inn Temple Of Heaven Beijing",
+      "source": "Holiday Inn Temple Of Heaven Beijing",
+      "source_icon": "https://www.gstatic.com/travel-hotels/branding/4864225593847480026.png",
+      "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiZ-Ne1w9aTAxUXONQBHT8EFHsYACICCAEQERoCb2E&co=1&gclid=EAIaIQobChMImfjXtcPWkwMVFzjUAR0_BBR7EA0YBSABEgKq6fD_BwE&cid=CAASugHkaN7ct5nbe6wsnk8RCiRWDGzOAbjfjWa3j0AWZowkMo73tTBsmI_nwgNO5p_oD7yqAVQCVk5pBEwkMBwKzgdh8D8rWBaaFXdVqaZQt-SYr5YSFDLOL89l3vuFHQAXyShFF6UCVppOalxvyA4oksFeucON90sEUvERZuKHKA3AchKT9RHTLqQK_JD2rizlPx5wXt5S1n15sspl1EEm4WsA4ID5rBEkltWYIh15Q4eFqRqI9dqCMquyRPs&sig=AOD64_14OJzePNIch7IXXxdCdfd0ypWUng&adurl=",
+      "property_token": "CgoIs8Ha_b7Sy5YoEAE",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=CgoIs8Ha_b7Sy5YoEAE&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 39.86146000000001,
+        "longitude": 116.41440999999999
+      },
+      "hotel_class": 4,
+      "thumbnail": "https://lh6.googleusercontent.com/proxy/4yRJO_GrBgry-1XHPiqQ-5Fjw05IXJlUy-p1w1BaMh6Ve1F-JKk-7zT4IsuuD-iFHn1Si8vH-iIMwyZVs-fRIUCM_I9VJ1jRP5wwtN4oAQ-dORltVRWNeI8l2a8qiPATs1QkNCfJDNARv-8F3HIbxRdOO4JB-A=w225-h150-k-no",
+      "overall_rating": 4,
+      "reviews": 93,
+      "price": "CN¥590",
+      "extracted_price": 590,
+      "amenities": [
+        "Pool",
+        "Kid-friendly",
+        "Restaurant",
+        "Bar",
+        "Room service",
+        "Airport shuttle",
+        "Fitness center",
+        "Air conditioning"
+      ]
+    },
+    {
+      "name": "Grand Hotel Beijing",
+      "source": "Hotels.com",
+      "source_icon": "https://www.gstatic.com/travel-hotels/branding/306127930749010778.png",
+      "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiZ-Ne1w9aTAxUXONQBHT8EFHsYACICCAEQBRoCb2E&co=1&gclid=EAIaIQobChMImfjXtcPWkwMVFzjUAR0_BBR7EA0YBiABEgJASvD_BwE&cid=CAASugHkaN7ct5nbe6wsnk8RCiRWDGzOAbjfjWa3j0AWZowkMo73tTBsmI_nwgNO5p_oD7yqAVQCVk5pBEwkMBwKzgdh8D8rWBaaFXdVqaZQt-SYr5YSFDLOL89l3vuFHQAXyShFF6UCVppOalxvyA4oksFeucON90sEUvERZuKHKA3AchKT9RHTLqQK_JD2rizlPx5wXt5S1n15sspl1EEm4WsA4ID5rBEkltWYIh15Q4eFqRqI9dqCMquyRPs&sig=AOD64_1wjV8_kzxDhfguCoeRG5JNZu5t0g&adurl=",
+      "property_token": "CgsI-O2uos-k_fuLARAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=CgsI-O2uos-k_fuLARAB&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 39.908505999999996,
+        "longitude": 116.40763799999998
+      },
+      "hotel_class": 5,
+      "thumbnail": "https://lh3.googleusercontent.com/proxy/MjZzs3-61ayQUQQO1Gatt54eyJaC7KhJ69iOomMRPiI7uXK2a6SpR5iSYVW4Wov3KRTqgDNNJAa9w8d8gqZp4-MgCjaFFuYw7b2PgAN8bbwmzNcAIWnN5MlVZzJG9rY8AwChiPaBwG1eF7cgMrPrMU1dQRlgiTQ=w200-h150-k-no",
+      "overall_rating": 4.5,
+      "reviews": 241,
+      "price": "CN¥1,398",
+      "extracted_price": 1398,
+      "amenities": [
+        "Spa",
+        "Pool",
+        "Kid-friendly",
+        "Restaurant",
+        "Bar",
+        "Room service",
+        "Airport shuttle",
+        "Fitness center",
+        "Air conditioning"
+      ],
+      "free_cancellation": true
+    },
+    {
+      "name": "Regent Beijing",
+      "source": "Regent Beijing",
+      "source_icon": "https://www.gstatic.com/travel-hotels/branding/16697025996470464296.png",
+      "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiZ-Ne1w9aTAxUXONQBHT8EFHsYACICCAEQAxoCb2E&co=1&gclid=EAIaIQobChMImfjXtcPWkwMVFzjUAR0_BBR7EA0YByABEgIGgPD_BwE&cid=CAASugHkaN7ct5nbe6wsnk8RCiRWDGzOAbjfjWa3j0AWZowkMo73tTBsmI_nwgNO5p_oD7yqAVQCVk5pBEwkMBwKzgdh8D8rWBaaFXdVqaZQt-SYr5YSFDLOL89l3vuFHQAXyShFF6UCVppOalxvyA4oksFeucON90sEUvERZuKHKA3AchKT9RHTLqQK_JD2rizlPx5wXt5S1n15sspl1EEm4WsA4ID5rBEkltWYIh15Q4eFqRqI9dqCMquyRPs&sig=AOD64_3N18Eu2sL1B25jtr6gnj1SzizZ5g&adurl=",
+      "property_token": "CgsI1arVsaWQzdGDARAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=CgsI1arVsaWQzdGDARAB&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 39.916229,
+        "longitude": 116.418934
+      },
+      "hotel_class": 5,
+      "thumbnail": "https://lh5.googleusercontent.com/proxy/tn7XZIBmjTB1wKKMSpZN73how0-f74vNVmn-8ri5cHRTCvT5EoXe3rCwP80oLwAxsjeznFex7DK_R9LEgqKpDPhqwgg1TGbtfq7dKEco7Aehet8MB_OAtM3VDe3kcE2TmNKtJ7MG_X4PfjZmnBsfmZ1UNrXmx7w=w225-h150-k-no",
+      "overall_rating": 4.4,
+      "reviews": 226,
+      "price": "CN¥1,285",
+      "extracted_price": 1285,
+      "amenities": [
+        "Hot tub",
+        "Spa",
+        "Pool",
+        "Kid-friendly",
+        "Restaurant",
+        "Bar",
+        "Room service",
+        "Airport shuttle",
+        "Fitness center",
+        "Air conditioning"
+      ]
+    },
+    {
+      "name": "Fairfield by Marriott Beijing Daxing Airport",
+      "source": "Hotels.com",
+      "source_icon": "https://www.gstatic.com/travel-hotels/branding/306127930749010778.png",
+      "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiZ-Ne1w9aTAxUXONQBHT8EFHsYACICCAEQARoCb2E&co=1&gclid=EAIaIQobChMImfjXtcPWkwMVFzjUAR0_BBR7EA0YCCABEgJ0y_D_BwE&cid=CAASugHkaN7ct5nbe6wsnk8RCiRWDGzOAbjfjWa3j0AWZowkMo73tTBsmI_nwgNO5p_oD7yqAVQCVk5pBEwkMBwKzgdh8D8rWBaaFXdVqaZQt-SYr5YSFDLOL89l3vuFHQAXyShFF6UCVppOalxvyA4oksFeucON90sEUvERZuKHKA3AchKT9RHTLqQK_JD2rizlPx5wXt5S1n15sspl1EEm4WsA4ID5rBEkltWYIh15Q4eFqRqI9dqCMquyRPs&sig=AOD64_3KY8PiG3D9MVfqymE5BfNILXuYhw&adurl=",
+      "property_token": "CgsIspbtoJnfq-SZARAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=CgsIspbtoJnfq-SZARAB&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 39.52585,
+        "longitude": 116.4108
+      },
+      "hotel_class": 4,
+      "thumbnail": "https://lh6.googleusercontent.com/proxy/fYkm9StS3VSI2DNWcJtlYPytzUSRAg7pDq1Lqdm4CiC1QAgZdfHRJ395BrH8OAz0rVEugJZWdgASfmkOyGe5437RBZe_cZ2hAkvEt0ENGE1_wseM5DmvV-bTm8y1LF9fqwnbmyLkVKgV6B27kD_iBefR6fL6cQ=w225-h150-k-no",
+      "overall_rating": 4.4,
+      "reviews": 54,
+      "price": "CN¥484",
+      "extracted_price": 484,
+      "amenities": [
+        "Pool",
+        "Restaurant",
+        "Airport shuttle",
+        "Air conditioning"
+      ]
+    },
+    {
+      "name": "Crowne Plaza Huailai",
+      "source": "Crowne Plaza Huailai",
+      "source_icon": "https://www.gstatic.com/travel-hotels/branding/10240345193364607657.png",
+      "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwiZ-Ne1w9aTAxUXONQBHT8EFHsYACICCAEQDxoCb2E&co=1&gclid=EAIaIQobChMImfjXtcPWkwMVFzjUAR0_BBR7EA0YCSABEgJknfD_BwE&cid=CAASugHkaN7ct5nbe6wsnk8RCiRWDGzOAbjfjWa3j0AWZowkMo73tTBsmI_nwgNO5p_oD7yqAVQCVk5pBEwkMBwKzgdh8D8rWBaaFXdVqaZQt-SYr5YSFDLOL89l3vuFHQAXyShFF6UCVppOalxvyA4oksFeucON90sEUvERZuKHKA3AchKT9RHTLqQK_JD2rizlPx5wXt5S1n15sspl1EEm4WsA4ID5rBEkltWYIh15Q4eFqRqI9dqCMquyRPs&sig=AOD64_3Suoc1vxTfTO2HG3UTZRnbY8Htsw&adurl=",
+      "property_token": "CgsI-dezrenZio3PARAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=CgsI-dezrenZio3PARAB&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 40.334827,
+        "longitude": 115.882706
+      },
+      "hotel_class": 5,
+      "thumbnail": "https://lh6.googleusercontent.com/proxy/hDBibE0B8MDlvy4SDc7vdFD5U9YvY7HP5RkBdbv894l1D_q6wgiK9ZfhNgzXbt_urEMzk0d7SKZc1HlOJsXRo7PFE8tEeeAzTEczvWsu6ZOHDxuXHh-WLbyR5qpAG5GjtdJRNW6i-0haQNNk22fM-tkpNREQxQ=w225-h150-k-no",
+      "overall_rating": 4.9,
+      "reviews": 8,
+      "price": "CN¥574",
+      "extracted_price": 574,
+      "amenities": [
+        "Pool",
+        "Pet-friendly",
+        "Kid-friendly",
+        "Restaurant",
+        "Bar",
+        "Room service",
+        "Airport shuttle",
+        "Fitness center",
+        "Air conditioning"
+      ]
+    }
+  ],
+  "properties": [
+    {
+      "type": "hotel",
+      "name": "Grand Millennium Beijing",
+      "description": "Chic quarters in a luxe hotel with posh restaurants & a spa, plus a health club with an indoor pool.",
+      "link": "http://www.millenniumhotels.com.cn/grandmillenniumbeijing/",
+      "property_token": "ChcI962BmoOVtb1cGgsvZy8xdGN5NzFscxAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=ChcI962BmoOVtb1cGgsvZy8xdGN5NzFscxAB&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 39.9175513,
+        "longitude": 116.4589785
+      },
+      "check_in_time": "2:00 PM",
+      "check_out_time": "12:00 PM",
+      "rate_per_night": {
+        "lowest": "CN¥693",
+        "extracted_lowest": 693,
+        "before_taxes_fees": "CN¥606",
+        "extracted_before_taxes_fees": 606
+      },
+      "total_rate": {
+        "lowest": "CN¥693",
+        "extracted_lowest": 693,
+        "before_taxes_fees": "CN¥606",
+        "extracted_before_taxes_fees": 606
+      },
+      "deal": "17% less than usual",
+      "deal_description": "Deal",
+      "nearby_places": [
+        {
+          "name": "Beijing Capital International Airport",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "27 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "5-star hotel",
+      "extracted_hotel_class": 5,
+      "images": [
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/kE5L0SIExAN9LQn438xfpySC0mxl49PuXtl13n_NQywR5HmnV2J7gaG4iKpmdPaESBfd-DYA8qR34OUV9WKlUeG3Zvefq5FmdjJBGQVwuxScpmWB_JmAJeM0UnPzVzY-MGttAN3UUVkWDjCdFZPGP-3QexAgRlU=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://images.trvl-media.com/lodging/2000000/1930000/1929200/1929178/ff7ca8ab_z.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/QBvj1bIrwMHy2hYBunIGEJ05NTHkZ4OvyNRdaFDI_HYdFN8fGrGYvGlGcn6g4MG6_Y6GkHPOzOrLNm-02Pij-S0UpYyYD4S1Y16WfD4ywJUrKch7xqSK_aYnlXx0WyTFHmQ_FSYpUemHGh7ruw1x4Nc6iUDUpQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/10/108702/108702a_hb_w_011.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwep9yu_4ZAlrvN2DisKrVFqkzqy4rgE3GC8pecoZwbnJj9ZWQiq3Z1Un6ApHP_vp5BojirXlXnGSFUCQ9zhMBzUl4mrvGzTkk7faCrtqa2hdpL_DwT7R1jOHqiJeb-HY0842PSXwWA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwep9yu_4ZAlrvN2DisKrVFqkzqy4rgE3GC8pecoZwbnJj9ZWQiq3Z1Un6ApHP_vp5BojirXlXnGSFUCQ9zhMBzUl4mrvGzTkk7faCrtqa2hdpL_DwT7R1jOHqiJeb-HY0842PSXwWA=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwer78-jaWn5rX-nawE9K_PzSIqJ4r4a6DgmzmrokZnsoiIqBcZPce1aOnsRVgbPwQI1Xlsax2a4FZKBHLtNBOoiTpeoRuRqOUYOpFUNeWcFsg39jDmBXaT07S9UKhDLHMcDd8i8VjQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwer78-jaWn5rX-nawE9K_PzSIqJ4r4a6DgmzmrokZnsoiIqBcZPce1aOnsRVgbPwQI1Xlsax2a4FZKBHLtNBOoiTpeoRuRqOUYOpFUNeWcFsg39jDmBXaT07S9UKhDLHMcDd8i8VjQ=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/3HedKxy_ntGAFl2kYoworQahdv0PgzUVXdN4CNX1Utjm7mVghNhiwBMWuFlvN8Z9EQHogeHsQVvA5sYtftATWm0LliKXjL-guNe9fO4w6IvqmZR6hqrFyT_JOICrv8ixVXGUUZmOmmJFPW2UPfVfFXDef7xP-34=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/10/108702/108702a_hb_a_034.jpg"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/UK9AMZe6XVxf3R1yLFrxygupZpTDWRj_XZZFQq4Zo_IPlWStP-2yXVlRCMqC7YeFJ9IHBVBqyM-UvK2BHUlCfP3KizMgJ0GEd7V4-IRNVKIAQmhNY8sZuyEHZHFoU0uWeXwSkFgsJoaPxLinuNIImyhFgJixmw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/10/108702/108702a_hb_ro_022.JPG"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/oPWEsPFETQdNEwXnOiNWSgk7wlTEEind234oTm4CUqnjT0X_AJRZAkmNOhmY9twksCMR9urjycoqFprbcUqtYHWba6kGld7X_kederLb7lwle7MXraCwt2VEwDDXBD7OHkeBYvzj5CdbcM-BFI0mAj0IHVIzlw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/10/108702/108702a_hb_p_005.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/9W4guBL9KNWILMSIxnuMHsQsbp63uP-o23dHsqmv_xAIaURk9IFFpd_P-T9ftydn-vOOYobdLmfjlZMiqmBQvVH6SzxgX3C1dsU9xFmDRH9NZq1jrbC2AvZscnhXdgYf0PpVDzARreMXUfGydM8dZiH6WJvn1Kk=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://images.trvl-media.com/lodging/2000000/1930000/1929200/1929178/12766ffa_z.jpg"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/SapmLXw7LVpYYihEZgompACjT-VNW4n54eQLqvgkLpYGYe3CL-YQpvCDWHpDvJef7r-6i1VLw3KdMrZs5sVdF_K1Lkiq5HrW-bsz7XcjdIb8CkoXJX657_q1vaNzkzXWXoehJKTgrIbnC73nvU1c-A20xTqBag=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://images.trvl-media.com/lodging/2000000/1930000/1929200/1929178/8a74bbe8_z.jpg"
+        }
+      ],
+      "overall_rating": 4.1,
+      "reviews": 186,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 93
+        },
+        {
+          "stars": 4,
+          "count": 52
+        },
+        {
+          "stars": 3,
+          "count": 22
+        },
+        {
+          "stars": 2,
+          "count": 5
+        },
+        {
+          "stars": 1,
+          "count": 14
+        }
+      ],
+      "location_rating": 4.1,
+      "reviews_breakdown": [
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 48,
+          "positive": 29,
+          "negative": 18,
+          "neutral": 1,
+          "category_token": "nHbA-nica1yRnFiSmp5fVDl5eXBqUVlmcioDjAEAtXYMCw",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=nHbA-nica1yRnFiSmp5fVDl5eXBqUVlmcioDjAEAtXYMCw&engine=google_hotels_reviews&hl=en&property_token=ChcI962BmoOVtb1cGgsvZy8xdGN5NzFscxAB"
+        },
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 53,
+          "positive": 42,
+          "negative": 10,
+          "neutral": 1,
+          "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChcI962BmoOVtb1cGgsvZy8xdGN5NzFscxAB"
+        },
+        {
+          "name": "Location",
+          "description": "Location",
+          "total_mentioned": 39,
+          "positive": 35,
+          "negative": 1,
+          "neutral": 3,
+          "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChcI962BmoOVtb1cGgsvZy8xdGN5NzFscxAB"
+        },
+        {
+          "name": "Fitness",
+          "description": "Fitness",
+          "total_mentioned": 17,
+          "positive": 14,
+          "negative": 1,
+          "neutral": 2,
+          "category_token": "PXioD3ica1yRnFiSmp5fVDl5uVtmSV5qcTEjjAEAtXQMIg",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=PXioD3ica1yRnFiSmp5fVDl5uVtmSV5qcTEjjAEAtXQMIg&engine=google_hotels_reviews&hl=en&property_token=ChcI962BmoOVtb1cGgsvZy8xdGN5NzFscxAB"
+        },
+        {
+          "name": "Cleanliness",
+          "description": "Cleanliness",
+          "total_mentioned": 22,
+          "positive": 16,
+          "negative": 5,
+          "neutral": 1,
+          "category_token": "JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q&engine=google_hotels_reviews&hl=en&property_token=ChcI962BmoOVtb1cGgsvZy8xdGN5NzFscxAB"
+        },
+        {
+          "name": "Breakfast",
+          "description": "Breakfast",
+          "total_mentioned": 18,
+          "positive": 12,
+          "negative": 2,
+          "neutral": 4,
+          "category_token": "B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U&engine=google_hotels_reviews&hl=en&property_token=ChcI962BmoOVtb1cGgsvZy8xdGN5NzFscxAB"
+        }
+      ],
+      "amenities": [
+        "Breakfast",
+        "Free Wi-Fi",
+        "Parking",
+        "Indoor pool",
+        "Hot tub",
+        "Air conditioning",
+        "Fitness center",
+        "Spa",
+        "Bar",
+        "Restaurant",
+        "Room service",
+        "Airport shuttle",
+        "Full-service laundry",
+        "Accessible",
+        "Business center",
+        "Kid-friendly",
+        "Smoke-free property"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChcI962BmoOVtb1cGgsvZy8xdGN5NzFscxAB",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChcI962BmoOVtb1cGgsvZy8xdGN5NzFscxAB"
+    },
+    {
+      "type": "hotel",
+      "name": "Four Seasons Beijing",
+      "description": "Swanky rooms & suites in an ultrachic hotel with 2 elegant restaurants, a bar & a spa.",
+      "link": "https://www.fourseasons.com/zh/beijing/",
+      "property_token": "ChgI9sT54v2F9qwjGgwvZy8xaGYwenk3dGcQAQ",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=ChgI9sT54v2F9qwjGgwvZy8xaGYwenk3dGcQAQ&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 39.9504553,
+        "longitude": 116.46719949999999
+      },
+      "check_in_time": "3:00 PM",
+      "check_out_time": "12:00 PM",
+      "rate_per_night": {
+        "lowest": "CN¥1,676",
+        "extracted_lowest": 1676,
+        "before_taxes_fees": "CN¥1,437",
+        "extracted_before_taxes_fees": 1437
+      },
+      "total_rate": {
+        "lowest": "CN¥1,676",
+        "extracted_lowest": 1676,
+        "before_taxes_fees": "CN¥1,437",
+        "extracted_before_taxes_fees": 1437
+      },
+      "nearby_places": [
+        {
+          "name": "Beijing Capital International Airport",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "21 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "5-star hotel",
+      "extracted_hotel_class": 5,
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwerd6Cz-LPQElfXSIG9JKL7_M7l1Jr0l85g8RSGouKsLt89VC8PfB8FQ3Jnv_Y600j3jG_HypA6fLbqSazyJ_DKVQInOAbgA4AseIe9HISgfotLQ-0_mWofqAK_Qg5e9g2hCkbfFryRBDnlr=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwerd6Cz-LPQElfXSIG9JKL7_M7l1Jr0l85g8RSGouKsLt89VC8PfB8FQ3Jnv_Y600j3jG_HypA6fLbqSazyJ_DKVQInOAbgA4AseIe9HISgfotLQ-0_mWofqAK_Qg5e9g2hCkbfFryRBDnlr=s10000"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/iTcvHEULS9mb3HboPWVqW53tqUoqaqKItQk9Ib3F8n9jDnpMg9a_-p183Vljn_ZikA0z8zUMumSuFFUojSId4uCv-i-1im7bF6LW2NZ-Z_Z-VPKCEOOQjZBmzMUmlTPEoQjA5LGv-okr5k6Ipp-RARQx-vegtQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://images.trvl-media.com/lodging/6000000/5340000/5331200/5331166/0c00a816_z.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwep07_CXhosnWGlO9cJd14YSRVtS85iKx4w_K893UGYT9h1_FCDovPU_5FyIc0Y6OEKNgFMrvmspQgXuUlrsHj2qMJyA5keeaubTvV0hgQjr_CnJQagXq0irljgGnUzru_Vk330Ekcy_-PsK=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwep07_CXhosnWGlO9cJd14YSRVtS85iKx4w_K893UGYT9h1_FCDovPU_5FyIc0Y6OEKNgFMrvmspQgXuUlrsHj2qMJyA5keeaubTvV0hgQjr_CnJQagXq0irljgGnUzru_Vk330Ekcy_-PsK=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwerRDwGRRXvipAY-rwabUBhK_jULZjUe-em-j44h8ZjDw_4ko4HCXbkAhHtOQSpAO7fFoHhucmz6i5PJ2eyZNC7AIlKarf73obdacPI2Ht5AnUiAGpxy1ZwjTQjmib-yz4-hc5gP=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwerRDwGRRXvipAY-rwabUBhK_jULZjUe-em-j44h8ZjDw_4ko4HCXbkAhHtOQSpAO7fFoHhucmz6i5PJ2eyZNC7AIlKarf73obdacPI2Ht5AnUiAGpxy1ZwjTQjmib-yz4-hc5gP=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/R4VY4CC5re2zJLCIf_bv1sCUp5dCRZcPCbaIqe04Tu_MK_1X0PzMiuMqKJtTbCr_b5acB3ZfVaApVrDqunN-nLsLXWQbvgPBNne3n6DufOb5ueFFTGIhsI-svCCr88D2_mTzvgX7GCEo45lovgqzHvd5U5hLzg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/18/181232/181232a_hb_a_012_20250723_091702.jpg"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/xMLAdJoek-e1rtHBkTGr82O0PPPPBiAoW8ozUSmwQwikp4-uCOaq5e8T-zg3DFUro5d8ByMRmilFa0deFM4iHN6gLNeAz0enPz5IyyzdFpHAn0dyH_Fo5Fb0BsEa68TvqOsWWTmzbwfiWznGrw7CQ4-65_xv5yU=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/16/0a/61/66/cai-yi-xuan-restaurant.jpg?w=2100&h=1400&s=1"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/tSsAvdeqiVCL6dpYMqZoCRgQqIyxkyqtDKh8OeBozXkmb-js0sroMo7S5y-2Xra01mStaD4XzzWcOsHr0t0JJffBppdDrQkRoL7o8AKaBT3AQ-Vrc2XkfHz7vvtgy2FLdE3jQmthJu6CSyLSxNusYI1K02c9CIc=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/7/0/155/174/740/Terrace_Suite_R.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/SdwLQysYE5nqyOZCeCavwRk4muAf1rCJ1yzoWX__zLZs-e7h4V2HzuKIhDL3IM-lJeU3voZZC1hBqYA7JJeIlMM8qP46vrSxJPxaIia4owN5urMPwJMaXjyw1whkZPJOW4abGcAjFuEgbbVLAFqNFZH00Z_amw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/18/181232/181232a_hb_a_011_20250723_091546.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/01ZR27vLYPKDzo4bfqYioOY5vwFIsxNM57q16hjbvrJ1nHPFGyxMDbfdh0yNJTZzJiY8OdS1P-z9-QQqRChuvcasPldGedSJxWpREhw6jSws2AoQea2gnhDbtSamRRlx1EykINGCRi-OounYrUO10zi51zmFZw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/7/0/155/173/346/Cai_Yi_Xuan_(2)_S.jpg"
+        }
+      ],
+      "overall_rating": 4.6,
+      "reviews": 270,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 197
+        },
+        {
+          "stars": 4,
+          "count": 51
+        },
+        {
+          "stars": 3,
+          "count": 10
+        },
+        {
+          "stars": 2,
+          "count": 8
+        },
+        {
+          "stars": 1,
+          "count": 4
+        }
+      ],
+      "location_rating": 3.7,
+      "reviews_breakdown": [
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 62,
+          "positive": 59,
+          "negative": 3,
+          "neutral": 0,
+          "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChgI9sT54v2F9qwjGgwvZy8xaGYwenk3dGcQAQ"
+        },
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 59,
+          "positive": 54,
+          "negative": 3,
+          "neutral": 2,
+          "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChgI9sT54v2F9qwjGgwvZy8xaGYwenk3dGcQAQ"
+        },
+        {
+          "name": "Breakfast",
+          "description": "Breakfast",
+          "total_mentioned": 25,
+          "positive": 24,
+          "negative": 1,
+          "neutral": 0,
+          "category_token": "B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U&engine=google_hotels_reviews&hl=en&property_token=ChgI9sT54v2F9qwjGgwvZy8xaGYwenk3dGcQAQ"
+        },
+        {
+          "name": "Dining",
+          "description": "Food and Beverage",
+          "total_mentioned": 17,
+          "positive": 16,
+          "negative": 1,
+          "neutral": 0,
+          "category_token": "2aMhPHica1yRnFiSmp5fVDl5o1t-fopCYl6KglNqWWpRYnoq4zKXzLzMvHQAKAwO6A",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=2aMhPHica1yRnFiSmp5fVDl5o1t-fopCYl6KglNqWWpRYnoq4zKXzLzMvHQAKAwO6A&engine=google_hotels_reviews&hl=en&property_token=ChgI9sT54v2F9qwjGgwvZy8xaGYwenk3dGcQAQ"
+        },
+        {
+          "name": "Wellness",
+          "description": "Wellness",
+          "total_mentioned": 6,
+          "positive": 3,
+          "negative": 2,
+          "neutral": 1,
+          "category_token": "7tfjx3ica1yRnFiSmp5fVDl5RXhqTk5eanExA5wFAM_uDQU",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=7tfjx3ica1yRnFiSmp5fVDl5RXhqTk5eanExA5wFAM_uDQU&engine=google_hotels_reviews&hl=en&property_token=ChgI9sT54v2F9qwjGgwvZy8xaGYwenk3dGcQAQ"
+        },
+        {
+          "name": "Location",
+          "description": "Location",
+          "total_mentioned": 18,
+          "positive": 18,
+          "negative": 0,
+          "neutral": 0,
+          "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChgI9sT54v2F9qwjGgwvZy8xaGYwenk3dGcQAQ"
+        }
+      ],
+      "amenities": [
+        "Breakfast",
+        "Free Wi-Fi",
+        "Free parking",
+        "Indoor pool",
+        "Hot tub",
+        "Air conditioning",
+        "Fitness center",
+        "Spa",
+        "Bar",
+        "Restaurant",
+        "Room service",
+        "Airport shuttle",
+        "Full-service laundry",
+        "Accessible",
+        "Business center",
+        "Kid-friendly",
+        "Smoke-free property"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChgI9sT54v2F9qwjGgwvZy8xaGYwenk3dGcQAQ",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChgI9sT54v2F9qwjGgwvZy8xaGYwenk3dGcQAQ"
+    },
+    {
+      "type": "hotel",
+      "name": "Hilton Garden Inn Beijing Daxing International Airport",
+      "link": "https://gardenninn.com.cn/zh-cn/hotel/beijing/BJSDXGI/index.html",
+      "property_token": "ChkIy8_C_dzI6st7Gg0vZy8xMWszajNiNmw0EAE",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=ChkIy8_C_dzI6st7Gg0vZy8xMWszajNiNmw0EAE&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 39.531237999999995,
+        "longitude": 116.41736800000001
+      },
+      "check_in_time": "3:00 PM",
+      "check_out_time": "12:00 PM",
+      "rate_per_night": {
+        "lowest": "CN¥427",
+        "extracted_lowest": 427,
+        "before_taxes_fees": "CN¥366",
+        "extracted_before_taxes_fees": 366
+      },
+      "total_rate": {
+        "lowest": "CN¥427",
+        "extracted_lowest": 427,
+        "before_taxes_fees": "CN¥366",
+        "extracted_before_taxes_fees": 366
+      },
+      "nearby_places": [
+        {
+          "name": "Beijing Capital International Airport",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "1 hr 3 min"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwerl8uoS6yZNe_tilUNsZQyEz6YPu8J9RSJxN5pW9_apBdTyt7ot-AgL0CAsJR2rM8B9ieC4c1iYX3ApN9XVvdz4X4en6hTJqgCuyunp_AoTSLuClkjE7qoGpu1XrllJrPtRK6w8kw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwerl8uoS6yZNe_tilUNsZQyEz6YPu8J9RSJxN5pW9_apBdTyt7ot-AgL0CAsJR2rM8B9ieC4c1iYX3ApN9XVvdz4X4en6hTJqgCuyunp_AoTSLuClkjE7qoGpu1XrllJrPtRK6w8kw=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/oILzA0aYhsWMFK-ox657yrTBvhHT1PZyDyH9vepgC0sRYLdmipNpHADYEbDSazXgEc6Z-60rAeDL_4I-SwzjooAHN4mnEkT48WuK-pU8wlqvpSWypHBRYXCI5vdjIMI8q4deIwBh4k8QrZIzYJzdT063wmnFyA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://i.giatamedia.com/m.php?m=AQABAAAAla4KAGwtJQYFAOk4DPPS2OSV4HI8isUJbUQ"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/jjkODW8FfIM-C2EbPQWuHAJhmusebdXESpmlN_ezBeg7sSuIAnrZRIXYxr4PQKOyLh_wNqMXxQ1KAJvoM8mZuIbM2e6gJg3jVxBH22kJYrv-qKdQuyAeeV8KnJM_uwI-l8GvSZW6QQtrlhg--Mc1ofX8miyca8M=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://i.giatamedia.com/m.php?m=AQABAAAAla4KACAtJQYFABMmlgEUrv-opmWn2Rjxm1Y"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/X7smSLE5Kit6ms0lvUP_VXV0mgJFjO7IJFawJyNxEidnLP5zZAO-7VUYCpqYzYysuCSnkcoBotf8jU2eWEu5OpJgWJfslhsWWMN3Z3m9MoRgmEviC9pT76wKm-knMs3YST2QNC13R_R5mTeQd29csjsYWYIzuw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/29/93/d4/46/caption.jpg?w=1900&h=1400&s=1"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/EaleZIMgYbV_NgPMJLs3g5-0z2c9_4WWaut_l-X49EsYE4Wt7tc2KLz0MJeyZo9rGe7D2HmphCM73QLaUQ3NJ-Qz-es9iaLbJFoFsXm-6358WR6QkkWqeQhcQd96g1Xn5nh0Zs0gWsZ6GSGB1XMGgMSgXYwnfQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://i.giatamedia.com/m.php?m=AQABAAAAla4KAI4tJQYFAFWgDt8pA0_0YohfbicdcuU"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/8VHZmdUz1ibQLws6RthKLaKukIpyYnJ0flNBdhN4NpBGMuGhvndWuJt2yvjhzQvM-Pmzwn7XWhAZ7EpT0K_m8qhtF_HoWqT1oNwNJ2peCtgjpkWsg_uarSwG-vU4vLGmcFModwDnxl1IUnnN_dyetyEuzFIXcA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://i.giatamedia.com/m.php?m=AQABAAAAla4KAB4tJQYFADSezLVCC969wopejtMdGSU"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/BqBBchPEIpeTnis9XSEUZQdm9Qo1EhTMdiUXwOchggiohOrVZKdehbNyWinNQQRLQDFxRz6R11mwwODJf5yLKKS-qMPQi1zv-hVY7zf5hrnvUuaIG5Ur7P1pSU2BsY6gkwWSxgjiWkNJfv-TBNA5SN-a0Y9t4A=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/99/992351/992351a_hb_r_002.jpg"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/0yKB6iNMkWNJAIP_S_KgAafGY1lvsBUw0u3DUwJ4TCra4f0SWLBcpxgVnYjbSUJ4BfOTScg6KoRHKTvmJyO-yd871vr8GKjxnxDuCsD5oXReyCpBYRCh8zMgREvmiSJJvf0oXFei-ZbiTeLf2AhkGQznoXU8Aw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://i.giatamedia.com/m.php?m=AQABAAAAla4KAC0tJQYFAPberRB9bkYwpfj722HbD2I"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwerMDwy6O9OHOt6xB-O-qMnJefRgWweL4H2EhIaHXW_F8iomGFUJnqRJ57iiPx7gEvHbuInkLXJclt8Or8krUGmBdwcOWr_rAuVZQ2gSrgMKPwccI791xFrvjmEOJNcV_y1Qwy0=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwerMDwy6O9OHOt6xB-O-qMnJefRgWweL4H2EhIaHXW_F8iomGFUJnqRJ57iiPx7gEvHbuInkLXJclt8Or8krUGmBdwcOWr_rAuVZQ2gSrgMKPwccI791xFrvjmEOJNcV_y1Qwy0=s10000"
+        }
+      ],
+      "overall_rating": 4.6,
+      "reviews": 54,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 41
+        },
+        {
+          "stars": 4,
+          "count": 7
+        },
+        {
+          "stars": 3,
+          "count": 3
+        },
+        {
+          "stars": 2,
+          "count": 1
+        },
+        {
+          "stars": 1,
+          "count": 2
+        }
+      ],
+      "location_rating": 2.6,
+      "reviews_breakdown": [
+        {
+          "name": "Transit",
+          "description": "Public transit",
+          "total_mentioned": 18,
+          "positive": 15,
+          "negative": 0,
+          "neutral": 3,
+          "category_token": "o5NNbnica1yRnFiSmp5fVDl5XUBpUk5mskJJUWJecWYJ4_IQCAMAFAMO2g",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=o5NNbnica1yRnFiSmp5fVDl5XUBpUk5mskJJUWJecWYJ4_IQCAMAFAMO2g&engine=google_hotels_reviews&hl=en&property_token=ChkIy8_C_dzI6st7Gg0vZy8xMWszajNiNmw0EAE"
+        },
+        {
+          "name": "Location",
+          "description": "Location",
+          "total_mentioned": 19,
+          "positive": 17,
+          "negative": 2,
+          "neutral": 0,
+          "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChkIy8_C_dzI6st7Gg0vZy8xMWszajNiNmw0EAE"
+        },
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 15,
+          "positive": 10,
+          "negative": 4,
+          "neutral": 1,
+          "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChkIy8_C_dzI6st7Gg0vZy8xMWszajNiNmw0EAE"
+        },
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 15,
+          "positive": 11,
+          "negative": 1,
+          "neutral": 3,
+          "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChkIy8_C_dzI6st7Gg0vZy8xMWszajNiNmw0EAE"
+        },
+        {
+          "name": "Cleanliness",
+          "description": "Cleanliness",
+          "total_mentioned": 10,
+          "positive": 9,
+          "negative": 0,
+          "neutral": 1,
+          "category_token": "JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q&engine=google_hotels_reviews&hl=en&property_token=ChkIy8_C_dzI6st7Gg0vZy8xMWszajNiNmw0EAE"
+        },
+        {
+          "name": "Breakfast",
+          "description": "Breakfast",
+          "total_mentioned": 6,
+          "positive": 3,
+          "negative": 0,
+          "neutral": 3,
+          "category_token": "g2mTLnica1yRnFiSmp5fVDl5pVNRamJ2WmJxCQOCCQDn-g2T",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=g2mTLnica1yRnFiSmp5fVDl5pVNRamJ2WmJxCQOCCQDn-g2T&engine=google_hotels_reviews&hl=en&property_token=ChkIy8_C_dzI6st7Gg0vZy8xMWszajNiNmw0EAE"
+        }
+      ],
+      "amenities": [
+        "Breakfast",
+        "Free Wi-Fi",
+        "Parking",
+        "Pool",
+        "Air conditioning",
+        "Restaurant",
+        "Airport shuttle",
+        "Full-service laundry",
+        "Business center",
+        "Smoke-free property"
+      ],
+      "eco_certified": true,
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkIy8_C_dzI6st7Gg0vZy8xMWszajNiNmw0EAE",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkIy8_C_dzI6st7Gg0vZy8xMWszajNiNmw0EAE"
+    },
+    {
+      "type": "hotel",
+      "name": "NUO Hotel Beijing",
+      "description": "Posh lodging with modern rooms & 4 polished restaurants, plus 2 chic bars, an indoor pool & a spa.",
+      "link": "https://www.nuohotel.com/beijingjiangtai/zh",
+      "property_token": "ChoIh_y4-IT3pfXVARoNL2cvMTFiN3cyNzFiahAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=ChoIh_y4-IT3pfXVARoNL2cvMTFiN3cyNzFiahAB&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 39.9765704,
+        "longitude": 116.4808695
+      },
+      "check_in_time": "2:00 PM",
+      "check_out_time": "12:00 PM",
+      "rate_per_night": {
+        "lowest": "CN¥876",
+        "extracted_lowest": 876,
+        "before_taxes_fees": "CN¥826",
+        "extracted_before_taxes_fees": 826
+      },
+      "total_rate": {
+        "lowest": "CN¥876",
+        "extracted_lowest": 876,
+        "before_taxes_fees": "CN¥826",
+        "extracted_before_taxes_fees": 826
+      },
+      "nearby_places": [
+        {
+          "name": "798 Art Zone",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "10 min"
+            }
+          ]
+        },
+        {
+          "name": "Beijing Capital International Airport",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "19 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "5-star hotel",
+      "extracted_hotel_class": 5,
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwer4XppLQ74BghbEeokAsacyE9I1pV8gZEecaySNIe_o8ZO8uhiF0WkPrpJqzjSvIJNKYuJMHAQHl4-qFP9wnrnWPq1FYnFA8mHQXDpkyzHqTVcO5QOiNB3zA4N2qtJC9IS3TdLkMQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwer4XppLQ74BghbEeokAsacyE9I1pV8gZEecaySNIe_o8ZO8uhiF0WkPrpJqzjSvIJNKYuJMHAQHl4-qFP9wnrnWPq1FYnFA8mHQXDpkyzHqTVcO5QOiNB3zA4N2qtJC9IS3TdLkMQ=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweoXg3KmJ1m4aXRkvufqyRkvOodiZKVNj1gH8-7g7VIQ-Xd51slbvnNZwroKcc_buV2alLxZtMdEfowOSZOeJZ55tD0idEdmp1H13CKwaaF2-gZGFQTOfmY0volmHOGP5hv7Jooe=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweoXg3KmJ1m4aXRkvufqyRkvOodiZKVNj1gH8-7g7VIQ-Xd51slbvnNZwroKcc_buV2alLxZtMdEfowOSZOeJZ55tD0idEdmp1H13CKwaaF2-gZGFQTOfmY0volmHOGP5hv7Jooe=s10000"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/0IihvJExOA7B1mGVYLx5Sd8J7jVC-10SinuCOvvGmzRgdnnxXp65ycoQfyvAlxtW4P_TZhisQ10vYtZDY5SfHrospbJLw0ryWibXTyN-R98gi3NoJstpknn-hp6UxEheaL1dTolizKkJO2ci1tS42Bsq-EF-eRQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://cdn.worldota.net/t/1024x768/content/e8/73/e873fbdf46a96a2f6c159e74e9feb57cdfccc305.jpeg"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/HOj-38tuKLixoSyQr0haPjUTIIk91wUCNE-8OcQdJzVnGPxzIRa5Ko_TRWKlPEQzFmTQ6VQGTlWtucDij7jKVx_QkDAwBY68My37wjv3nJVl6r4XfeKzHCwtvdzfRJwKRIw5cg4Tfdkv9RcX5Box9MgvdSpgH8I=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://i.giatamedia.com/m.php?m=AQABAAAAla4KAAidTgcFAGCStbhQIXr3MjLVTNShkN4"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/d87x8dKZjGe9VlNl6CSI-BJd9K_cc8hqWbtAvt_r0AtU1DAwrUxmbtznSYLpsNPOWuoRvboHuSiZx7DGGqbeTwdMCvugiKX0j4lQhdqrORxY8eb-5L4UAxaGcYTOzUB_gQRNnhqiLhjdrzGHLuv5qsrtyseyvXk=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/43/431497/431497a_hb_t_001.jpg"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/WI8cY_7EAuA3YUycyA3ohUciZM8Up5DkrwKI61eti7P66x0AhtGD5J56FTGrLt0LNiBA78xv9su27Eg9e69-yN-bhBMhjlrIm56bOg0RXz4ZxB-Q-p_NfYeoMJx04Jhs3lYyhyNQ9rv9zRb-lfhcKT6f5oI38A=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://images.trvl-media.com/lodging/11000000/10010000/10009100/10009098/w3837h2558x3y3-86158d70_z.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/MQwVkzZZpXcI-caD2LU1WE8PLDdEOvW2K-3OCdNpBhQXm6eqVEFqf7DulqhiGPBRoZsgyOnGJWxFdEAz-VVv79QXsmvTdt7E8fh-ZCT3DqeIkWDCicWhJxYq3326hOcwMO_8R46AOmNm6TOX1LkiQNb27-DLqiA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://i.giatamedia.com/m.php?m=AQABAAAAla4KAAmdTgcFAP-Hg3oQtOEF8Uz-aLQFDCY"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/_JyNU3eJjzASKUcZu7yJ95kk6g14Xs-l_cXTguKvjD_hadZpmRLr5uvsfu-Rbp4uIaRHVYha_3zXAlE2qobO5pk6UZZ2dFog44Ekj_pl5YtAXN5xbKWUkxdyQ-VBtOwRq8_5wVjDf3Wb2ef3H5eaSsSZTgI_FQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/43/431497/431497a_hb_f_010.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/Y4KTaVwDYtP05GP1EECto_bQv3G8op1swAvF1y1QvsYoKhHawT91wwC19OHeYUqWlQ0WV2V8cz_RzPpXgHIdNfMIOZD7FDLbzXFSPGr5u2WArUbfIIefXP-nCkT8YUbNlavEyobgk5lgfn77YuSpxE2EMJq3JS8=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/43/431497/431497a_hb_k_005.jpg"
+        }
+      ],
+      "overall_rating": 4.7,
+      "reviews": 175,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 143
+        },
+        {
+          "stars": 4,
+          "count": 22
+        },
+        {
+          "stars": 3,
+          "count": 4
+        },
+        {
+          "stars": 2,
+          "count": 2
+        },
+        {
+          "stars": 1,
+          "count": 4
+        }
+      ],
+      "location_rating": 4.1,
+      "reviews_breakdown": [
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 53,
+          "positive": 49,
+          "negative": 1,
+          "neutral": 3,
+          "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChoIh_y4-IT3pfXVARoNL2cvMTFiN3cyNzFiahAB"
+        },
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 36,
+          "positive": 30,
+          "negative": 4,
+          "neutral": 2,
+          "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChoIh_y4-IT3pfXVARoNL2cvMTFiN3cyNzFiahAB"
+        },
+        {
+          "name": "Breakfast",
+          "description": "Breakfast",
+          "total_mentioned": 22,
+          "positive": 20,
+          "negative": 1,
+          "neutral": 1,
+          "category_token": "B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U&engine=google_hotels_reviews&hl=en&property_token=ChoIh_y4-IT3pfXVARoNL2cvMTFiN3cyNzFiahAB"
+        },
+        {
+          "name": "Atmosphere",
+          "description": "Atmosphere",
+          "total_mentioned": 19,
+          "positive": 18,
+          "negative": 0,
+          "neutral": 1,
+          "category_token": "1EvKb3ica1yRnFiSmp5fVDl5lWNJbn5xQUZqUSojEhsACBsOoA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=1EvKb3ica1yRnFiSmp5fVDl5lWNJbn5xQUZqUSojEhsACBsOoA&engine=google_hotels_reviews&hl=en&property_token=ChoIh_y4-IT3pfXVARoNL2cvMTFiN3cyNzFiahAB"
+        },
+        {
+          "name": "Bar",
+          "description": "Bar or lounge",
+          "total_mentioned": 9,
+          "positive": 6,
+          "negative": 1,
+          "neutral": 2,
+          "category_token": "L4-to3ica1yRnFiSmp5fVDl5rVNikUJ-kUJOfmleeirDYiAXAMhSDEA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=L4-to3ica1yRnFiSmp5fVDl5rVNikUJ-kUJOfmleeirDYiAXAMhSDEA&engine=google_hotels_reviews&hl=en&property_token=ChoIh_y4-IT3pfXVARoNL2cvMTFiN3cyNzFiahAB"
+        },
+        {
+          "name": "Business",
+          "description": "Business",
+          "total_mentioned": 9,
+          "positive": 6,
+          "negative": 3,
+          "neutral": 0,
+          "category_token": "U39xA3ica1yRnFiSmp5fVDl5hVNpcWZeanExA5wFAM-qDQM",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=U39xA3ica1yRnFiSmp5fVDl5hVNpcWZeanExA5wFAM-qDQM&engine=google_hotels_reviews&hl=en&property_token=ChoIh_y4-IT3pfXVARoNL2cvMTFiN3cyNzFiahAB"
+        }
+      ],
+      "amenities": [
+        "Breakfast ($)",
+        "Free Wi-Fi",
+        "Free parking",
+        "Indoor pool",
+        "Hot tub",
+        "Air conditioning",
+        "Fitness center",
+        "Spa",
+        "Bar",
+        "Restaurant",
+        "Room service",
+        "Airport shuttle",
+        "Full-service laundry",
+        "Accessible",
+        "Business center",
+        "Kid-friendly",
+        "Smoke-free property"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoIh_y4-IT3pfXVARoNL2cvMTFiN3cyNzFiahAB",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoIh_y4-IT3pfXVARoNL2cvMTFiN3cyNzFiahAB"
+    },
+    {
+      "type": "hotel",
+      "name": "Shangri-La Hotel, Beijing",
+      "description": "Luxe rooms & suites, plus a club lounge, several dining options, landscaped gardens & a Chinese spa.",
+      "link": "http://www.shangri-la.com/cn/beijing/shangrila/",
+      "property_token": "ChcIoPHxhsTgs4f_ARoKL20vMDI2Mm15MRAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=ChcIoPHxhsTgs4f_ARoKL20vMDI2Mm15MRAB&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 39.944285,
+        "longitude": 116.30831300000001
+      },
+      "check_in_time": "2:00 PM",
+      "check_out_time": "12:00 PM",
+      "rate_per_night": {
+        "lowest": "CN¥1,012",
+        "extracted_lowest": 1012,
+        "before_taxes_fees": "CN¥868",
+        "extracted_before_taxes_fees": 868
+      },
+      "total_rate": {
+        "lowest": "CN¥1,012",
+        "extracted_lowest": 1012,
+        "before_taxes_fees": "CN¥868",
+        "extracted_before_taxes_fees": 868
+      },
+      "nearby_places": [
+        {
+          "name": "Beijing Capital International Airport",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "36 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "5-star hotel",
+      "extracted_hotel_class": 5,
+      "images": [
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/-4rOwc51_0GeEbHjhP_sgnJ7k0eCGx8rvvXVPc6GDFins1LLCIJOXxMPz5fOGoaqdv_kFN9WisUF5Zu1ZsGiHzndL7WWsBsLSNNhIngF17MlR95dSl40O-Wk-D8hJ2i0bNA_iLytHR6MkDo_qQyefVe1gAnTrA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://cdn.worldota.net/t/1024x768/content/dc/58/dc582e520015f9ac89eb6af309b2ed8393a1be22.jpeg"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/5eao-psxQhukXtYrZmm1R0OpqKgQI1QWC8osrXBBkwCWKpfPdh8rgJOraFCAhb47s3-9rLqU4Oem-xaOBx6eYZorKKCHTSdGNBji2YtnTZG6xR_xsoqxcB6G2-mpp6LJZXNgW8jEZ1AURh1WzQ-36h5w2mdABGM=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/08/088416/088416a_hb_p_005.jpg?20250203110945?20250619042012"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/y8Np8PdhTQHMk_Ru3FapUwt45pktTxrtpDzBQix47lc1X0WlwayyIfDM0kHfqrXsNTvpJpa8EttW-rZJeNNtgZhoLOTEsn2uXK-p8CpoqmFF_ifonU-f8moyKx4ZF92P_x4aBjcKXEpQnt_fOtUXfy8iVdKPGw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://images.trvl-media.com/lodging/1000000/10000/4800/4737/f8f73083_z.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepBNzD_4pj4LbK3eZSVbfobBAbvholvOCdC1Yl0a9mRaCDc0bO9taqquGPDB9bQaG7XFT-6UZ6zbpJXJDs8DqXwXN92_pGP0tEzkUXebDQMM2RankdmPoF-YG5ge7bRlMcatVlATc7Hev8=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepBNzD_4pj4LbK3eZSVbfobBAbvholvOCdC1Yl0a9mRaCDc0bO9taqquGPDB9bQaG7XFT-6UZ6zbpJXJDs8DqXwXN92_pGP0tEzkUXebDQMM2RankdmPoF-YG5ge7bRlMcatVlATc7Hev8=s10000"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/4h9pIs3r35yWhSJWmzPzE7Z3MyufF-ZpA1xe6LZvHC0xI7S4h3_0wWqWgd-9baIFxqZDIxw2X7FoLiO6MLAuQsnTuY2lNLnKq7vJLY-uT9-HOCwbkqkbvJI5DL2L9uKc4aXTXzat1lOkGoGv5-tn0i6GEGtmHgQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/08/088416/088416a_hb_r_008.jpg?20250203110947?20250619042012"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/lRKBS-EwCWeaY5btUoxLI5aXb54zOH7sce3GTZb36iDaEDzWim8XJh3lQwpRolGxvNQlN6N0-RMpKD62KleE-nu6MhvObq1p84jYQr8MoT8q8UoJg66xhVfXru_vHP3BkmB3ReG1YFkB8Ib9lJYUSP43Z_ZipPs=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/08/088416/088416a_hb_r_012.jpg?20250203110946?20250619042012"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/fBg1DB6GjvXIocRj50liiIf10mT2tnL40XP8uUagHxKgSFCQVldQPm4QqM2BCyFQEYJeJCP08-q393eSepEKA8vpYZiqOz-JisgRqeI3r7v6bf7hKvkrKGmj4C0rc-uCFvfgWO6Bd0PA3HO6sAOCHu-U9M44P0Y=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/08/088416/088416a_hb_l_004.jpg?20250203110947?20250619042013"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/BTD-j-_6kEmTWmul1Ulje7dzxIlG96nI6o5xYfl6r-JGw7bFs98l9Ks6HmNumh7C7Z8pG_O62zmjGNftRMJqI-469LyV4UQFnGVtgI4AchZhdNp30OlIQfy7DFv8loEikAhtTXpGCur8TcUmwDFVdQuZGG66ls4=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/08/088416/088416a_hb_ba_006.jpg?20250203110946?20250619042013"
+        }
+      ],
+      "overall_rating": 4.4,
+      "reviews": 490,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 298
+        },
+        {
+          "stars": 4,
+          "count": 113
+        },
+        {
+          "stars": 3,
+          "count": 48
+        },
+        {
+          "stars": 2,
+          "count": 18
+        },
+        {
+          "stars": 1,
+          "count": 13
+        }
+      ],
+      "location_rating": 3.8,
+      "reviews_breakdown": [
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 149,
+          "positive": 118,
+          "negative": 25,
+          "neutral": 6,
+          "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChcIoPHxhsTgs4f_ARoKL20vMDI2Mm15MRAB"
+        },
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 85,
+          "positive": 56,
+          "negative": 24,
+          "neutral": 5,
+          "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChcIoPHxhsTgs4f_ARoKL20vMDI2Mm15MRAB"
+        },
+        {
+          "name": "Breakfast",
+          "description": "Breakfast",
+          "total_mentioned": 41,
+          "positive": 24,
+          "negative": 13,
+          "neutral": 4,
+          "category_token": "g2mTLnica1yRnFiSmp5fVDl5pVNRamJ2WmJxCQOCCQDn-g2T",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=g2mTLnica1yRnFiSmp5fVDl5pVNRamJ2WmJxCQOCCQDn-g2T&engine=google_hotels_reviews&hl=en&property_token=ChcIoPHxhsTgs4f_ARoKL20vMDI2Mm15MRAB"
+        },
+        {
+          "name": "Room",
+          "description": "Room amenities",
+          "total_mentioned": 31,
+          "positive": 13,
+          "negative": 17,
+          "neutral": 1,
+          "category_token": "JWuianica1yRnFiSmp5fVDl5XVB-fq5CYm5qXmZJZmoxwxIQHwDoBQ2G",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=JWuianica1yRnFiSmp5fVDl5XVB-fq5CYm5qXmZJZmoxwxIQHwDoBQ2G&engine=google_hotels_reviews&hl=en&property_token=ChcIoPHxhsTgs4f_ARoKL20vMDI2Mm15MRAB"
+        },
+        {
+          "name": "Bathroom",
+          "description": "Bathroom and toiletries",
+          "total_mentioned": 19,
+          "positive": 9,
+          "negative": 8,
+          "neutral": 2,
+          "category_token": "CStECHica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmoxwwqYBAC6uRKp",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=CStECHica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmoxwwqYBAC6uRKp&engine=google_hotels_reviews&hl=en&property_token=ChcIoPHxhsTgs4f_ARoKL20vMDI2Mm15MRAB"
+        },
+        {
+          "name": "Cleanliness",
+          "description": "Cleanliness",
+          "total_mentioned": 31,
+          "positive": 20,
+          "negative": 9,
+          "neutral": 2,
+          "category_token": "JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q&engine=google_hotels_reviews&hl=en&property_token=ChcIoPHxhsTgs4f_ARoKL20vMDI2Mm15MRAB"
+        }
+      ],
+      "amenities": [
+        "Breakfast",
+        "Free Wi-Fi",
+        "Parking",
+        "Indoor pool",
+        "Air conditioning",
+        "Fitness center",
+        "Spa",
+        "Bar",
+        "Restaurant",
+        "Room service",
+        "Airport shuttle",
+        "Full-service laundry",
+        "Accessible",
+        "Business center",
+        "Kid-friendly",
+        "Smoke-free property"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChcIoPHxhsTgs4f_ARoKL20vMDI2Mm15MRAB",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChcIoPHxhsTgs4f_ARoKL20vMDI2Mm15MRAB"
+    },
+    {
+      "type": "hotel",
+      "name": "Novotel Beijing Xin Qiao",
+      "description": "Casual quarters in an upmarket hotel offering 4 restaurants, plus a bathhouse with hot spring water.",
+      "property_token": "ChoIvYaPr7G0rvafARoNL2cvMTFnOWxfdzBzMRAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=ChoIvYaPr7G0rvafARoNL2cvMTFnOWxfdzBzMRAB&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 39.901677,
+        "longitude": 116.41687399999999
+      },
+      "check_in_time": "12:00 PM",
+      "check_out_time": "12:00 PM",
+      "rate_per_night": {
+        "lowest": "CN¥433",
+        "extracted_lowest": 433,
+        "before_taxes_fees": "CN¥408",
+        "extracted_before_taxes_fees": 408
+      },
+      "total_rate": {
+        "lowest": "CN¥433",
+        "extracted_lowest": 433,
+        "before_taxes_fees": "CN¥408",
+        "extracted_before_taxes_fees": 408
+      },
+      "nearby_places": [
+        {
+          "name": "National Museum of China",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "8 min"
+            }
+          ]
+        },
+        {
+          "name": "Beijing Capital International Airport",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "36 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "4-star hotel",
+      "extracted_hotel_class": 4,
+      "images": [
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/eMEgmW1V_4dsqvxjWzCYRl5AdfcA6RO5twl8cJSdCCn8oPqzbfQHjB0bfkUV5dgCu8yGWzorcRyp2koDiQCyGpwVL6aMgo-fJQ4rfGiLTyRyyTuyQV4CPtX3psCo4QcUR2Gu_QYvJecCUHtb8007CkGBkEFHqQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/09/090719/090719a_hb_f_005.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwep8N1-G0FeH0oKvzcNVQCc5J1PQzWLpboUj09awryTiFbCM_IOoxiJs0q21y6Zyfll2IQIzoPpjTLjDYE-moFgXbMU4aUJ7qTY02t8znXazK_C1yR5Jhp92aiX5zao3zXIIGDdYdg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwep8N1-G0FeH0oKvzcNVQCc5J1PQzWLpboUj09awryTiFbCM_IOoxiJs0q21y6Zyfll2IQIzoPpjTLjDYE-moFgXbMU4aUJ7qTY02t8znXazK_C1yR5Jhp92aiX5zao3zXIIGDdYdg=s10000"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/mSq7DjlIPfh_JMXVmnOH5DvK9zS5cGuaBsd_ba1_5cBfZlijKwQH66TAcDD2XWMOvPbU9jolddFH6hm0Zyl3Ks8jDS8cN5pyJ4B18fVQp4OnbY9HTmTWMbtAOpeIi_PIxQHVJXf5wFO1CWTFxX8jGgeyo80Uhw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/5/0/88/978/141/3641_ho_00_p_3000x2250_O.jpg"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/AOc3e6cwlKZfarf5qMY9CQ2MIJXtqvqZwoty7bzZj_7vMPWJpIzMOVSynK9_qPzV-BTFCEcmR33bCjc3ph__rt5nZS8--PzyzJMwQsyiAWPRFHBDBNhKT1Q_CX7Vs-G_JuogK3mMJcjl8Va9SrMabLeoPyxOcA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/5/0/88/978/265/3641_rs_05_p_3000x2250_O.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/eQ0ewHuMM6zfWeJ7FbsNVMNWgLoHBR4Vj1cOFtioB7pGd8XsQ3mfW9Nh01Jez9C2nCMQX4znpZtWN9lNeeyKNMwcvttCz8Uyu0TJZjrXG9saMWqtkrvHiyGK2oAXY_0xtFcK5t8DJtvmEh3XQQlXEAfEMfnR9Q=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/7/0/109/436/426/3641_ho_05_p_3000x2250_O.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/y4qOUWLz-LKYvZ_FG__02GK0hZIbLilcuamnmZJD7v4KAvDW4GM0VWdU1yQXQkOtwoxWEn7fxPlWQPTAyDV7qfTqKUF8PlcBz6Pw4hqPE99n2dd5FOgLPnI8-gs_yOpZ3Nil_iYTvisrnElPj1I-sTi7399MSdw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/5/0/89/628/634/3641_sm_01_p_3000x2250_O.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/fl6qWi9A6aS8ecVQwsCA1AqiSO20_uO7Vmr8zcA09cX6oUO1Oxj4lajw6w2Wrh0sq1kcyExtczsCvy_lUmi7v2lISsWOcQeSLnrqozeFt1Ah1ZilFkrgRgnBVx7VwXPd76FmYXMbNOvUPM1Ec4GcVYdE7mLPaw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/6/0/102/475/594/3641_roska_00_p_3000x2250_O.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/Xla0m2fyX_a78dS2SswTMk40BLpOCsoSlyZTb97ZFNb1H3iQZ0nEbBXaWOVtiGmJ4aS7_0TkYdA0skSJXzTgOfDOGfS0Pv1BX_dnOZ5qhLDh2V2x07toHF4OhisxEmn3AD5HQz9moMZ4UIZUKktwX4pAO04FoA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/5/0/89/628/458/3641_ba_02_p_3000x2250_O.jpg"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/o0ha9jGXj6KEpBMWTRaBeroqCwPT7ax7vony1MrXqlp-1p-3a8KuV4kumWb1LIEnvrobANaWgZlODSctohrtVpVZ8NNqy4rGxfRdCIRwjQ4To1VyCCn5ckacAnzOrId4q_InrBREwzS4m_rZSqm4GKBCxpaInw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/09/090719/090719a_hb_f_004.jpg"
+        }
+      ],
+      "overall_rating": 3.8,
+      "reviews": 295,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 94
+        },
+        {
+          "stars": 4,
+          "count": 106
+        },
+        {
+          "stars": 3,
+          "count": 58
+        },
+        {
+          "stars": 2,
+          "count": 15
+        },
+        {
+          "stars": 1,
+          "count": 22
+        }
+      ],
+      "location_rating": 4.2,
+      "reviews_breakdown": [
+        {
+          "name": "Location",
+          "description": "Location",
+          "total_mentioned": 71,
+          "positive": 52,
+          "negative": 5,
+          "neutral": 14,
+          "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChoIvYaPr7G0rvafARoNL2cvMTFnOWxfdzBzMRAB"
+        },
+        {
+          "name": "Transit",
+          "description": "Public transit",
+          "total_mentioned": 37,
+          "positive": 29,
+          "negative": 1,
+          "neutral": 7,
+          "category_token": "o5NNbnica1yRnFiSmp5fVDl5XUBpUk5mskJJUWJecWYJ4_IQCAMAFAMO2g",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=o5NNbnica1yRnFiSmp5fVDl5XUBpUk5mskJJUWJecWYJ4_IQCAMAFAMO2g&engine=google_hotels_reviews&hl=en&property_token=ChoIvYaPr7G0rvafARoNL2cvMTFnOWxfdzBzMRAB"
+        },
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 52,
+          "positive": 23,
+          "negative": 22,
+          "neutral": 7,
+          "category_token": "nHbA-nica1yRnFiSmp5fVDl5eXBqUVlmcioDjAEAtXYMCw",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=nHbA-nica1yRnFiSmp5fVDl5eXBqUVlmcioDjAEAtXYMCw&engine=google_hotels_reviews&hl=en&property_token=ChoIvYaPr7G0rvafARoNL2cvMTFnOWxfdzBzMRAB"
+        },
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 51,
+          "positive": 19,
+          "negative": 26,
+          "neutral": 6,
+          "category_token": "PFaLzHica1yRnFiSmp5fVDl5RUBRfkFqUUklA5wFANGGDTU",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=PFaLzHica1yRnFiSmp5fVDl5RUBRfkFqUUklA5wFANGGDTU&engine=google_hotels_reviews&hl=en&property_token=ChoIvYaPr7G0rvafARoNL2cvMTFnOWxfdzBzMRAB"
+        },
+        {
+          "name": "Cleanliness",
+          "description": "Cleanliness",
+          "total_mentioned": 35,
+          "positive": 22,
+          "negative": 11,
+          "neutral": 2,
+          "category_token": "3NLKrXica1yRnFiSmp5fVDl5tXNOamJeTmZeanExAzIHACP9D1M",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=3NLKrXica1yRnFiSmp5fVDl5tXNOamJeTmZeanExAzIHACP9D1M&engine=google_hotels_reviews&hl=en&property_token=ChoIvYaPr7G0rvafARoNL2cvMTFnOWxfdzBzMRAB"
+        },
+        {
+          "name": "Breakfast",
+          "description": "Breakfast",
+          "total_mentioned": 27,
+          "positive": 24,
+          "negative": 2,
+          "neutral": 1,
+          "category_token": "B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U&engine=google_hotels_reviews&hl=en&property_token=ChoIvYaPr7G0rvafARoNL2cvMTFnOWxfdzBzMRAB"
+        }
+      ],
+      "amenities": [
+        "Breakfast ($)",
+        "Free Wi-Fi",
+        "Parking",
+        "Air conditioning",
+        "Fitness center",
+        "Spa",
+        "Bar",
+        "Restaurant",
+        "Room service",
+        "Full-service laundry",
+        "Accessible",
+        "Business center",
+        "Kid-friendly",
+        "Smoke-free property"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoIvYaPr7G0rvafARoNL2cvMTFnOWxfdzBzMRAB",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoIvYaPr7G0rvafARoNL2cvMTFnOWxfdzBzMRAB"
+    },
+    {
+      "type": "hotel",
+      "name": "Holiday Inn Express Beijing Temple Of Heaven",
+      "description": "Warm rooms & suites in an informal hotel offering a restaurant & a bar, plus free breakfast & Wi-Fi.",
+      "link": "https://www.ihg.com/holidayinnexpress/hotels/cn/zh/beijing/pegdr/hoteldetail",
+      "property_token": "ChgIkcyUj7TCuu-BARoLL2cvMXRkXzh2NzkQAQ",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=ChgIkcyUj7TCuu-BARoLL2cvMXRkXzh2NzkQAQ&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 39.880357,
+        "longitude": 116.39088299999999
+      },
+      "check_in_time": "2:00 PM",
+      "check_out_time": "10:00 AM",
+      "rate_per_night": {
+        "lowest": "CN¥494",
+        "extracted_lowest": 494,
+        "before_taxes_fees": "CN¥466",
+        "extracted_before_taxes_fees": 466
+      },
+      "total_rate": {
+        "lowest": "CN¥494",
+        "extracted_lowest": 494,
+        "before_taxes_fees": "CN¥466",
+        "extracted_before_taxes_fees": 466
+      },
+      "deal": "19% less than usual",
+      "deal_description": "Deal",
+      "nearby_places": [
+        {
+          "name": "Temple of Heaven",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "5 min"
+            }
+          ]
+        },
+        {
+          "name": "Beijing Capital International Airport",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "41 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "3-star hotel",
+      "extracted_hotel_class": 3,
+      "images": [
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/rGcqkm_gM8oIGH6Iv5JCgHg2H-SZgXk3tgv5Oo2tx5Wa3uJka5FhfZA2sWDfAsoWRVnQHLA6OgRQp2lvgr9ujdIk81iajejTqqdk8Qwc52KvWb3ibPEhPrrBxhZZunUbQGEC0eG3k0v0AFOaAydn3jG87gxTpg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/7/0/108/707/795/PEGDR_3881825107_O.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweoShDhb5XzqsN4h7saIgcPlH9WSvaEEl_s0qiSRo0HysP3zOjDKgq7PifgdzMHlekYRdJVAQDPrXEm2br1s_wh9YtNDaXglilR90ntsQlyeiyf4CPQ0putDfVLgRdocqxyOmnI=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweoShDhb5XzqsN4h7saIgcPlH9WSvaEEl_s0qiSRo0HysP3zOjDKgq7PifgdzMHlekYRdJVAQDPrXEm2br1s_wh9YtNDaXglilR90ntsQlyeiyf4CPQ0putDfVLgRdocqxyOmnI=s10000"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/26dOOCPDxioIHlWm7Plhki8aPpwnLDG7pVZY0D_8qF1S6PRT5AZ_H3bjE_TH3XxC_gCqi3L_Ej7mNU81SF7D2zHHjEiaVa_RUbAGGpM-e96p5H-k9XfynENmAZTFP2oD5Tga6RjgibMTXEiQRh9RZGky9kdM4j0=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/11/110371/110371a_hb_ro_048_20250610_174541.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/K1Vnx_9R8eiDOBZmIr_Iy5LlLC9tPcIjEc4XVdbGwxTFGt5tUpFthd9PRx4hBuJ6mDXTwpEcIR9YiopdMma0IuUbTskqfCaETTNLEaCYHu1xQt3_f4BltZl9UDlpK4Mj1Gx_RVQYdHTvDTBerbn0GRVYdiNixg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/6/0/100/307/564/PEGDR_5720123810_O.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/sY5VX3ZLluMRDAfcZCfT9_BvwQq4Id_8AP7i7Lv_7-e9m1R23IS1tmfzZPcgOohNSRDJ3KPJInbfF_c0ZcMVUxbywsKKB-39Jgw2xI076X4mPjqYYlaOSBPmY4_CLglbYVkyaONLr7emtLREtUEXepAkII2i6g=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/2/0/184/387/65/PEGDR_9923956894_O.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/GN9uTaaRlG9Ex1L9nIrhe7MrJy9fFAgi2qqZ1w98gsW4qzUqdR5sgRxoNInJOkwVOygsQByf3BttyxEwQQJ5U8R92PvLMtREuNIPNiaK9y9UDC80J0MwJUmHUehlTeLzn9l1x_5GdVuZKguEerpV2drOTkUcU2M=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/6/0/100/307/548/PEGDR_5720119910_O.jpg"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/zZCXWw2FiQrxf6vhH6Oh9uw8TP0B31tDkRR-3Tb0ZezfNh7V30anflWnDtyyGAvzW5YYcCQ2vBDFxuNSIt9wyDFju67O-G81tj_OLzVpvCtxQlXOZXkEMdwy-iPkprWN14HbIYbb7hm64dOvKy4s9fzm7jKQHQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://images.trvl-media.com/lodging/3000000/2190000/2185100/2185021/cf76dd96_z.jpg"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/j6PS5yeJuBs9m-YjT4PmQY5HKSM0_FLGcrPrIjV-mVbCwy6bxggn5TQ-W3W0NqtIZIJ7twrD_JjEI7fWCocQNliauNtyGlqQu3zeg7VkNad_RnYmAaEVhEiPC9MYbIGwUUzmINwSdWOCz7Oo4Z7yinNv_51OVrg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/11/110371/110371a_hb_r_005_20251006_175521.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/Rwx8xzkAbErgkex5wHX0QxSWVFUgl1PTHKQOm__tT_SpYlqSYN7Vik7sfSp7krGvlZq5duz79S3_2xiW2oUjXhcm45BYpu50xFhjGskRssqkhOYCOA0L0OeFcvJVPuELM2u32_x-l68MRyz77_sBPOfS4T3hjtk=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/11/110371/110371a_hb_ro_008_20250611_055252.jpg"
+        }
+      ],
+      "overall_rating": 4.2,
+      "reviews": 420,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 195
+        },
+        {
+          "stars": 4,
+          "count": 142
+        },
+        {
+          "stars": 3,
+          "count": 57
+        },
+        {
+          "stars": 2,
+          "count": 11
+        },
+        {
+          "stars": 1,
+          "count": 15
+        }
+      ],
+      "location_rating": 4.1,
+      "reviews_breakdown": [
+        {
+          "name": "Location",
+          "description": "Location",
+          "total_mentioned": 44,
+          "positive": 28,
+          "negative": 6,
+          "neutral": 10,
+          "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChgIkcyUj7TCuu-BARoLL2cvMXRkXzh2NzkQAQ"
+        },
+        {
+          "name": "Breakfast",
+          "description": "Breakfast",
+          "total_mentioned": 35,
+          "positive": 28,
+          "negative": 6,
+          "neutral": 1,
+          "category_token": "B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U&engine=google_hotels_reviews&hl=en&property_token=ChgIkcyUj7TCuu-BARoLL2cvMXRkXzh2NzkQAQ"
+        },
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 46,
+          "positive": 30,
+          "negative": 10,
+          "neutral": 6,
+          "category_token": "PFaLzHica1yRnFiSmp5fVDl5RUBRfkFqUUklA5wFANGGDTU",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=PFaLzHica1yRnFiSmp5fVDl5RUBRfkFqUUklA5wFANGGDTU&engine=google_hotels_reviews&hl=en&property_token=ChgIkcyUj7TCuu-BARoLL2cvMXRkXzh2NzkQAQ"
+        },
+        {
+          "name": "Cleanliness",
+          "description": "Cleanliness",
+          "total_mentioned": 28,
+          "positive": 16,
+          "negative": 7,
+          "neutral": 5,
+          "category_token": "3NLKrXica1yRnFiSmp5fVDl5tXNOamJeTmZeanExAzIHACP9D1M",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=3NLKrXica1yRnFiSmp5fVDl5tXNOamJeTmZeanExAzIHACP9D1M&engine=google_hotels_reviews&hl=en&property_token=ChgIkcyUj7TCuu-BARoLL2cvMXRkXzh2NzkQAQ"
+        },
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 33,
+          "positive": 25,
+          "negative": 8,
+          "neutral": 0,
+          "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChgIkcyUj7TCuu-BARoLL2cvMXRkXzh2NzkQAQ"
+        },
+        {
+          "name": "Restaurant",
+          "description": "Restaurant",
+          "total_mentioned": 14,
+          "positive": 12,
+          "negative": 1,
+          "neutral": 1,
+          "category_token": "WeWj6Hica1yRnFiSmp5fVDl5VVBqcUliaVFiXgkjEhsACXMOwg",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=WeWj6Hica1yRnFiSmp5fVDl5VVBqcUliaVFiXgkjEhsACXMOwg&engine=google_hotels_reviews&hl=en&property_token=ChgIkcyUj7TCuu-BARoLL2cvMXRkXzh2NzkQAQ"
+        }
+      ],
+      "amenities": [
+        "Breakfast",
+        "Free Wi-Fi",
+        "Free parking",
+        "Air conditioning",
+        "Fitness center",
+        "Restaurant",
+        "Full-service laundry",
+        "Accessible",
+        "Business center",
+        "Kid-friendly",
+        "Smoke-free property"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChgIkcyUj7TCuu-BARoLL2cvMXRkXzh2NzkQAQ",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChgIkcyUj7TCuu-BARoLL2cvMXRkXzh2NzkQAQ"
+    },
+    {
+      "type": "hotel",
+      "name": "Crowne Plaza Beijing Badaling",
+      "property_token": "ChkI6u2Up87iwYt3Gg0vZy8xMXF3cjgwZnJiEAE",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=ChkI6u2Up87iwYt3Gg0vZy8xMXF3cjgwZnJiEAE&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 40.482155,
+        "longitude": 115.981445
+      },
+      "check_in_time": "3:00 PM",
+      "check_out_time": "12:00 PM",
+      "rate_per_night": {
+        "lowest": "CN¥525",
+        "extracted_lowest": 525,
+        "before_taxes_fees": "CN¥450",
+        "extracted_before_taxes_fees": 450
+      },
+      "total_rate": {
+        "lowest": "CN¥525",
+        "extracted_lowest": 525,
+        "before_taxes_fees": "CN¥450",
+        "extracted_before_taxes_fees": 450
+      },
+      "deal": "30% less than usual",
+      "deal_description": "Great Deal",
+      "nearby_places": [
+        {
+          "name": "Beijing Capital International Airport",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "1 hr 34 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "4-star hotel",
+      "extracted_hotel_class": 4,
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/UVdiBWDavkQ1Oi5ic0RVGMzl5NQNSBptBUeX84l_QVScMKt1RdiMsZF0jG_i6x-MMhRP-kknFVK_bMzrK_VA_njYztdjfVsY_q7A0OI-V-9OlUxCWsszmNfyHVP0PFF-Ii0nw85AutrBkcS-9F2-WPXzyG-lVQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/1/0/207/237/220/BJSBD_10899717587_O.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/LCp8JG26ieVP77XcRxh7xL83k1py4UqIXCL1LcApx2uc2m9HNMfpgZ4m3THLd9yEtCB6a9bWsUn6wRMvKQmvc-UpxZEpZ2zjBVi8P3oSkD82VIhxPBSKtrQLU8DC-Kv71TaSEPOTdRnV0fRX2M8FUqvH6wIlTQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/7/0/134/609/284/BJSBD_6800723169_O.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/jbO_WSbB764YNzQ5hT6Yxao3YcLDGDFeORyufdlbn2yYgVlXFmZppfOQ9q4OXF1b6kHuyJ0S2DhBYe7FOibGRs5_6NikfErXEn3UTz9In20WG5D458p5PDhAZ6uUiY9edhlSVP3ezQyQoETR5BJ33uNWQe-FVAU=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/86/868722/868722a_hb_ro_008_20250610_124324.jpg?20250610144324?20250615192418"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/l7lO7AMRJOAiSauxlZn5HAQ5aEPPkAaSWsd6V6BH_vE7oq3W28f-79Sw8KZ-IvM4EDxOqUTqC3ikjLYk5Ybx4nSQsysfcO4MZI40GVMcApzvasjgEZqmMcHvr8y6a5YrZ-MyAcLWB7drYhPn7ZnrS5zuLlogkXU=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/86/868722/868722a_hb_ro_101_20250610_202014.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/vs51lXEXUPveK5rzox-Cy-4ZCPwZJR12Jomse4Le5O9mwFu81JmqBsbFtnYzaP_qCnX30Bap0iZatcNUDZ1U8fShCL-02oc1ikM-YVlVTsv5X8l_xlIlgN4EI2ZcGvDkbYvBUyXQqVwYJ05OgylLI0bgnhDFJ5w=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/7/0/134/550/316/BJSBD_6800540026_O.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/RzgPiQl6alOHzMOTdPnkff5qxpw0MTDpMAMV5uP57koL_jspk2iedWRWc12VFmr8OB7ok0zBtmHdb9k8jGoF6gg4MHfSyskHo7kiXD9anPrVs9CWxogiM5eEpPs1QkGte82dK7MWOMKUtqwoss8vnehOOB2Sf2Y=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/86/868722/868722a_hb_ro_012_20250610_190427.jpg"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/GvYTBp2MbSW0E0DVdmOGjcu4brdrZ4ACK90RxdQLWSdFSWzn2uqF4a23ZPe9GL9AKaUbOLGHnwx-muJ2IcLhCTiq58jMBavKH4eCVTbQUlAqlL1HtNEryRwEkSyr9-8IHofKUToSzS4JXYjkOr4BOkuLCsK-O1A=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/86/868722/868722a_hb_ro_007_20250610_124330.jpg?20250610144330?20250615192417"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/RJg0mM81djqOGj3m9RTy94ax5On4jCMOY4E0EHDzmb8EWx1z6P7PW2rX-ZKo2-VsvNqfqAOCHe2lbASubmDJePSXv-BwZO-HL65P_BmM_UAjc-iIoyOIdgI43cFsZafOyI72nbewqheKEqUPIG4-zo4J5H0UoDM=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/86/868722/868722a_hb_ro_009_20250610_130250.jpg?20250610150250?20250615192417"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/zTlK_yjOXdZQ5x7g9vvjE_ircquU7DabGNGou8bwnyCs86pR90PKb2UJYWh3jmrkz1oqG2DmFeDrmIROKKaeag7Ts9Vm8xF-M0FVeOkU4aJ6ubVb05edybCmkimvdIq-M1mbnAf5AwjbjlFB_gTspyMoYRxlyw4=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/86/868722/868722a_hb_ro_014_20250610_191944.jpg"
+        }
+      ],
+      "location_rating": 2.0,
+      "amenities": [
+        "Wi-Fi",
+        "Air conditioning",
+        "Business center"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkI6u2Up87iwYt3Gg0vZy8xMXF3cjgwZnJiEAE",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkI6u2Up87iwYt3Gg0vZy8xMXF3cjgwZnJiEAE"
+    },
+    {
+      "type": "hotel",
+      "name": "Fairmont Beijing Hotel",
+      "description": "Sophisticated hotel featuring warm rooms & suites, plus 2 restaurants, a spa & an indoor pool.",
+      "link": "https://www.fairmont.com/beijing/?WBCMODE=wf",
+      "property_token": "ChcI1u_31uLDysy-ARoKL20vMDVtX2d2NxAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=ChcI1u_31uLDysy-ARoKL20vMDVtX2d2NxAB&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 39.905530999999996,
+        "longitude": 116.45205399999999
+      },
+      "check_in_time": "2:00 PM",
+      "check_out_time": "12:00 PM",
+      "rate_per_night": {
+        "lowest": "CN¥1,364",
+        "extracted_lowest": 1364,
+        "before_taxes_fees": "CN¥1,170",
+        "extracted_before_taxes_fees": 1170
+      },
+      "total_rate": {
+        "lowest": "CN¥1,364",
+        "extracted_lowest": 1364,
+        "before_taxes_fees": "CN¥1,170",
+        "extracted_before_taxes_fees": 1170
+      },
+      "nearby_places": [
+        {
+          "name": "CCTV Headquarters",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "10 min"
+            }
+          ]
+        },
+        {
+          "name": "Beijing Capital International Airport",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "30 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "5-star hotel",
+      "extracted_hotel_class": 5,
+      "images": [
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/j1JDzt3pZYU7CxQhMI5oyOb1wLvqoKv7POQl4sGubzI_ksaLxZckqUse8jLTO71DJHQwx8WnBVYgXLqaqW2_IN31Vmq9U_8CriGAasJoDqgumwrTN46bQQS9h08ZpTo-Zpd-qIYsTyeafs_YQrVM1cR8YIo4CYA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/12/124460/124460a_hb_ro_076.JPG"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/6bGGo6ILAeF5nMU57OV2vcO6osV9-8EgIHKw1CjFPnQbKh-b1MU_HA65pt6flzZrSw8bDv5FD-lhryi52vFvex5lh7f2R4vquTXQiwbx-7DT83As1ER2-e8x0sCGlVKedrCigF9PuGa96v8yudPOWBvhRqkYnA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/12/124460/124460a_hb_ro_039.jpg"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/xCcXLTIpOFWKaINzwFJbdnTQ5_zASJojqwLwve1KbEjryhff_uJaRCpJZ1Vgg6msR3Pry-ftoC9FFTn0BipxuzZleOlMnApyaZiYewO5aTwe8Wq7hCCofYtPCCrv5DuKyilA2dPHpeQmzM3ugaWR3nlOlyZDsg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://i.giatamedia.com/m.php?m=AQABAAAAla4KAOSCAgUFANMUVbV6Di1auLtWVEYJ5rk"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/uVlTKMl4dIZurM9N74q8PwjUxeV5dQ-Y1cJKVScrFNNPb-IwcV_VRGrUFKmeNRutwK3QCX0J0aigyjQTqC2_bWJ4jV40_YBZf14rE5HJgvnMJatlsFtnitC144nXDP1Udhpi1EdaQt5oXZrDOBzD-Ly1CxZFPg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/12/124460/124460a_hb_ro_081.JPG"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/d5xcU6GssfCUYNQEjKzWmw-otQrSfX1psOWGeLK8otksKrsehlGZOg0QyIrO0ze5onrRUNoKFMyHFVz3Ib55AyQeuC3__bRRVQtab3aiYjyUUtjx1VlldUCbw0sr9NgpC7JC_cvh8ll1MHxb-ENUqsFWsd3Lf9A=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/12/124460/124460a_hb_k_039.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/G-rdhgSv0I-xpfNEhsgHc4akqE3f1b43RGnS708wZy3caVFVWM1nGmMBZjSZARGdwkkzzeMRjwoDMewJRoAi1b42B1tMk0aPay8a8R4PbxcfDTxlYNgdj7svCq8PgqrWK_EJaBTuaB2iykTtTtAX2U4TVxXr3w=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/0/0/199/456/607/VIPwsw6EMEWrqgIobqKYw_a5f9_sw_00_p_3000x2250_O.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/3W8qo3mfTSVJ6fNqBUZ-msipW_c85eVmJQJR4azF1qyxjaEZt3K3tgeWqLVKXAsPCx2TFNaxURLHbRJxvBrgeJ2UcDIWt1Sy5f2ulJh9zT3Ombr8_ymCHvlA0wyBIJ5JAri1D1nB1HoIqDX7GkVTlbwP3-bMcQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/12/124460/124460a_hb_r_025.jpg"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/EL65dIafaZFyQufDiVoBcnhQtuMw1KTcaT-dOsKW30zsmT325NAq3xoloYn7Tb0kT84pv3-ANSPvWo9dqd3EcZ9GywgaB3Vi_XJgbSx9zmWLqc8lomirnbrC3jcHHIOAdl_tDnGcu5rQkU3qv_KpwETPC0S-XsM=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/12/124460/124460a_hb_k_023.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/yND2ur9tcEAkIncjEGD3jE_5Gxw3hx0x08wtGvImcXy9Nrb_FGtzzmlWGUakCt6CUp9_lMY1sLpfbtfeFyzVfcAR1NTcnk1p305rxgTfoJuboN6nU4EJszPdicFefee0Apnc7B3ltZSns3LvPFT1c5zmehH1yw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/0/0/199/518/659/qz8gj0izg0SNLunJYg1dKA_a5f9_rsr002_02_p_3000x2250_O.jpg"
+        }
+      ],
+      "overall_rating": 4.2,
+      "reviews": 260,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 149
+        },
+        {
+          "stars": 4,
+          "count": 64
+        },
+        {
+          "stars": 3,
+          "count": 25
+        },
+        {
+          "stars": 2,
+          "count": 6
+        },
+        {
+          "stars": 1,
+          "count": 16
+        }
+      ],
+      "location_rating": 4.0,
+      "reviews_breakdown": [
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 53,
+          "positive": 36,
+          "negative": 13,
+          "neutral": 4,
+          "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChcI1u_31uLDysy-ARoKL20vMDVtX2d2NxAB"
+        },
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 57,
+          "positive": 43,
+          "negative": 8,
+          "neutral": 6,
+          "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChcI1u_31uLDysy-ARoKL20vMDVtX2d2NxAB"
+        },
+        {
+          "name": "Location",
+          "description": "Location",
+          "total_mentioned": 33,
+          "positive": 26,
+          "negative": 3,
+          "neutral": 4,
+          "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChcI1u_31uLDysy-ARoKL20vMDVtX2d2NxAB"
+        },
+        {
+          "name": "Breakfast",
+          "description": "Breakfast",
+          "total_mentioned": 23,
+          "positive": 17,
+          "negative": 2,
+          "neutral": 4,
+          "category_token": "B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U&engine=google_hotels_reviews&hl=en&property_token=ChcI1u_31uLDysy-ARoKL20vMDVtX2d2NxAB"
+        },
+        {
+          "name": "Cleanliness",
+          "description": "Cleanliness",
+          "total_mentioned": 25,
+          "positive": 19,
+          "negative": 4,
+          "neutral": 2,
+          "category_token": "JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q&engine=google_hotels_reviews&hl=en&property_token=ChcI1u_31uLDysy-ARoKL20vMDVtX2d2NxAB"
+        },
+        {
+          "name": "Spa",
+          "description": "Spa",
+          "total_mentioned": 11,
+          "positive": 8,
+          "negative": 2,
+          "neutral": 1,
+          "category_token": "xb4k5nica1yRnFiSmp5fVDl5cXBBIiOIAABfNAiq",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=xb4k5nica1yRnFiSmp5fVDl5cXBBIiOIAABfNAiq&engine=google_hotels_reviews&hl=en&property_token=ChcI1u_31uLDysy-ARoKL20vMDVtX2d2NxAB"
+        }
+      ],
+      "amenities": [
+        "Breakfast ($)",
+        "Free Wi-Fi",
+        "Parking ($)",
+        "Indoor pool",
+        "Hot tub",
+        "Air conditioning",
+        "Fitness center",
+        "Spa",
+        "Bar",
+        "Restaurant",
+        "Room service",
+        "Airport shuttle",
+        "Full-service laundry",
+        "Accessible",
+        "Business center",
+        "Kid-friendly",
+        "Smoke-free property"
+      ],
+      "eco_certified": true,
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChcI1u_31uLDysy-ARoKL20vMDVtX2d2NxAB",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChcI1u_31uLDysy-ARoKL20vMDVtX2d2NxAB"
+    },
+    {
+      "type": "hotel",
+      "name": "Crowne Plaza Beijing Wangfujing",
+      "description": "Polished property featuring 3 restaurants & a cocktail lounge, plus an indoor pool & a spa.",
+      "link": "https://www.ihg.com/crowneplaza/hotels/us/en/beijing/pegwf/hoteldetail",
+      "property_token": "ChkI1cWOlq3s2svDARoML2cvMTJiMDJoMHExEAE",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=ChkI1cWOlq3s2svDARoML2cvMTJiMDJoMHExEAE&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 39.9190708,
+        "longitude": 116.4114426
+      },
+      "check_in_time": "2:00 PM",
+      "check_out_time": "12:00 PM",
+      "rate_per_night": {
+        "lowest": "CN¥663",
+        "extracted_lowest": 663,
+        "before_taxes_fees": "CN¥568",
+        "extracted_before_taxes_fees": 568
+      },
+      "total_rate": {
+        "lowest": "CN¥663",
+        "extracted_lowest": 663,
+        "before_taxes_fees": "CN¥568",
+        "extracted_before_taxes_fees": 568
+      },
+      "nearby_places": [
+        {
+          "name": "Forbidden City",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "8 min"
+            }
+          ]
+        },
+        {
+          "name": "Beijing Capital International Airport",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "31 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "5-star hotel",
+      "extracted_hotel_class": 5,
+      "images": [
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/j1-1tDMkALW3lNtBhA1UJFaAQ9n1uZ_3lJLT0ZgocBd2cGtwphdwa_8KMA_wOb0YCC6KCrLdu_xWX7hB_c26GMGCFPJnMj08eq_6nq6dfh5GD9W9vhYleQWayYskPOXEmHk333gFKNnfpcLDxdjT1zoSr-Pn1A=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/7/0/109/196/563/PEGWF_2837134220_S.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/q_zJxpS6aUmo3WwRb1y9ulxa9VzZreukrql8YyYWTsO0SA8fTmPgvoAWHSUItfwmB5K6k6l8YRrYFBqU1Wl7hFOc9-OvjC32wi_RMKmE_la6o5aBzoB3z_qiN3qqLjuDjKQN0n46vsRXByfdo5MSH9Slrpyr1R0=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/7/0/143/749/652/PEGWF_7438792785_S.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/r5iSSrrmV0mpKwumgGNXJ8-MpLNyVrTLqSWPic0qjZUt6lQr8CTmfF6k0jtSM20ErIwwLrzvo382mqBpSJ604BLMEmg0sehJ5s1oUQN4gGGN1dyyERKNtnsRAqnkZn3GQE8EZU6m6akhOWQkXKb_rV1dtoJM1ZA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/7/0/109/196/455/PEGWF_2737816577_O.jpg"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/yGhmdHeoksKgP7fFZAIvHgrqzSfTeh7vrRC9DJzA2uyPtHYm6Gb8DUuDPhlUARjhnnbvzs-NSONFkzSCOr7yfSwTWBu_judZm5hHAWV6J8SVZS0HOsA6lj52aFSyfpjXKhOnidZvgW65qaiXdLY0Aa5hH3UuIw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/7/0/143/749/637/PEGWF_7438792674_S.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/0oL1KlbJcXJ5wTnGNvzG5hQUO6RAl_ggUNXIU9kMWaMu5UoOKRMqWFPGAjhEyfox3VZFLbv2tF4Rt_4bKHiT18dHwuyA-YUoVk6dDOhSilVJdHTwRL0GsNvkS45H1UUD6CrEuwT_Pl5eP8S4oaKaJHyBqtFdIEg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/21/aa/b6/ac/crowne-plaza-beijing.jpg?w=1900&h=1400&s=1"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/sM4m2e7kle51RevhQyJp2mOHfJdU7LtDWePCc1m_M1sMhD7DSU-qg-AltKYd4igz72O7tsC0K7jKN4pXJHo3c6H3rUDMgeGnNCKvfSPROfTTE0rx8iwvX27cAc9YZlVg8boPORpjXkpbXGJLQ7VW5aeLyudMEi4=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/5/0/92/112/477/PEGWF_2727406457_O.jpg"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/8Dc7PJL97WzJI1wDRP31Rw0E5nkW223G1sCxK1iipjfHRlvz926mJYPOCOPGAM5X4agtUDDhdwnju2gBkpwLRCjWeuqqQE5eboi6GqGg7hThNrgStfRZd8DRDKb8lTCrP3HQ04-SPBfSZN6PSne9Wstm2yA1csw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/7/0/109/196/389/PEGWF_2840203790_O.jpg"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/Crq4dLieihpaz3GncdHAOVtmKSjw-917lEVI1-ZBMZX3lFEdcWk1g8MeqKoGiVbmUzf9tinIh_W9TQlwt-9S-CFeWCrMPabZNXU6X09a24VFZqwwrHQ1-4oKXJkdRo0NmW0t1LaNDEwWGcOKxkX19VrMe7D9osY=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/21/d9/ef/6b/essence-essence-restaurant.jpg?w=1400&h=700&s=1"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/Ii0dgZgJqGccIjUz3T1pfR9AMBfUZ1-9h7TXft0hMEakbCXCN7nnrMPbKqeu2pCEQ8rzZW2R4qOKCj1hS-5lpsTEXDfyrcahFx7FoeyzNEhCcUX4UR-6Pmf1g5QfHA7G9aVVO5pj1vYB_Hokm2ypDLblkECP3A=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/7/0/143/749/679/PEGWF_7438792741_S.jpg"
+        }
+      ],
+      "overall_rating": 4,
+      "reviews": 140,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 54
+        },
+        {
+          "stars": 4,
+          "count": 56
+        },
+        {
+          "stars": 3,
+          "count": 17
+        },
+        {
+          "stars": 2,
+          "count": 4
+        },
+        {
+          "stars": 1,
+          "count": 9
+        }
+      ],
+      "location_rating": 4.6,
+      "reviews_breakdown": [
+        {
+          "name": "Location",
+          "description": "Location",
+          "total_mentioned": 32,
+          "positive": 22,
+          "negative": 0,
+          "neutral": 10,
+          "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChkI1cWOlq3s2svDARoML2cvMTJiMDJoMHExEAE"
+        },
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 30,
+          "positive": 22,
+          "negative": 7,
+          "neutral": 1,
+          "category_token": "PFaLzHica1yRnFiSmp5fVDl5RUBRfkFqUUklA5wFANGGDTU",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=PFaLzHica1yRnFiSmp5fVDl5RUBRfkFqUUklA5wFANGGDTU&engine=google_hotels_reviews&hl=en&property_token=ChkI1cWOlq3s2svDARoML2cvMTJiMDJoMHExEAE"
+        },
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 27,
+          "positive": 19,
+          "negative": 5,
+          "neutral": 3,
+          "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChkI1cWOlq3s2svDARoML2cvMTJiMDJoMHExEAE"
+        },
+        {
+          "name": "Bathroom",
+          "description": "Bathroom and toiletries",
+          "total_mentioned": 5,
+          "positive": 1,
+          "negative": 3,
+          "neutral": 1,
+          "category_token": "CStECHica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmoxwwqYBAC6uRKp",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=CStECHica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmoxwwqYBAC6uRKp&engine=google_hotels_reviews&hl=en&property_token=ChkI1cWOlq3s2svDARoML2cvMTJiMDJoMHExEAE"
+        },
+        {
+          "name": "Breakfast",
+          "description": "Breakfast",
+          "total_mentioned": 10,
+          "positive": 6,
+          "negative": 1,
+          "neutral": 3,
+          "category_token": "B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U&engine=google_hotels_reviews&hl=en&property_token=ChkI1cWOlq3s2svDARoML2cvMTJiMDJoMHExEAE"
+        },
+        {
+          "name": "Cleanliness",
+          "description": "Cleanliness",
+          "total_mentioned": 10,
+          "positive": 6,
+          "negative": 3,
+          "neutral": 1,
+          "category_token": "3NLKrXica1yRnFiSmp5fVDl5tXNOamJeTmZeanExAzIHACP9D1M",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=3NLKrXica1yRnFiSmp5fVDl5tXNOamJeTmZeanExAzIHACP9D1M&engine=google_hotels_reviews&hl=en&property_token=ChkI1cWOlq3s2svDARoML2cvMTJiMDJoMHExEAE"
+        }
+      ],
+      "amenities": [
+        "Breakfast ($)",
+        "Free Wi-Fi",
+        "Parking ($)",
+        "Indoor pool",
+        "Hot tub",
+        "Air conditioning",
+        "Fitness center",
+        "Spa",
+        "Bar",
+        "Restaurant",
+        "Room service",
+        "Airport shuttle",
+        "Full-service laundry",
+        "Accessible",
+        "Business center",
+        "Kid-friendly",
+        "Smoke-free property"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkI1cWOlq3s2svDARoML2cvMTJiMDJoMHExEAE",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkI1cWOlq3s2svDARoML2cvMTJiMDJoMHExEAE"
+    },
+    {
+      "type": "hotel",
+      "name": "DoubleTree by Hilton Hotel Beijing",
+      "description": "Modern quarters in an upscale hotel featuring city views, upscale dining, a pool & a rooftop garden.",
+      "link": "https://doubletree.hilton.com.cn/zh-CN/hotel/beijing/doubletree-Beijing-BJSDTDI/index.html",
+      "property_token": "ChkIwPSxuKejsKGeARoML2cvMTE5dHI1bDIwEAE",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=ChkIwPSxuKejsKGeARoML2cvMTE5dHI1bDIwEAE&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 39.8889042,
+        "longitude": 116.34044519999999
+      },
+      "check_in_time": "3:00 PM",
+      "check_out_time": "12:00 PM",
+      "rate_per_night": {
+        "lowest": "CN¥827",
+        "extracted_lowest": 827,
+        "before_taxes_fees": "CN¥709",
+        "extracted_before_taxes_fees": 709
+      },
+      "total_rate": {
+        "lowest": "CN¥827",
+        "extracted_lowest": 827,
+        "before_taxes_fees": "CN¥709",
+        "extracted_before_taxes_fees": 709
+      },
+      "nearby_places": [
+        {
+          "name": "Beijing Capital International Airport",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "40 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "5-star hotel",
+      "extracted_hotel_class": 5,
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepwaSXt8h_Vw25PDForunVcCa9Q0xcju90oRFMG3g9e8ab5zZfC49xNfSbKOJ4KofThT732dsdNWK83gUEQ9ibKNYkS5yhdMfKuQ8mGX7zcsXWVpdxTjcCzaWbZ_5o20vP_Qrac=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepwaSXt8h_Vw25PDForunVcCa9Q0xcju90oRFMG3g9e8ab5zZfC49xNfSbKOJ4KofThT732dsdNWK83gUEQ9ibKNYkS5yhdMfKuQ8mGX7zcsXWVpdxTjcCzaWbZ_5o20vP_Qrac=s10000"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/pnfUZNROtwEPFVh5YZckYVoUC7yKQjQBSYO-UjJjATLXIrlgsu_LH2qZsa3ZZ307Smf0KKiJRZQImMrclNPVaCx2fvrpI8mnbx3i2SXVXTPFSX52cmISXEkwB6UNsr2YjhikRfUIm2ioudi8KFUB0VwnrUwltg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/09/093300/093300a_hb_a_004.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/ZjsjyBPBc4JGC4N2f88u4f0boIwD6gjn7Y5jfWfqRCLuDc7xHDUafnZBv7L2bYG8P3IXuSFKGlm6PwkbPxnQfH7yDE_wMT6d3ap4bRmovDs8F-ciVUQLxoYPL44W2n0E36aPL0ERySYrSPe0XpsWvAHnerB6SA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/0/0/200/637/731/E0VnHMvuUGCI4rAlDcUA_47.Sui_Yuan.jpg_O.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweo1yBZOuE8QvxmBtWqet8KRxu8Jm6dfSu90jwH6BLV1__ZMykr72wErava4jvk4hEZjQk09MWcKBH_F1pyWFWlpknBeUopCZW-eO-xlhIdYIZ0CEgXAiqfq7YOSIU3vYVPGyeg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweo1yBZOuE8QvxmBtWqet8KRxu8Jm6dfSu90jwH6BLV1__ZMykr72wErava4jvk4hEZjQk09MWcKBH_F1pyWFWlpknBeUopCZW-eO-xlhIdYIZ0CEgXAiqfq7YOSIU3vYVPGyeg=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/vFcEa48QoBBv_LGJqFFyWcIJSTPgPyH2xVfttoEUCzpjp1I49VM5eMiH7UOx8S6mx7klASZ45Ex8zFwrAV5PRMQKyx8gjFkJ3S93MIp8OkmWU5pYBAhLzYANYug27GWX2JP6ZrAg2NpDRoYMAG9XSeu5wm4hQcI=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/09/093300/093300a_hb_a_011_20251226_023016.jpg"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/7IFGI-PtqjelYyqgqq-26DrZ49IJkJPVhY1DgUpO7dxWVWcxmSRAJdSchTWriA50RrbOdwulOG-8a8YZj16aXqISgP-eqFIXPOS8kwMUAOPwRqrv0X76Ql8IHN_NrDf2iKBYG4qm_Ox5QrT28XT2tSOvH0gSJg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/09/093300/093300a_hb_a_005.jpg"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/xoZQ0Rs41uxiZZX87bGXNmP6EI4gDGvrPy6pnKitQZSh3XCdqQnnPaymFxaFfby0vb6IXFurY_BblWtx2_IZzNYAb9Bj6ZgMmTtfcmd2QC2rIChkGrfQ18vBixdCStVNvykcqWup6JAzfD02NeOvCg4TFSvnr7k=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/09/093300/093300a_hb_r_003.jpg"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/ge4Lebb14NDwe3QxJ0Lcit2mzJK3YapdYt9Z1k6UZPKtP2VYNhfe6QEkR82jikzSUMWQX4jXesPfUfPB45Hdm0piasC-EtXDgbykADzrnq8RQ2dxB39pea5aJwqREJevLQ45dIwyjcdWyIneOdOmwHh8wYQPwg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/09/093300/093300a_hb_k_003.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/WXDcVPA2Yn7hDcyBCyJv9NYdwptbNZpvlO2sgyihfB8UCaarqshuU5tXEAVq90fNBLZatcEb9B9tGSKfvCDDXRNDCnH6qDQHVzgw2zyhBVF5OIdCs9QvAFTuHC0gThAjEp_yFD86dBuDAzbPgXhZLZlf-mWDEg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/0/0/200/637/473/NyQgD6XMs0aL7pBDoaEJhg_1.jpg_S.jpg"
+        }
+      ],
+      "overall_rating": 4.2,
+      "reviews": 165,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 80
+        },
+        {
+          "stars": 4,
+          "count": 53
+        },
+        {
+          "stars": 3,
+          "count": 21
+        },
+        {
+          "stars": 2,
+          "count": 6
+        },
+        {
+          "stars": 1,
+          "count": 5
+        }
+      ],
+      "location_rating": 3.5,
+      "reviews_breakdown": [
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 37,
+          "positive": 25,
+          "negative": 8,
+          "neutral": 4,
+          "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChkIwPSxuKejsKGeARoML2cvMTE5dHI1bDIwEAE"
+        },
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 37,
+          "positive": 20,
+          "negative": 13,
+          "neutral": 4,
+          "category_token": "PFaLzHica1yRnFiSmp5fVDl5RUBRfkFqUUklA5wFANGGDTU",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=PFaLzHica1yRnFiSmp5fVDl5RUBRfkFqUUklA5wFANGGDTU&engine=google_hotels_reviews&hl=en&property_token=ChkIwPSxuKejsKGeARoML2cvMTE5dHI1bDIwEAE"
+        },
+        {
+          "name": "Location",
+          "description": "Location",
+          "total_mentioned": 35,
+          "positive": 24,
+          "negative": 4,
+          "neutral": 7,
+          "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChkIwPSxuKejsKGeARoML2cvMTE5dHI1bDIwEAE"
+        },
+        {
+          "name": "Breakfast",
+          "description": "Breakfast",
+          "total_mentioned": 23,
+          "positive": 19,
+          "negative": 0,
+          "neutral": 4,
+          "category_token": "B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U&engine=google_hotels_reviews&hl=en&property_token=ChkIwPSxuKejsKGeARoML2cvMTE5dHI1bDIwEAE"
+        },
+        {
+          "name": "Room",
+          "description": "Room amenities",
+          "total_mentioned": 16,
+          "positive": 6,
+          "negative": 6,
+          "neutral": 4,
+          "category_token": "JWuianica1yRnFiSmp5fVDl5XVB-fq5CYm5qXmZJZmoxwxIQHwDoBQ2G",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=JWuianica1yRnFiSmp5fVDl5XVB-fq5CYm5qXmZJZmoxwxIQHwDoBQ2G&engine=google_hotels_reviews&hl=en&property_token=ChkIwPSxuKejsKGeARoML2cvMTE5dHI1bDIwEAE"
+        },
+        {
+          "name": "Sleep",
+          "description": "Sleep",
+          "total_mentioned": 12,
+          "positive": 3,
+          "negative": 6,
+          "neutral": 3,
+          "category_token": "9rMFAXica1yRnFiSmp5fVDl5aXBOamoBA4QCAIaqClc",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=9rMFAXica1yRnFiSmp5fVDl5aXBOamoBA4QCAIaqClc&engine=google_hotels_reviews&hl=en&property_token=ChkIwPSxuKejsKGeARoML2cvMTE5dHI1bDIwEAE"
+        }
+      ],
+      "amenities": [
+        "Breakfast ($)",
+        "Free Wi-Fi",
+        "Parking",
+        "Indoor pool",
+        "Hot tub",
+        "Air conditioning",
+        "Fitness center",
+        "Spa",
+        "Bar",
+        "Restaurant",
+        "Room service",
+        "Airport shuttle",
+        "Full-service laundry",
+        "Accessible",
+        "Business center",
+        "Kid-friendly",
+        "Smoke-free property"
+      ],
+      "eco_certified": true,
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkIwPSxuKejsKGeARoML2cvMTE5dHI1bDIwEAE",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkIwPSxuKejsKGeARoML2cvMTE5dHI1bDIwEAE"
+    },
+    {
+      "type": "hotel",
+      "name": "Conrad Beijing",
+      "description": "High-end property offering 3 chic restaurants & 2 bars, plus a gym, an indoor pool & a spa.",
+      "link": "https://conrad.hilton.com.cn/zh-hk/hotel/Beijing/conrad-beijing-bjscici/",
+      "property_token": "ChkIgaDr9J7X_vzBARoML2cvMTFyN3Boc3JjEAE",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=ChkIgaDr9J7X_vzBARoML2cvMTFyN3Boc3JjEAE&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 39.9272148,
+        "longitude": 116.46047789999999
+      },
+      "check_in_time": "3:00 PM",
+      "check_out_time": "12:00 PM",
+      "rate_per_night": {
+        "lowest": "CN¥1,438",
+        "extracted_lowest": 1438,
+        "before_taxes_fees": "CN¥1,234",
+        "extracted_before_taxes_fees": 1234
+      },
+      "total_rate": {
+        "lowest": "CN¥1,438",
+        "extracted_lowest": 1438,
+        "before_taxes_fees": "CN¥1,234",
+        "extracted_before_taxes_fees": 1234
+      },
+      "nearby_places": [
+        {
+          "name": "CCTV Headquarters",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "9 min"
+            }
+          ]
+        },
+        {
+          "name": "Beijing Capital International Airport",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "25 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "5-star hotel",
+      "extracted_hotel_class": 5,
+      "images": [
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/H6u5I6VgqdRjAOKzg1xzBQToa6qhn7WxdDP7xFAsg7bVnpiHFu3U9tO9uegpx07aaFXXb4umZTqZRZPim2S0_WhqWHI2X2KdPXFbRn808VN7UOxikDHULpgkUpdanL0u57-P43ZbgEm89nACJHqd4osqe9ag2MY=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/18/189841/189841a_hb_w_028.jpg?20250320115117?20250611051640"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweol0HoaiR3yrYfa-nMwDzGZPX-f_nzjnZNScAntBXoE9rCa9JjWnak04-6WqxPWgBzZfHsIsrQqWntBpwDtnS9rdH_GUZ8jNeXRpRAIIpskRzdSS1H4fJm0BIkMBobAmW6Omrsjpb5c9PY=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweol0HoaiR3yrYfa-nMwDzGZPX-f_nzjnZNScAntBXoE9rCa9JjWnak04-6WqxPWgBzZfHsIsrQqWntBpwDtnS9rdH_GUZ8jNeXRpRAIIpskRzdSS1H4fJm0BIkMBobAmW6Omrsjpb5c9PY=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepXCIE_M9_yurULAzEj-8LRmR5CcJVwhSNb7SFs2A1DIvWwpSkgEZD298LvUnYX7wmZFYYIsVcJ3LABO5suY7P549oq86Ui7WpXgooAtyTMQTsFeL6hMYs7GMcGUYyHqr5D-Kry=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepXCIE_M9_yurULAzEj-8LRmR5CcJVwhSNb7SFs2A1DIvWwpSkgEZD298LvUnYX7wmZFYYIsVcJ3LABO5suY7P549oq86Ui7WpXgooAtyTMQTsFeL6hMYs7GMcGUYyHqr5D-Kry=s10000"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/v43vE34c9VfOwrtdWVbH__lCMgkfhH7u5shqgsGfvB-Y0uxroLHG2lBqfhl15bgHw8CY_v_aoJhR-FRwgq9Ia5paaaSBvuy8lSGRZy0UCkR6yEbQ--t5UZ56KlEGsKCEJcqYAsCTw2TidW_jIRoaNKynGko=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/18/189841/189841a_hb_a_022.jpg?20250110143950?20250611051640"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwersiw8DWk_RxZub4Q2-M3Q8I4TU_gGqROFctgNkHlniyP--1UNJCO6cZB6epi-efoY4h705bBzZ-xUugXqULFmtco2e8yz9Nt9dBwVm8ytBjjQEHVfjKveN_PDx3g--u4vliD5RXhQeJQzv=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwersiw8DWk_RxZub4Q2-M3Q8I4TU_gGqROFctgNkHlniyP--1UNJCO6cZB6epi-efoY4h705bBzZ-xUugXqULFmtco2e8yz9Nt9dBwVm8ytBjjQEHVfjKveN_PDx3g--u4vliD5RXhQeJQzv=s10000"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/N0wl3zub6CeulpYCXt2fdrpJePLBDzBpUMBWsCSZCh4xNgpJgSjCMJfWY-5Dh07z8DMxvDnwUwKtFCWRSRYiaTpDPX2MBjj66eZ9dZcjm5y_J9N7bOv9q3FnSaj0PaA2BIRSkwIW0c7DQSQIPNiQctegXLmmpw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://images.trvl-media.com/lodging/6000000/5250000/5248600/5248535/625e4334_z.jpg"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/gHE8s5moZnQhMYelpi8KOfewYZPU8UAIOgtuUSg4dYY3bsFXzheEXvBw4R-0vmNqHQ_14tlHHXPvWfQvw86bOV3dnN0VDbJyaV2GPCgJivO8R3lQmNaMhAgKE_kjYyUfQ-cjzK3aTkSp-6yA00CNsl8TtrLQJ6I=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://images.trvl-media.com/lodging/6000000/5250000/5248600/5248535/dd8f11c1_z.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/jSXuOKxPfCVwCHmz5Fs0-J0-SR9bX3Vcof8QsOZ76TL4x74eXQV6DzIAWFiDL6i4U1TPqxZHc12GEIvyeky416p1SDLoXpT_bnOW9KKhQY2cwh1nFS3odYOhmvDvsKjHJdoyb8OPw0X4ifmewmICe_mHuYib0WE=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/18/189841/189841a_hb_l_002.jpg?20250110143949?20250611051639"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/q3WYd7z1QNFLm9yrlG0mDcQmXzf_N_IzP3NIkRbIsq7E2pEuae63du1DcmRANnZgONmryTJG7b-Fmz9UzkVeHtyY4MRAVocrLAVgpLLi-VVnq4g6OtJSNJwHVQqrcSb3WHZUqzdaIvUzKlz5f6kMtFrd3l-8lA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://images.trvl-media.com/lodging/6000000/5250000/5248600/5248535/3b1d4dbc_z.jpg"
+        }
+      ],
+      "overall_rating": 4.4,
+      "reviews": 149,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 92
+        },
+        {
+          "stars": 4,
+          "count": 35
+        },
+        {
+          "stars": 3,
+          "count": 12
+        },
+        {
+          "stars": 2,
+          "count": 5
+        },
+        {
+          "stars": 1,
+          "count": 5
+        }
+      ],
+      "location_rating": 3.9,
+      "reviews_breakdown": [
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 42,
+          "positive": 29,
+          "negative": 11,
+          "neutral": 2,
+          "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChkIgaDr9J7X_vzBARoML2cvMTFyN3Boc3JjEAE"
+        },
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 34,
+          "positive": 28,
+          "negative": 5,
+          "neutral": 1,
+          "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChkIgaDr9J7X_vzBARoML2cvMTFyN3Boc3JjEAE"
+        },
+        {
+          "name": "Location",
+          "description": "Location",
+          "total_mentioned": 20,
+          "positive": 16,
+          "negative": 0,
+          "neutral": 4,
+          "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChkIgaDr9J7X_vzBARoML2cvMTFyN3Boc3JjEAE"
+        },
+        {
+          "name": "Room",
+          "description": "Room amenities",
+          "total_mentioned": 15,
+          "positive": 9,
+          "negative": 6,
+          "neutral": 0,
+          "category_token": "JWuianica1yRnFiSmp5fVDl5XVB-fq5CYm5qXmZJZmoxwxIQHwDoBQ2G",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=JWuianica1yRnFiSmp5fVDl5XVB-fq5CYm5qXmZJZmoxwxIQHwDoBQ2G&engine=google_hotels_reviews&hl=en&property_token=ChkIgaDr9J7X_vzBARoML2cvMTFyN3Boc3JjEAE"
+        },
+        {
+          "name": "Breakfast",
+          "description": "Breakfast",
+          "total_mentioned": 16,
+          "positive": 13,
+          "negative": 3,
+          "neutral": 0,
+          "category_token": "B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U&engine=google_hotels_reviews&hl=en&property_token=ChkIgaDr9J7X_vzBARoML2cvMTFyN3Boc3JjEAE"
+        },
+        {
+          "name": "Bar",
+          "description": "Bar or lounge",
+          "total_mentioned": 12,
+          "positive": 8,
+          "negative": 3,
+          "neutral": 1,
+          "category_token": "qI-Rpnica1yRnFiSmp5fVDl5rVNikUJ-kUJOfmleeirjYiAXAMhXDEE",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qI-Rpnica1yRnFiSmp5fVDl5rVNikUJ-kUJOfmleeirjYiAXAMhXDEE&engine=google_hotels_reviews&hl=en&property_token=ChkIgaDr9J7X_vzBARoML2cvMTFyN3Boc3JjEAE"
+        }
+      ],
+      "amenities": [
+        "Breakfast",
+        "Free Wi-Fi",
+        "Parking",
+        "Indoor pool",
+        "Hot tub",
+        "Air conditioning",
+        "Fitness center",
+        "Spa",
+        "Bar",
+        "Restaurant",
+        "Room service",
+        "Full-service laundry",
+        "Accessible",
+        "Business center",
+        "Kid-friendly",
+        "Smoke-free property"
+      ],
+      "eco_certified": true,
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkIgaDr9J7X_vzBARoML2cvMTFyN3Boc3JjEAE",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkIgaDr9J7X_vzBARoML2cvMTFyN3Boc3JjEAE"
+    },
+    {
+      "type": "hotel",
+      "name": "Hilton Garden Inn Beijing Haidian Daoxiang Lake",
+      "link": "https://gardenninn.com.cn/zh-cn/hotel/beijing/BJSHDGI/index.html",
+      "property_token": "ChkIpPSWib-xhtl_Gg0vZy8xMXNiMTMyMTJjEAE",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=ChkIpPSWib-xhtl_Gg0vZy8xMXNiMTMyMTJjEAE&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 40.076664,
+        "longitude": 116.19700900000001
+      },
+      "check_in_time": "3:00 PM",
+      "check_out_time": "12:00 PM",
+      "rate_per_night": {
+        "lowest": "CN¥549",
+        "extracted_lowest": 549,
+        "before_taxes_fees": "CN¥471",
+        "extracted_before_taxes_fees": 471
+      },
+      "total_rate": {
+        "lowest": "CN¥549",
+        "extracted_lowest": 549,
+        "before_taxes_fees": "CN¥471",
+        "extracted_before_taxes_fees": 471
+      },
+      "nearby_places": [
+        {
+          "name": "Beijing Capital International Airport",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "52 min"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepaIDtvDbxCUhbnZxHS74tNczxb32YzMRIMRIPE6Q6s7ZIrvq1Gagb4UfxuTbItoZQO0OKzhU95K83_35ZKFK2mMvV4CmhMYyXF-kGwLu4vXc1G4PLyO7x85YLZybDXA8OgMXoIFcaElxOJ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepaIDtvDbxCUhbnZxHS74tNczxb32YzMRIMRIPE6Q6s7ZIrvq1Gagb4UfxuTbItoZQO0OKzhU95K83_35ZKFK2mMvV4CmhMYyXF-kGwLu4vXc1G4PLyO7x85YLZybDXA8OgMXoIFcaElxOJ=s10000"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/Xxe0me0_j6Bq88WrgtAMu49x89QT5sg5YyN9ihADniw1UijHh7dSQt4EITEpjt26IYa-xSfwF1sK4urXGCt1hmZU1lzVRoaZlftaVc4FVoJhqJVnbpbIRW-cO7yHl6XUEGxd-I5my_Jqe3gnXo-H2l-rw_HGjt4=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://i.giatamedia.com/m.php?m=AQABAAAAla4KAMNmWQYFANdhKuQap5IsQFuGqjoRRLk"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/Z2WGRCNDl3_I9PcZBipvFrKz1NSOlgqBlt6JSp2CL0oYwi2Y8erzQiRFlM6bgJFIoeHxRzb1H83BMQlUQz7w-pZh24f6uFaSfgLXwMV9r1mQlUEctHgnHT9h9vhUpkDzYZl7PHttLw6mRzChHz_rg0_mlMRB0XE=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/99/993850/993850a_hb_r_006.jpg?20250123155817?20250607200200"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/eINRK7hVW0QFA-2Rhosl9-tc9Mh0oj1tiNPlevz4v2g46UEFqp69LAwJSZAkmQCu0od7cV7YwxXHkw2n4cKh90EEgRUFXX8ZeslZ4oLpnXR68DX-5shho_8WX0wfEsBS95BQSDTSeP8K_XOGJBNW_7PHAwvNAQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/99/993850/993850a_hb_r_009.jpg?20250123155817?20250607200201"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/RvntUIIApBR6-XUj-eMvas1yIIHWs1tPIPRS8sJsf1bLjMvMRilpjAsnYDQDeIYzPXwydkIhNn5lUVWVvTFmMe8Jknq60pDLWlIcGEnEI8gqATLvMmTmT37_kSqKtU2A9dxa3PZlV8r879p2Upf1j-WfOdKoEoA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/99/993850/993850a_hb_r_004.jpg?20250123155817?20250607200200"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/MfU3AdVv6bbBCNGpB-4ZdFRZXQUBmjgFT3FDjWTHACoB_kqmz8WOvmhI5Q3gUnWYM5unUl9IPdSLtdbwyI0wxkKxWMGb2vDCjN__kQocdkQ0eSQzzeTkp_YChwnCdVmg9ugI8xrj2Dvf-TMokenlktXoJXpFqz8=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://i.giatamedia.com/m.php?m=AQABAAAAla4KAOJmWQYFAIOR46_DH4nYKmZB3uI5VT4"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/8qYZJL-Lyp-u24Bp_yGj7TV6HAZdUvqojdkPLdx7AxkCZ5XyLzSunmQhS4Opgd1cXLXw6I_0bN-uQ6zCcgmbOsU7epsmhOHQpiN9H5s9UhAtNUFmzyiSYoWowaSjjieTlJXUfdDYuRyb2Y9PnUeW6oQyEwr7lw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/99/993850/993850a_hb_ro_006.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/bXG1qJ43ZX117WazOxdM9eRTHYufTsNpFpcesj64PzRMJR5-t6ZFzeBeN5qMPB_LD9PM4mBjk7KQVrfXWME1CIoWyy3uZsDI-buOuD0oYAgGoDJazXY4zkiQ-tG1foS3RJ8PmvVDfkqdlhogvWPuU-GAj1CUlA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/99/993850/993850a_hb_w_002.jpg?20250124100554?20250607200201"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/sC7RJt8uiZ8dd4nMn-C6ATD5C7mGz36vbHWZJvaAR4cCo1Qbp0VEAxKsq3SJyzOBUEz51Px5aWcf1raJMgPtllb8aecobPobWw7k8gJVZ6cPD3jO_IZhb9VCBFK6XUCu_TQ-RrGMPMok9kn2CY2C-dso2u-O-A=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/99/993850/993850a_hb_r_003.jpg?20250327032752?20250607200200"
+        }
+      ],
+      "overall_rating": 4.6,
+      "reviews": 7,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 5
+        },
+        {
+          "stars": 4,
+          "count": 1
+        },
+        {
+          "stars": 3,
+          "count": 1
+        },
+        {
+          "stars": 2,
+          "count": 0
+        },
+        {
+          "stars": 1,
+          "count": 0
+        }
+      ],
+      "location_rating": 2.7,
+      "amenities": [
+        "Breakfast",
+        "Free Wi-Fi",
+        "Free parking",
+        "Pool",
+        "Air conditioning",
+        "Pet-friendly",
+        "Fitness center",
+        "Restaurant",
+        "Room service",
+        "Full-service laundry",
+        "Accessible",
+        "Business center",
+        "Smoke-free property"
+      ],
+      "eco_certified": true,
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkIpPSWib-xhtl_Gg0vZy8xMXNiMTMyMTJjEAE",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkIpPSWib-xhtl_Gg0vZy8xMXNiMTMyMTJjEAE"
+    },
+    {
+      "type": "hotel",
+      "name": "Doubletree By Hilton Beijing Badaling",
+      "link": "https://doubletree.com.cn/zh-HK/hotel/beijing/BJSBDDI/index.html",
+      "property_token": "ChkIh9Kc2qnvufQ3Gg0vZy8xMXAwMV93Z3JsEAE",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=ChkIh9Kc2qnvufQ3Gg0vZy8xMXAwMV93Z3JsEAE&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 40.4637429,
+        "longitude": 115.98940999999999
+      },
+      "check_in_time": "3:00 PM",
+      "check_out_time": "12:00 PM",
+      "rate_per_night": {
+        "lowest": "CN¥496",
+        "extracted_lowest": 496,
+        "before_taxes_fees": "CN¥425",
+        "extracted_before_taxes_fees": 425
+      },
+      "total_rate": {
+        "lowest": "CN¥496",
+        "extracted_lowest": 496,
+        "before_taxes_fees": "CN¥425",
+        "extracted_before_taxes_fees": 425
+      },
+      "nearby_places": [
+        {
+          "name": "Beijing Capital International Airport",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "1 hr 32 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "4-star hotel",
+      "extracted_hotel_class": 4,
+      "images": [
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/bajy4UAoZfLgSosbApo2WrILUsGyldDeRpZ1_uxiIjnGA2j_cIhBygtBng-b-wRD-U13m-DXz8_WRZAltcM4CyH7XgC4v-VDRGpro_Lg5SOcZEttcI9fV63UF5ADjl5YcrJNuDje8y5xYnNUSC0Y8dtFLlDZ-dA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/88/885351/885351a_hb_a_010_20251126_125027.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/06Byrvfy55IlfYX28cJxnwLsfOCBMOsVhtj-_TaZhgTJqtekfgvg4NH1RGTo3zzYBujQUN9VaCH7vqAIrHQPI6cqd73Sn49JZh4SKh7rhludydb8b5z2Invawe5_mWW1dn6--4ptTK4lnjTl8Vtt8FOk30eUEX8=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://i.giatamedia.com/m.php?m=AQABAAAAla4KAAUPEgUFAF3KkaS2aVV5RuLIAcicXt4"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweroh1_i68hIdiZWFHENpgbqEPvN43sg2TN-NA79xYOVvMWJ19FBLjGrvSy8Rp8awjFtZRyaW9ajA1sgs6KCyrNF7sSMRrHhja1CXXmBZAABJMY6tZx32uRPJQQKCi0IZY3uHtZ-cXcEfD8x=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweroh1_i68hIdiZWFHENpgbqEPvN43sg2TN-NA79xYOVvMWJ19FBLjGrvSy8Rp8awjFtZRyaW9ajA1sgs6KCyrNF7sSMRrHhja1CXXmBZAABJMY6tZx32uRPJQQKCi0IZY3uHtZ-cXcEfD8x=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweosLA8vrvp1O8gucMXYVhuqg1MHWjhXZexpknB6ofkEkyTUHrnKUPL0blVPw5nDiBeZScaJddua_L3hgeTmtFD6SPrSbbf0cMUhDVbQFsQOVufbpARpo3t2-i5lATpP8ygfLYSW21W32Uub=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweosLA8vrvp1O8gucMXYVhuqg1MHWjhXZexpknB6ofkEkyTUHrnKUPL0blVPw5nDiBeZScaJddua_L3hgeTmtFD6SPrSbbf0cMUhDVbQFsQOVufbpARpo3t2-i5lATpP8ygfLYSW21W32Uub=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwer2h9UpvkWAYfNB6XnHAFl8SGVWuv5Cx849iPhlJdZvIFRgWxg2qCnAwAVqudjCgwP3ssgPnC7fjuIIfTZfPEx8psbdmPocXcPbWM50mPKqyYijfz8kKyzVXQKrXPnHru960Tl5nQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwer2h9UpvkWAYfNB6XnHAFl8SGVWuv5Cx849iPhlJdZvIFRgWxg2qCnAwAVqudjCgwP3ssgPnC7fjuIIfTZfPEx8psbdmPocXcPbWM50mPKqyYijfz8kKyzVXQKrXPnHru960Tl5nQ=s10000"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/kGwFkbMBrzN2q2SJzpLOdBjTJIBceG0vmuleZst3i-qd6t3CZHe7fHWaoiIB_QriP7YyrMp3i83vpkYMq_MU9-Gl9OhkMzPjJn_tLrDsuWf9tIV2Xyp43Bq7wqRhTkoigWiUegkBJCLXva2K-LxARnEZk26xdj4=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://i.giatamedia.com/m.php?m=AQABAAAAla4KAP4OEgUFACDjxBjmDQnTALtA7x2bvpo"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/ksLZos7KE50Ggl3Bp2RYbC1t7fLsFAOBZoSJoMJ0obTIrhsZ8PsJj7BZdNwndjrXW8_VroIllAE1tf-AzH6IDxWsz3P8sC87TzfNdwm7jwmmnpfWFgOnExjb1-l53sj-jNdAFnOSIUwU70KlBIjfmC2bOPEReD0=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/88/885351/885351a_hb_r_007.jpg?20250326202101?20250621072007"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/qIjWZ8nG2ukoFnHzj_El6eWzAUacQjOD6ggCq8h1LxLyD_sacjDL31DbCVLFAAFSud-mYkcoLX_mYH7jk7cm-HzYsnE3Pw1V2mCJ-F2U4v9ko_Dmwj-24j3o6XolRbZ6CsW8D0hyP-XvZCYNGQjoPGiG3CqINQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/88/885351/885351a_hb_k_004.jpg?20250123084508?20250621072008"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/zSbc9P9kb2SI_PXA9Vr5mJeUSeT3YmpUrMVSNt1FJSmlf2_JItOJCUVd0y99Va7Upxo0pu0AmyRAzO3-Fxlk6hn0Q6Y3CTGMzxcjro9dgaD55u4vhx4mGtYW9JN-Orn6UG6FtGCWKKICPXIDsl2y7wT_0oI-jgs=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/88/885351/885351a_hb_k_003.jpg?20250123084508?20250621072008"
+        }
+      ],
+      "overall_rating": 4,
+      "reviews": 11,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 6
+        },
+        {
+          "stars": 4,
+          "count": 2
+        },
+        {
+          "stars": 3,
+          "count": 1
+        },
+        {
+          "stars": 2,
+          "count": 1
+        },
+        {
+          "stars": 1,
+          "count": 1
+        }
+      ],
+      "location_rating": 2.3,
+      "reviews_breakdown": [
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 5,
+          "positive": 4,
+          "negative": 0,
+          "neutral": 1,
+          "category_token": "PFaLzHica1yRnFiSmp5fVDl5RUBRfkFqUUklA5wFANGGDTU",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=PFaLzHica1yRnFiSmp5fVDl5RUBRfkFqUUklA5wFANGGDTU&engine=google_hotels_reviews&hl=en&property_token=ChkIh9Kc2qnvufQ3Gg0vZy8xMXAwMV93Z3JsEAE"
+        }
+      ],
+      "amenities": [
+        "Breakfast",
+        "Free Wi-Fi",
+        "Parking",
+        "Indoor pool",
+        "Air conditioning",
+        "Fitness center",
+        "Bar",
+        "Restaurant",
+        "Room service",
+        "Golf",
+        "Full-service laundry",
+        "Accessible",
+        "Business center",
+        "Smoke-free property"
+      ],
+      "eco_certified": true,
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkIh9Kc2qnvufQ3Gg0vZy8xMXAwMV93Z3JsEAE",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkIh9Kc2qnvufQ3Gg0vZy8xMXAwMV93Z3JsEAE"
+    },
+    {
+      "type": "hotel",
+      "name": "Beijing Marriott Hotel Yanqing",
+      "property_token": "ChkI0de8w6u2m4BiGg0vZy8xMXJfZHk2NWQ4EAE",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=ChkI0de8w6u2m4BiGg0vZy8xMXJfZHk2NWQ4EAE&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 40.476531,
+        "longitude": 115.98359699999999
+      },
+      "check_in_time": "3:00 PM",
+      "check_out_time": "12:00 PM",
+      "rate_per_night": {
+        "lowest": "CN¥599",
+        "extracted_lowest": 599,
+        "before_taxes_fees": "CN¥514",
+        "extracted_before_taxes_fees": 514
+      },
+      "total_rate": {
+        "lowest": "CN¥599",
+        "extracted_lowest": 599,
+        "before_taxes_fees": "CN¥514",
+        "extracted_before_taxes_fees": 514
+      },
+      "nearby_places": [
+        {
+          "name": "Beijing Capital International Airport",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "1 hr 34 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "4-star hotel",
+      "extracted_hotel_class": 4,
+      "images": [
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/IuZ_e1L3N1PD5nMX44Xi0mNy95kTkl65Y-J97T9ery5Rgdj6z66_0zmxcH9-4hKcU5Hcm3SGSAkXxNzfqGYxNGVJokBwhOS7duphzWvUxAO2714ZGzh2vN2SDGdi9n3SknuDsHYOU_DP_G6ap-jnomupLSUqjA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/7/0/145/5/509/mc-bjsmy-lounge-28266-22175_Classic-Hor_O.jpg"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/CeAWfLbOHc6_JXrf7mOmjKDc09Fn7txefufHuIaAWw3fjU6gA8pWVRbbnJeEROx_PyhprJpJbphUs2VQrTLwsBeYwGJ-EYWXqqtSc5S7g3t4ZRoe8Rn8t3AFpO18yApsaQE-ni4JN-j0kyagl3FVc3rkOVKanDc=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/7/0/145/55/257/mc-bjsmy-king-room-40688-22595_Classic-Hor_O.jpg"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/GxJfAGnwabKF-izgYBh-O2aU_34f88xWuoq7tux-cd_TgkcU---opuKpufNLcU7ZzlWJzG-EyWlyGF3UWSyiMFI0JmZM6uAzmNvmqGig6CXfE4BwcoNpc__TnjF65qMlMy1zEAlnYCchmSzJFlF12mzRqrGccFo=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/7/0/145/5/726/mc-bjsmy-pool-28979-88144_Classic-Hor_O.jpg"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/qXphEQkVlZDX0XivQ7u8bH-I3YImEE10YA_EZLYrpRMLf1iOu4bkvRe9UMQPf7tsrG1_VCvlo_yQnBcAsrS9C_CDquHG9_hnJLAsXxQO4Kd-2t36xCecH_qkLmFnwLhmVoDpY1mzn2vrWxpn2601uy5SF3KE0w=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/7/0/145/5/815/mc-bjsmy-meeting-room-27352_Classic-Hor_O.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/dpA7s7K1EY9SIuiVmKLruJZ2pM-GggyAb6VJVy6Qm-QuqV0_SaS2lQsLPwqCJU_UFcuUYHy98EsKWRUO6GWS-BKJJEBGMGoJR2w1_02py9Qd2sdXK_iH7Q6gV7F7maQ98m-AeFxU36IhNDMEAmsT7v5ApvDhIA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://images.trvl-media.com/lodging/71000000/70930000/70928400/70928318/w4000h2664x0y0-5bb643e8_z.jpg"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/3vJQF2YGV6h0P81sJdz4DHi33AsehbNMp07DpNlM9heAFj_t8e4w5ldk1KMLTODGWZBlpJY2kG6twEigIG-1FMjnkFF6U3m3XndsJul0le2i7-C_bZECf5fN4nQcviDOaJvOsJ7-YXkidYEDjLeA4FCSBxgpOA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/7/0/145/5/572/mc-bjsmy-kids-club-21441-18562_Classic-Hor_O.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/DOZL7g4rr4oEMNv5RKIJof7ltazopxiu9HnRu77JobFje7kjxlP6Veut1Snk_IM7aqtOmsIlwYcM_D6NKgjHMnQAQf7_mPvCWCtAzVLzurcHDoL2JT2JdJ5qgr5hN-7JpvSPaE6x4q42W8FX9zquDq9c2w3Wmg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/7/0/145/55/223/mc-bjsmy-twin-room-32382-38123_Classic-Hor_O.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/W8Tj55b0_r9uUNQj0oU_Vj31cec9O4w-H7_NBx8ymhypWD6j_ARF7RO7k6FAcL8tDt8DPcZ3wOcj0VyVXEnaM6HZkE7jjKdV-pQs0TzVXKfmEy90dwkIFluv3tiWXhPVmiU7Jcwovgdu5zX98LaiZ1VdkpGUSv8=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://images.trvl-media.com/lodging/71000000/70930000/70928400/70928318/490d7c1d_z.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/qS7XBM90PcJUuUL9nkX7KMf9bac6YMuUf9c9G7Cn_ofssw6eWZf-nShbhFkCOPyKIrczlNH64RflsfPK3S9449VdGfY-TTr6nqjeKO_D2dMcj1jyfdW_EFiIJzmFaHT01QO9IrbdSHfDpkutF6Ru0TF99ar2LA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/7/0/145/5/755/mc-bjsmy-lifestyle-gym-37038-39018_Classic-Hor_O.jpg"
+        }
+      ],
+      "overall_rating": 5,
+      "reviews": 2,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 2
+        },
+        {
+          "stars": 4,
+          "count": 0
+        },
+        {
+          "stars": 3,
+          "count": 0
+        },
+        {
+          "stars": 2,
+          "count": 0
+        },
+        {
+          "stars": 1,
+          "count": 0
+        }
+      ],
+      "location_rating": 2.0,
+      "amenities": [
+        "Breakfast",
+        "Free Wi-Fi",
+        "Free parking",
+        "Indoor pool",
+        "Air conditioning",
+        "Fitness center",
+        "Bar",
+        "Restaurant",
+        "Room service",
+        "Full-service laundry",
+        "Accessible",
+        "Business center"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkI0de8w6u2m4BiGg0vZy8xMXJfZHk2NWQ4EAE",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkI0de8w6u2m4BiGg0vZy8xMXJfZHk2NWQ4EAE"
+    },
+    {
+      "type": "hotel",
+      "name": "Kuntai Royal Hotel",
+      "description": "Warm quarters, some with city views, in an upmarket lodging offering dining, a bar & an indoor pool.",
+      "property_token": "ChcIqMiZzNT90Z5DGgsvZy8xdGQyM200MhAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=ChcIqMiZzNT90Z5DGgsvZy8xdGQyM200MhAB&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 39.923237,
+        "longitude": 116.44234800000001
+      },
+      "check_in_time": "2:00 PM",
+      "check_out_time": "12:00 PM",
+      "rate_per_night": {
+        "lowest": "CN¥513",
+        "extracted_lowest": 513,
+        "before_taxes_fees": "CN¥486",
+        "extracted_before_taxes_fees": 486
+      },
+      "total_rate": {
+        "lowest": "CN¥513",
+        "extracted_lowest": 513,
+        "before_taxes_fees": "CN¥486",
+        "extracted_before_taxes_fees": 486
+      },
+      "nearby_places": [
+        {
+          "name": "Beijing Capital International Airport",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "27 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "5-star hotel",
+      "extracted_hotel_class": 5,
+      "images": [
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/_2Ranjl640O20s2jzYQsvxuyjqMZlvz01F8lp9FvSiRKLjdNKyLvl844hUvQBv2vAcvhh775n4q2qvNYF11DnnVz4BQk1nHi3nxTTm88IjEm6RkT8QCJlvOIN7_pYLHWr3y9p_H-d8h1n5o2zcT7q1ppnSwWrA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://cdn.worldota.net/t/1024x768/content/86/76/86760d5d6eecaa459cfb5678b8fc24fecf3bcdd8.jpeg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/Z8xRf-OzwOChNKaY3WAzCnIhe_G6T5CYrwTUpEsx_d2TpxGRWIThGe_jCpQUXSZ7Y1HUmglLb4JctrUZO61ou6UsqfIt9UR4oDDaWFr1cS7X8FxuvDF_UCT-WUfPIjoXwgLqMPwG53uVhB7uNV7iskfRwprNyw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/11/114432/114432a_hb_ba_005.jpg"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/ytcxkh9XvUNc5qQ0tqBFLz4yaOWVSQ1YdBcAzkNENxD_BOm6Y59oqNFlbeupHN6ZhWrqKUPhrQAzfzW27qXStMtvmjuG-qVxUn213MtmJaBZMelAkE6dX9ocNZ2b8wc_aj4cMWXacs74ZKoRWcwAiJYqCRQJ7es=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/11/114432/114432a_hb_a_001.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/0DBeVwXYW8XrvLYWvqZeZlxDw4xkONvSiCW0d_fcDASknlqU_Wf8TrWOUl4d7BQfVgqtDOkR_cqo4bicdMob2QHauQCyLWOioRKtxfmidQw0fdGQII0FddzBlUmjYVPr1jsqYf1KMAreRxK7em5-t_wfxO4VIGU=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/11/114432/114432a_hb_k_001.jpg"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/GzfGPzUa0SmkS_cQEOX4J02hjc3Wu3nVJLyQ9s68rLLrWh17XLlq1lhdP-ZE68R04L2AQ5z1l9i4Kf7D8Whi6A3auZugbR2JcEbipwUdW_CakEm8EbM2qHPCJ-R7Tx_szVfIUXxmct9oTZ-wL7nGYSzgUO_wcQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/11/114432/114432a_hb_l_004.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/VYdLp4H4NjDAcOEURwsJakLY1iBeZBU8LIXTZSm3rEsPCUGLHCIxB596qj0giEPUcIGw-AO8O5tsc0A_01ZHjdOii1ZxahwBdDrrUlXRRJTdWVwuUVeRoZLQMCKa7q-8qV3clSmx7X6nEwKN8dLAOWrbzBWOTQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/11/114432/114432a_hb_ro_009.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/84-VmJmI7r_ASA-d91FCGPPq2uH0qR5rVgCKUBOGtN5JYe4G4tDJuAnrBE3klzj-SYxwVIcnstV69vjCVmskFTWwxpYx5WEEFf3pt_ApAQv-AJOwkVfVvfgMsr2oaFJD8N1jlhknQaIuvEn8gFBdutwSw9IEc_8=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/11/114432/114432a_hb_ro_012.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/7JtJQYbdhB_xgzvF1P7G5TNoSsarov1MHkFgWjGH0FihxQ9AxeVmN40_58zlgbIUq7K04p_tR1wIckus2V__1QWHCPr1Y-94qAVpYE5uX0LrjYjWLPpsXCjhjRtVgvEsc6kTD68InvsSjScWXQuG6KXeLayotNc=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/11/114432/114432a_hb_w_013_20260306_101643.jpg"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/YRey-zlgmsv5dVJ655CuywFi76sa2f3Jq0meDKwCKp1iimir1AttOBarusltP8-7VjKjc_1ueCCHiBSZFAHjW6ioRZcj5f2vfqKt6GnGm_r5xu5V6leeQTY6hlYD11sW8GHkdl70JflRwFsSJCYgd6XK7uBrvrM=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/11/114432/114432a_hb_w_015_20260306_101644.jpg"
+        }
+      ],
+      "overall_rating": 4.4,
+      "reviews": 71,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 43
+        },
+        {
+          "stars": 4,
+          "count": 17
+        },
+        {
+          "stars": 3,
+          "count": 8
+        },
+        {
+          "stars": 2,
+          "count": 0
+        },
+        {
+          "stars": 1,
+          "count": 3
+        }
+      ],
+      "location_rating": 4.2,
+      "reviews_breakdown": [
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 22,
+          "positive": 15,
+          "negative": 5,
+          "neutral": 2,
+          "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChcIqMiZzNT90Z5DGgsvZy8xdGQyM200MhAB"
+        },
+        {
+          "name": "Breakfast",
+          "description": "Breakfast",
+          "total_mentioned": 12,
+          "positive": 9,
+          "negative": 2,
+          "neutral": 1,
+          "category_token": "B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U&engine=google_hotels_reviews&hl=en&property_token=ChcIqMiZzNT90Z5DGgsvZy8xdGQyM200MhAB"
+        },
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 12,
+          "positive": 8,
+          "negative": 3,
+          "neutral": 1,
+          "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChcIqMiZzNT90Z5DGgsvZy8xdGQyM200MhAB"
+        },
+        {
+          "name": "Cleanliness",
+          "description": "Cleanliness",
+          "total_mentioned": 10,
+          "positive": 8,
+          "negative": 1,
+          "neutral": 1,
+          "category_token": "JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q&engine=google_hotels_reviews&hl=en&property_token=ChcIqMiZzNT90Z5DGgsvZy8xdGQyM200MhAB"
+        },
+        {
+          "name": "Room",
+          "description": "Room amenities",
+          "total_mentioned": 7,
+          "positive": 5,
+          "negative": 0,
+          "neutral": 2,
+          "category_token": "JWuianica1yRnFiSmp5fVDl5XVB-fq5CYm5qXmZJZmoxwxIQHwDoBQ2G",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=JWuianica1yRnFiSmp5fVDl5XVB-fq5CYm5qXmZJZmoxwxIQHwDoBQ2G&engine=google_hotels_reviews&hl=en&property_token=ChcIqMiZzNT90Z5DGgsvZy8xdGQyM200MhAB"
+        },
+        {
+          "name": "Location",
+          "description": "Location",
+          "total_mentioned": 6,
+          "positive": 6,
+          "negative": 0,
+          "neutral": 0,
+          "category_token": "xyUYpHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cAZwEAzlYM3Q",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=xyUYpHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cAZwEAzlYM3Q&engine=google_hotels_reviews&hl=en&property_token=ChcIqMiZzNT90Z5DGgsvZy8xdGQyM200MhAB"
+        }
+      ],
+      "amenities": [
+        "Breakfast",
+        "Free Wi-Fi",
+        "Parking",
+        "Indoor pool",
+        "Hot tub",
+        "Air conditioning",
+        "Fitness center",
+        "Spa",
+        "Bar",
+        "Restaurant",
+        "Room service",
+        "Airport shuttle",
+        "Full-service laundry",
+        "Accessible",
+        "Business center",
+        "Kid-friendly",
+        "Smoke-free property"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChcIqMiZzNT90Z5DGgsvZy8xdGQyM200MhAB",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChcIqMiZzNT90Z5DGgsvZy8xdGQyM200MhAB"
+    },
+    {
+      "type": "hotel",
+      "name": "Grand Hotel Beijing",
+      "description": "Refined rooms & suites with traditional Chinese decor, plus gourmet dining & indoor & outdoor pools.",
+      "property_token": "ChgI-O2uos-k_fuLARoLL2cvMTU1cnhoeHEQAQ",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=ChgI-O2uos-k_fuLARoLL2cvMTU1cnhoeHEQAQ&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 39.9085059,
+        "longitude": 116.40763790000001
+      },
+      "check_in_time": "2:00 PM",
+      "check_out_time": "11:00 AM",
+      "rate_per_night": {
+        "lowest": "CN¥1,359",
+        "extracted_lowest": 1359,
+        "before_taxes_fees": "CN¥1,166",
+        "extracted_before_taxes_fees": 1166
+      },
+      "total_rate": {
+        "lowest": "CN¥1,359",
+        "extracted_lowest": 1359,
+        "before_taxes_fees": "CN¥1,166",
+        "extracted_before_taxes_fees": 1166
+      },
+      "nearby_places": [
+        {
+          "name": "Forbidden City",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "5 min"
+            }
+          ]
+        },
+        {
+          "name": "Beijing Capital International Airport",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "37 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "5-star hotel",
+      "extracted_hotel_class": 5,
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweq3FTCgoeKHpraQdH870WI9L9raiAKM_H2dWcbSLbLSQxgIPhzbHPDMoyb6_WuXMW6-iaXExdDwXHQbbHUwbBh-Bjb3Viu1MJknkqna7jsUFhmzsKXPiRLcal03TwQBmqFsaDFe=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweq3FTCgoeKHpraQdH870WI9L9raiAKM_H2dWcbSLbLSQxgIPhzbHPDMoyb6_WuXMW6-iaXExdDwXHQbbHUwbBh-Bjb3Viu1MJknkqna7jsUFhmzsKXPiRLcal03TwQBmqFsaDFe=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwep2tWIHL4zVM2KYcqPb1e2N8JkSeGzO6_yQeEg_KOsAJdivR-zoG6EnX5enS7wsfj2WALVo51N3Ys56amHUBilci115fXrRi7KShdpHoL2cn3cWJXfMZ19JhBRTdZlCog7vSzuN=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwep2tWIHL4zVM2KYcqPb1e2N8JkSeGzO6_yQeEg_KOsAJdivR-zoG6EnX5enS7wsfj2WALVo51N3Ys56amHUBilci115fXrRi7KShdpHoL2cn3cWJXfMZ19JhBRTdZlCog7vSzuN=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/MjZzs3-61ayQUQQO1Gatt54eyJaC7KhJ69iOomMRPiI7uXK2a6SpR5iSYVW4Wov3KRTqgDNNJAa9w8d8gqZp4-MgCjaFFuYw7b2PgAN8bbwmzNcAIWnN5MlVZzJG9rY8AwChiPaBwG1eF7cgMrPrMU1dQRlgiTQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://images.trvl-media.com/lodging/1000000/190000/188500/188428/e607960e_z.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/Hnr45rqrE9P0_H2UcUbuinGFm5tL6cKPDudw2ABSf1bYgKJpHonPMKiKibzRyZ_nKwocfzG6IW3qzMwgZK97uNliEhZyWNjq3Y13pVOKyAlTofEfFfp_zabbGeFiaKBed8psgfaEduUPvc8gIVFD_3xZUCbzv8I=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://images.trvl-media.com/lodging/1000000/190000/188500/188428/4caefca4_z.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/Ru4ysLOw7vmgOCtf1Tb-iyDR5wXAgNfKO02Nghy6YJ06--9rwvMdZzVBi_ya_ARMQpwt1Tdp0jl2JRmScIlKZi83pSccFLQKby5jUE9PV3uI2NjUZbrPu_Fy1ltJ1gf6dfJp8BNGrfsVkUqhHguNKRHAvKWQBGQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://cdn.worldota.net/t/1024x768/ostrovok/zz/58/ad58119da24c72d73f2a65796e80666501b3486d.JPEG"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepRhKzKG6QyqyuivjncXoKycU-cvdNZZuvd1ZSQoHREq3BPPqe1CAty-9QQl7Rk1NOHo764tB59ROQAhKVYCYd0EHpfxe5fT8ehxU9mBoqs3fBSfMfa5f70bl4LXTqjvyBhxy6R3w=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepRhKzKG6QyqyuivjncXoKycU-cvdNZZuvd1ZSQoHREq3BPPqe1CAty-9QQl7Rk1NOHo764tB59ROQAhKVYCYd0EHpfxe5fT8ehxU9mBoqs3fBSfMfa5f70bl4LXTqjvyBhxy6R3w=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweoaGV8J5dSl00s5Do9CMUt3EGyL9fdOz0_6lvuU-PNG2T-EFtYO0BB-LaM6T1cDgJBQsO3oXm5B7gZohNs-cnB6RWd0lSwUC5iFWFd9yTKV4Ex_-ONt39itF3bhHjcqH2b0Gz-4q7OMyk4L=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweoaGV8J5dSl00s5Do9CMUt3EGyL9fdOz0_6lvuU-PNG2T-EFtYO0BB-LaM6T1cDgJBQsO3oXm5B7gZohNs-cnB6RWd0lSwUC5iFWFd9yTKV4Ex_-ONt39itF3bhHjcqH2b0Gz-4q7OMyk4L=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweqG1vj5a3nbkDPIH7F9m-IC2dsIcllcuevuOXyy-qUYYCScUh-DTNqIVarmYxenpJs1JLNyKhn8Hg2H5-uL2csRVBhwsnoGVrxmUGno8oj-9NdQWxCnYzqfLJ0RI6Re1Om2VU2VFg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweqG1vj5a3nbkDPIH7F9m-IC2dsIcllcuevuOXyy-qUYYCScUh-DTNqIVarmYxenpJs1JLNyKhn8Hg2H5-uL2csRVBhwsnoGVrxmUGno8oj-9NdQWxCnYzqfLJ0RI6Re1Om2VU2VFg=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepso2JAhVAv3eToZGXt5R7MFEkRi6y-HfJLhus6Avn45vnDK7Nzv11G8e_UYJrvDrKEHtJ7XId1GpQNPH0h0yIK9J44wJsVT9LzAeOoo9aDt2l5jT37qtss1Ueq8jRBwCdpNKqN=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepso2JAhVAv3eToZGXt5R7MFEkRi6y-HfJLhus6Avn45vnDK7Nzv11G8e_UYJrvDrKEHtJ7XId1GpQNPH0h0yIK9J44wJsVT9LzAeOoo9aDt2l5jT37qtss1Ueq8jRBwCdpNKqN=s10000"
+        }
+      ],
+      "overall_rating": 4.5,
+      "reviews": 241,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 161
+        },
+        {
+          "stars": 4,
+          "count": 54
+        },
+        {
+          "stars": 3,
+          "count": 16
+        },
+        {
+          "stars": 2,
+          "count": 6
+        },
+        {
+          "stars": 1,
+          "count": 4
+        }
+      ],
+      "location_rating": 4.4,
+      "reviews_breakdown": [
+        {
+          "name": "Location",
+          "description": "Location",
+          "total_mentioned": 37,
+          "positive": 32,
+          "negative": 0,
+          "neutral": 5,
+          "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChgI-O2uos-k_fuLARoLL2cvMTU1cnhoeHEQAQ"
+        },
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 48,
+          "positive": 37,
+          "negative": 7,
+          "neutral": 4,
+          "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChgI-O2uos-k_fuLARoLL2cvMTU1cnhoeHEQAQ"
+        },
+        {
+          "name": "Fitness",
+          "description": "Fitness",
+          "total_mentioned": 15,
+          "positive": 14,
+          "negative": 1,
+          "neutral": 0,
+          "category_token": "PXioD3ica1yRnFiSmp5fVDl5uVtmSV5qcTEjjAEAtXQMIg",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=PXioD3ica1yRnFiSmp5fVDl5uVtmSV5qcTEjjAEAtXQMIg&engine=google_hotels_reviews&hl=en&property_token=ChgI-O2uos-k_fuLARoLL2cvMTU1cnhoeHEQAQ"
+        },
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 25,
+          "positive": 22,
+          "negative": 2,
+          "neutral": 1,
+          "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChgI-O2uos-k_fuLARoLL2cvMTU1cnhoeHEQAQ"
+        },
+        {
+          "name": "Pool",
+          "description": "Pool",
+          "total_mentioned": 11,
+          "positive": 11,
+          "negative": 0,
+          "neutral": 0,
+          "category_token": "ysOZZnica1yRnFiSmp5fVDl5SUB-fg4jmAQAcoYJmA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=ysOZZnica1yRnFiSmp5fVDl5SUB-fg4jmAQAcoYJmA&engine=google_hotels_reviews&hl=en&property_token=ChgI-O2uos-k_fuLARoLL2cvMTU1cnhoeHEQAQ"
+        },
+        {
+          "name": "Room",
+          "description": "Room amenities",
+          "total_mentioned": 12,
+          "positive": 8,
+          "negative": 4,
+          "neutral": 0,
+          "category_token": "Rr34mHica1yRnFiSmp5fVDl5XVB-fq5CYm5qXmZJZmox4xIQHwDoCw2H",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=Rr34mHica1yRnFiSmp5fVDl5XVB-fq5CYm5qXmZJZmox4xIQHwDoCw2H&engine=google_hotels_reviews&hl=en&property_token=ChgI-O2uos-k_fuLARoLL2cvMTU1cnhoeHEQAQ"
+        }
+      ],
+      "amenities": [
+        "Breakfast ($)",
+        "Free Wi-Fi",
+        "Free parking",
+        "Indoor pool",
+        "Air conditioning",
+        "Fitness center",
+        "Spa",
+        "Bar",
+        "Restaurant",
+        "Room service",
+        "Airport shuttle",
+        "Full-service laundry",
+        "Accessible",
+        "Business center",
+        "Kid-friendly",
+        "Smoke-free property"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChgI-O2uos-k_fuLARoLL2cvMTU1cnhoeHEQAQ",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChgI-O2uos-k_fuLARoLL2cvMTU1cnhoeHEQAQ"
+    },
+    {
+      "type": "hotel",
+      "name": "JW Marriott Hotel Beijing Central",
+      "description": "Plush rooms with minibars & iPod docks in a refined hotel offering 3 restaurants, a spa & a pool.",
+      "link": "https://www.marriott.com/hotels/travel/bjsjc-jw-marriott-hotel-beijing-central/",
+      "property_token": "ChoI6Jjb5tL5luyaARoNL2cvMTFnZmttdGdzahAB",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=ChoI6Jjb5tL5luyaARoNL2cvMTFnZmttdGdzahAB&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 39.895468199999996,
+        "longitude": 116.37580170000001
+      },
+      "check_in_time": "2:00 PM",
+      "check_out_time": "12:00 PM",
+      "rate_per_night": {
+        "lowest": "CN¥1,352",
+        "extracted_lowest": 1352,
+        "before_taxes_fees": "CN¥1,160",
+        "extracted_before_taxes_fees": 1160
+      },
+      "total_rate": {
+        "lowest": "CN¥1,352",
+        "extracted_lowest": 1352,
+        "before_taxes_fees": "CN¥1,160",
+        "extracted_before_taxes_fees": 1160
+      },
+      "nearby_places": [
+        {
+          "name": "Tiananmen Square",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "10 min"
+            }
+          ]
+        },
+        {
+          "name": "Beijing Capital International Airport",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "41 min"
+            }
+          ]
+        }
+      ],
+      "hotel_class": "5-star hotel",
+      "extracted_hotel_class": 5,
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweo9YFnvlfYnKVO6_zaRN34ZGNGpDwKwja5tBFMbJiRU7XLMhjDIzFpCpSGWQKcCyGwYBFhwxVZ162VySQS1j6AIEwLgn_8c2jLgb2dzEKX9FkGBxk4w8wnaBAoLFleoJ-PTcRg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAweo9YFnvlfYnKVO6_zaRN34ZGNGpDwKwja5tBFMbJiRU7XLMhjDIzFpCpSGWQKcCyGwYBFhwxVZ162VySQS1j6AIEwLgn_8c2jLgb2dzEKX9FkGBxk4w8wnaBAoLFleoJ-PTcRg=s10000"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepvfTTOa3D6sHX1UZoO9UaUMxQ0LFoneCugn4S9I0EXJGHQ8mL6vmFm_J_TGLsbASCXCNeomsWHwpKg-hX5FAYxtxVCQMBQc4hAz92c68altkCvxbNK9mu654JFlNwjyeKMLhnMfwgXkAtO=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://lh3.googleusercontent.com/gps-cs-s/AHVAwepvfTTOa3D6sHX1UZoO9UaUMxQ0LFoneCugn4S9I0EXJGHQ8mL6vmFm_J_TGLsbASCXCNeomsWHwpKg-hX5FAYxtxVCQMBQc4hAz92c68altkCvxbNK9mu654JFlNwjyeKMLhnMfwgXkAtO=s10000"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/nww9HfMPP7Z6KOU23H8wJxQ93xvnUL7c6oM34ToPWcyjqFL4wlk4Jgj3s5Bk05ACY5oENY0hqaVKVdpnfp4LI2oTnvFeikW_hFD1ceXPWzAWzozcLMhbgGxzjN5juv8TX2B1CR9WhaWdzRgq6UTYnNlLJU0FOa0=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/36/369299/369299a_hb_a_008.jpg"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/NlicUrIqR8IIXptb3PQhh-fEcLo6DJIITyOHK7qeRAr70CUYBu2Fd3oqot89NWiJwYavg5Lr3_3ZAjiAx_R2IlApKfIGziXJpEouI8VFykRZcwWUyTWOzswNDf0Bu0epSNJ4VFQxZLB3rJJksVHjiHOQEVermq0=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/7/0/151/784/239/jw-bjsjc-bjsjc-executive-suite-33982_Classic-Hor_O.jpg"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/DuP6Mr8Mo1Jt3yYVtEnlzIy0AqC-GCRSZxBOOc4yHqQtjzAIsl_1ZAGL6aQc-s08fJK9sBgmgFBLsWuXObUcB57QsoTyskFuXSM7qTw0Es4blLcFXQeg0dd2rMf7JS2-BBHTqilMSTvgLEDger9gZMHQM7bX7w=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/36/369299/369299a_hb_w_016.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/kEJNgxJuTmw3acnkgavA87eqlbFoiVUykLlQEMvw-RaOEuajrE192H-gwE9RRISWq_Z78NiWjDT1Qind5ja-BM9ATidbQHEPFQP6KXTfrgvS8lo2uW6MPHrEcaFR6OTTWQEV8yHIijUnNmkhtpGJb8Xu0hb8Ag=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/36/369299/369299a_hb_f_004.jpg"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/5Nk3hVU6I6jv04wv8zfQKFAW9GJZX6fKCN9DgkX6PrSioEyl7GKYatChf5LtxrJoznqNVJpWsh1KWC2ZFftR8VAYNFi4H-pqu5E8jrZ5v6cyt6_49D85zqn7licfihsY5KWtQDX0jjKDMH0TYJO-_kdQi187aBg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://cdn.worldota.net/t/1024x768/content/e7/ca/e7ca3ccd939607ff7fc11f901289f7df7fb6d21f.jpeg"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/uKnF34ZzXs1_qqh6_VixID58HfL_4CRQyjJDEWvaZh325mNIy4qUEKYUt1pOxtA6_WN3hOT8umnmjgcZ6VqerT6HUQXIQgpAciw_yFx3wPAP1yS-Cc4uULYqu4gpknZWzsD-vu51jqwOBMCE-xhahdYz6dpinQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://cdn.worldota.net/t/1024x768/content/fb/29/fb29f7fdcb9f2ca97eb9e9565605fbd7fdb40c48.jpeg"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/aggrmnZhS-XSPVyB02oBNVSwpZksGlN1HWLKEKHnOhIn81UVBclXUe9IJa1xYX6xb4Iwj2DLyqOsN054lHLXGz9QCyeWR9-cszHU50K6wH-cENe1y7ID0pxSfkTCL_kTrv02MRtMPuwj0fJthwKAqJVaVApFhrE=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://photos.hotelbeds.com/giata/original/36/369299/369299a_hb_r_001.jpg"
+        }
+      ],
+      "overall_rating": 4.5,
+      "reviews": 321,
+      "ratings": [
+        {
+          "stars": 5,
+          "count": 228
+        },
+        {
+          "stars": 4,
+          "count": 66
+        },
+        {
+          "stars": 3,
+          "count": 12
+        },
+        {
+          "stars": 2,
+          "count": 2
+        },
+        {
+          "stars": 1,
+          "count": 13
+        }
+      ],
+      "location_rating": 4.1,
+      "reviews_breakdown": [
+        {
+          "name": "Service",
+          "description": "Service",
+          "total_mentioned": 70,
+          "positive": 61,
+          "negative": 6,
+          "neutral": 3,
+          "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChoI6Jjb5tL5luyaARoNL2cvMTFnZmttdGdzahAB"
+        },
+        {
+          "name": "Location",
+          "description": "Location",
+          "total_mentioned": 51,
+          "positive": 33,
+          "negative": 8,
+          "neutral": 10,
+          "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChoI6Jjb5tL5luyaARoNL2cvMTFnZmttdGdzahAB"
+        },
+        {
+          "name": "Property",
+          "description": "Property",
+          "total_mentioned": 62,
+          "positive": 50,
+          "negative": 7,
+          "neutral": 5,
+          "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChoI6Jjb5tL5luyaARoNL2cvMTFnZmttdGdzahAB"
+        },
+        {
+          "name": "Bar",
+          "description": "Bar or lounge",
+          "total_mentioned": 27,
+          "positive": 20,
+          "negative": 3,
+          "neutral": 4,
+          "category_token": "qI-Rpnica1yRnFiSmp5fVDl5rVNikUJ-kUJOfmleeirjYiAXAMhXDEE",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=qI-Rpnica1yRnFiSmp5fVDl5rVNikUJ-kUJOfmleeirjYiAXAMhXDEE&engine=google_hotels_reviews&hl=en&property_token=ChoI6Jjb5tL5luyaARoNL2cvMTFnZmttdGdzahAB"
+        },
+        {
+          "name": "Breakfast",
+          "description": "Breakfast",
+          "total_mentioned": 29,
+          "positive": 19,
+          "negative": 4,
+          "neutral": 6,
+          "category_token": "B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U&engine=google_hotels_reviews&hl=en&property_token=ChoI6Jjb5tL5luyaARoNL2cvMTFnZmttdGdzahAB"
+        },
+        {
+          "name": "Cleanliness",
+          "description": "Cleanliness",
+          "total_mentioned": 29,
+          "positive": 23,
+          "negative": 4,
+          "neutral": 2,
+          "category_token": "JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q",
+          "serpapi_link": "https://serpapi.com/search.json?category_token=JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q&engine=google_hotels_reviews&hl=en&property_token=ChoI6Jjb5tL5luyaARoNL2cvMTFnZmttdGdzahAB"
+        }
+      ],
+      "amenities": [
+        "Breakfast ($)",
+        "Free Wi-Fi",
+        "Free parking",
+        "Indoor pool",
+        "Hot tub",
+        "Air conditioning",
+        "Fitness center",
+        "Spa",
+        "Bar",
+        "Restaurant",
+        "Room service",
+        "Airport shuttle",
+        "Full-service laundry",
+        "Accessible",
+        "Business center",
+        "Kid-friendly",
+        "Smoke-free property"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoI6Jjb5tL5luyaARoNL2cvMTFnZmttdGdzahAB",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoI6Jjb5tL5luyaARoNL2cvMTFnZmttdGdzahAB"
+    },
+    {
+      "type": "vacation rental",
+      "name": "Fuxishan East Inn - Four-Bedroom House",
+      "link": "https://www.bluepillow.com/search/654d05083011da1e8b79c471?dest=bkng&cat=Apartment&lat=40.37718&lng=116.55448&language=en",
+      "property_token": "ChoQte_98dy6rtSeARoNL2cvMTF4ZnB2Y2hzORAC",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=ChoQte_98dy6rtSeARoNL2cvMTF4ZnB2Y2hzORAC&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 40.37717819213867,
+        "longitude": 116.55448150634766
+      },
+      "check_in_time": "2:00 PM",
+      "check_out_time": "10:00 AM",
+      "rate_per_night": {
+        "lowest": "CN¥360",
+        "extracted_lowest": 360,
+        "before_taxes_fees": "CN¥360",
+        "extracted_before_taxes_fees": 360
+      },
+      "total_rate": {
+        "lowest": "CN¥360",
+        "extracted_lowest": 360,
+        "before_taxes_fees": "CN¥360",
+        "extracted_before_taxes_fees": 360
+      },
+      "prices": [
+        {
+          "source": "Bluepillow.com",
+          "logo": "https://www.gstatic.com/travel-hotels/branding/190ff319-d0fd-4c45-bfc8-bad6f5f395f2.png",
+          "num_guests": 2,
+          "rate_per_night": {
+            "lowest": "CN¥360",
+            "extracted_lowest": 360
+          },
+          "free_cancellation": true,
+          "free_cancellation_until_date": "Apr 18",
+          "free_cancellation_until_time": "6:00 PM"
+        }
+      ],
+      "nearby_places": [
+        {
+          "name": "Beijing Capital International Airport",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "53 min"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/-0xn1h2xKYtZh1pukaHjfVtV-SBo4Nqq6BxB_mRyNp7p3Y1ARCSi4-lly7i8VNqnPLMTWPjmgVM23z1BbOgTVJZaayGlijXFFuwpBWJCSP3tFbGGLO9Rf0xNbMfYmnVNJtOAuM2PbUfqF42D9zE_CrN2yGQFqKo=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x683/253772378.jpg?k=6fbe64630aeab41ef77dd57369ee42a13e01bcb730d05dcb1bbf3cb9f0e92ba3&o=&s=312x"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/S1kzgStnkPNPGIL2e4pPdZ7SlAZfFMZM6Xxg6UuGLQIUKYvlVEkumqxI-EpbUjfp7VKJJpA6ZzJumbd8vl-YuvZXWPFYh_DNL6TeYlGb57C5Wyk9Jo3I_4df_E5rfbVIKVQ5X5yGIzsmEzxbCNVarQsHX75_jw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x683/252809260.jpg?k=bdc8136c31d9dd305631c7970aaa02861261a332efc959a935f1d7bb046790e8&o=&a=2344045"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/7zWlK7Y-ZfMlLiDJfUOorln93UQ7qNCNSt5PtVMpiK17tTuXc1abb1qVitHvmJN_oJczd1b0tiwLW_xhOZ4IfRttbxRrLjnaeBTCayVkZVz_rRB5pbdd8sgqliHMXFk7FwvvYV6Gh8iGquTCYDL5sCAor2ITx40=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x683/260541701.jpg?k=a1dfc449dec3e78be9b8ac6d10a20df22c7c7c1a8bf802a945c6769c71620b15&o=&a=2344045"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/W0i4GSRzEcjYlBhX_MHfOQBd2wRxw5ZMbnuTUeitFTzFiARP_YsyMpZ1203N45Hbga1cTInH38O6WmJlcEgl2ZT3XdF2ix-tCN4FZ4D4JbvhJ4Y3GSFNOWOMK8yKrRqCL-Plc9lvfkjvvXawNr0X6zBWVAEvzQ=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x683/253772570.jpg?k=ea6a7936a7fb1325ae0e3a03d1acb7bc6074e8c83ce013819c5f8d7e02454aa6&o=&a=2344045"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/rzLh1NQyC56vibtuUd6833hJyMW89GKGNrj2yr0uAWmYCU9jOQkAL_3ZxFY91rjTR8SYPO2xaMnzLOCPdKBa0CfUHTkWytDl4ZloB3vW5t0eo-LHe1gZlVuJXGqksDQUqywei67b1tdvqdJRpRFm9ZX4thW_GA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x683/253772046.jpg?k=95dd33fa620d5991ec6b94221988f1b6c117985b9bf1b868991c2d71b139375f&o=&s=312x"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/CbTDC_Vobk8x4igKDO8wcTZXI1Y-YtiPCW1EAr1O_dfvdGbGYldBm7CuP1lyUVfbj787mT_WfLUUljDDzKLJBTmbryllHif_mqjmbYxm8yLN_9TWoLfe_IXeBOOkN7IYTPicd4-DOHiw4-U7cEUR6R3CYFLajew=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x683/253772441.jpg?k=fd9d85981db01e0a8b20132eaafacba67427600dd83744be75a60671c1d277dc&o=&a=2344045"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/J40xMUKee0vqV5Hq01VF2YXEBfCSkflOAeMNIBVpZpWEmGUurzCbTn9aqISckVhT6S4n6EHz4r_stFJvmsjne9sB1jKEybBM0ARi9EDek5Lmum8GmfSm392RvUi5cVnbyUeTd6AkBr_mqNAJXqIjdS7b4EiLHA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x683/253772253.jpg?k=edd3536feb89f10d974493f4e820a8cd5449da530f392b058f8c62b627870df0&o=&s=312x"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/3RiT7ZfxUtplXrHqe-h2KjLS813lFIzWtRNl5AWFxUPu2boBp1rR2dpKAUAJacGnsr9ivHi64d7FbuVfvCxzzuSmYtTPyxZKYjSznorrWn8NdsFKHkO8YpfGfrwnCnB0taMMB3pg3KC5bUr3WcmE09rXhyYVtK4=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x683/253772291.jpg?k=21cfc3b6710afe3123fdcf8ba2f68ad31638acb34d85e7405adcd41b286de73a&o=&a=2344045"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/imyxdoNJdq-ZR6QEv2z1HjZIcUBWDpBiauPyk8PE1ENfzBKxz7obQ2A8ypZhqWp09cpl0Fbnc7wOTiyF2Z1AI7TADdYCGmOYa05l833eWoGkz4AVGbbLVA_0Elr_Q7Nc8rDrby0mq_fHSfqi0krj9gvBdnLYA6A=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x683/253772358.jpg?k=183cdbd77002c6fa79894b0ee670644ed0102482e1466b837d94983b2dc5a06b&o=&a=2344045"
+        }
+      ],
+      "overall_rating": 5,
+      "reviews": 6,
+      "location_rating": 3.2,
+      "amenities": [
+        "Air conditioning",
+        "Kid-friendly",
+        "Indoor pool",
+        "Kitchen",
+        "Smoke-free",
+        "Cable TV",
+        "Washer",
+        "Free parking"
+      ],
+      "excluded_amenities": [
+        "No airport shuttle",
+        "No outdoor pool",
+        "No Wi-Fi"
+      ],
+      "essential_info": [
+        "Entire apartment",
+        "Sleeps 12",
+        "4 bedrooms",
+        "4 bathrooms",
+        "10 beds"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoQte_98dy6rtSeARoNL2cvMTF4ZnB2Y2hzORAC",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoQte_98dy6rtSeARoNL2cvMTF4ZnB2Y2hzORAC"
+    },
+    {
+      "type": "vacation rental",
+      "name": "THE YARD HOTEL BEIJING,BianyiFang - steps The Forbidden City - strolling through the imperial gardens is incredibly easy - The guest rooms blend modern comfort with Chinese charm - Peking duck - living in history Your Beijing adventure begins here",
+      "link": "https://deals.vio.com?sig=73aca13c7f952d2641c156f3e69125e1eb497c325f122828ee5aa8797168b9a12d32303331333438363233&turl=https%3A%2F%2Fwww.vio.com%2FHotel%2FSearch%3FhotelId%3D9614215%26utm_source%3Dgha-vr%26utm_campaign%3Dstatic%26openHotelDetails%3D1",
+      "property_token": "ChkQueXkgvSChtpbGg0vZy8xMXhmcHIwOTVoEAI",
+      "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&property_token=ChkQueXkgvSChtpbGg0vZy8xMXhmcHIwOTVoEAI&q=hotels+in+Beijing",
+      "gps_coordinates": {
+        "latitude": 39.89638900756836,
+        "longitude": 116.40083312988281
+      },
+      "check_in_time": "12:00 AM",
+      "check_out_time": "12:00 AM",
+      "rate_per_night": {
+        "lowest": "CN¥603",
+        "extracted_lowest": 603,
+        "before_taxes_fees": "CN¥569",
+        "extracted_before_taxes_fees": 569
+      },
+      "total_rate": {
+        "lowest": "CN¥603",
+        "extracted_lowest": 603,
+        "before_taxes_fees": "CN¥569",
+        "extracted_before_taxes_fees": 569
+      },
+      "prices": [
+        {
+          "source": "Vio.com",
+          "logo": "https://www.gstatic.com/travel-hotels/branding/4215705592604686762.png",
+          "num_guests": 2,
+          "rate_per_night": {
+            "lowest": "CN¥603",
+            "extracted_lowest": 603,
+            "before_taxes_fees": "CN¥569",
+            "extracted_before_taxes_fees": 569
+          }
+        }
+      ],
+      "nearby_places": [
+        {
+          "name": "Beijing Capital International Airport",
+          "transportations": [
+            {
+              "type": "Taxi",
+              "duration": "37 min"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/WxoKCRoyaruZZtdgKqljsVmPk6OQ6EL115hbFDf0YQjUt8F367p7FfgaQ31VBhSZzIp4TRkihZSfMrmUbiXGwaFjlxeaA8Ss9cSzWVZzXAounDUUWzjAECs3H3HZExX87-jKP6psAmOsVnLmMB5hQBWRIVdFYA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0ZqcWtoiYyyUcaPzfXSMcU4h3tsHndB7ugok3yEK3dt7CCGhFt_K_VJw23ejF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sGo49Qn31picUB_gp5tpRuYsVYYR3OjYxZS_9QYFHyI2ZvSZc32-u6_4ZF8Ta2mQNZPhw9QYwy-joqKVHI2S__8258bCSY0tL99dpsqq2e35_FyxkDS-OAb0-a-poRCFP7hBldxpffHSkJVsYqktXUv0LoeN7m50X0oW-NS2E"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/AUAfeeCMMq3Yy-Mx3JAYxP3VzH1ZArMPTcHYuLmpaQkFhqkwOhDKynLaQrs74eXKJATDWcDVIsAgO1756Qxk8KNg0dOSo_rm8KlLvT8kByQPfH84SUdPaB1oOJe8znups8ayCGhqvtrfqK9Nietaey1AodxB_TY=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0Zk6SZkn8KxmEANU6xGMNg927M7FLsAriilFT9Po38-ISTAiBI_I_8J0jIJTF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sGo49Qn31picUB_gp5tpRuYsVYYR3OjYxZS_9QYFHyI2ZvSZc32-u6_4ZF8Ta2mQNZPhw9QYwy-joqKVHaUiv_8258bCSY0t6ttNuw-Gxe3Y9FCx0DS-OAb0-a-poRCFP7hBldxpffHSkJVsYqkslpFy8o7OaTXj1ga0_AOR2"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/nE8vx8gvCMQKgriIW4XzFPp8lWk0FmRY_7hxKk_dKwLF_LPxclSirf5g7qQcG4WRGQ0f9bkwpBQXT_YBjgbxwYhPwDPwRIgZnXmvnleSuXMnK0i0kaGS6QPT_cmpz_pcrGtBuC7jUc60nVTZLNHdYd6u6yRfHw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0ZpcqVhCQe1EI5HR6-XrlOzWvqomb8Wqmy4yDtEbP2-LCQClNR6JvaKmzoBzF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sGo49Qn31picUB_gp5tpRuYsVYYR3OjYxZS_9QYFHyI2ZvSZc32-u6_4ZF8Ta2mQNZPhw9QYwy-joqKVHaF-__8258bCSY0t6ttNtn-2Mamo5FT1gDS-OAb0-a-poRCFP7hBldxpffHSkJVsYqktasQNNqBB2HiAqhs8WqHoE"
+        },
+        {
+          "thumbnail": "https://lh4.googleusercontent.com/proxy/e61dC-50mmace-szoCfCvZUpMQPHFDDwCmYqlX6O4GMCD-4j-NWBzwDXrfctt_9BUMw1wlKSCC8VPwnok3ryT6XASe7leSxOn8JK34CpAQ7tKebU_3Sogq990MEevFe077s_jG25Brb0rskO1VnTQR5UaTJmqg=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0Zm4SzjzkoyFcjOzGyGMZQ1gvvj2iOGrOIkTfyKtbXqLahAVQSyJD_CW6rfjF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sGo49Qn31picUB_gp5tpRuYsVYYR3OjYxZS_9QYFHyI2ZvSZc32-u6_4ZF8Ta2mQNZPhw9QYwy-joqKVHa0iv_8258bCSY0tI9dBUi_G2a3o8CD1kDS-OAb0-a-poRCFP7hBldxpffHSkJVsYqkv0rSRbwvsZmfwdFioO9gee"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/JoKzHjpAcmpOmHGV9X_ysLZMhzlU7NNVqilDiJ0eC6pIXYLFq3_Dni7sItuBisK3M9SdPDS02b8Q5H65V61MWd6uQjdlQm_Dq40HB61aKpRrCCkdOabPW5owseVSy9kYrRdv16F9inKePjQhvyi3zsUpD6qhxtE=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0Zg4rq5AIXw0MdG0moeLlS6HLP-VfJOOqFmz-fIt7ijOqMSVBWso3DTkO-ITF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sGo49Qn31picUB_gp5tpRuYsVYYR3OjYxZS_9QYFHyI2ZvSZc32-u6_4ZF8Ta2mQNZPhw9QYwy-joqKVHLmaB_8258bCSY0t6sNMxueiba1w6FTx0DS-OAb0-a-poRCFP7hBldxpffHSkJVsYqkshQfWlCtQ1RUFgF0H2FkeJ"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/IuIHe11PDyHdwRk8gi_FMLt29rBcLKk6BHmqliVw2RtsJEqQpY1GbZZXSPo1naSc-bhBrDIYaijKZvdDt5o2c6bTg7I4DJ4z8XJzBhD-9PM-8Gtvp_q5pJExD9tQfjj08AZuEv5TK1eI1ElIBfC3QVEblbP2lA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0ZsIWMoh137n0bDhKtd8YQ7mfnhFfPQ7--gDH8BKDYnrGlOCh2wOTBJlLFdjF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sGo49Qn31picUB_gp5tpRuYsVYYR3OjYxZS_9QYFHyI2ZvSZc32-u6_4ZF8Ta2mQNZPhw9QYwy-joqKVHaWCB_8258bCSY0t6ttNtm_exa2VNFzxgDS-OAb0-a-poRCFP7hBldxpffHSkJVsYqkujgwM1-15qhhpdZ2E2Mz3-"
+        },
+        {
+          "thumbnail": "https://lh6.googleusercontent.com/proxy/LZndDRP7Atbm6a5vnZw6hFCemYxfOG6aqAGbMSaYciaCMcnoDiJDNblP6z6l-6hjrMs3R9Wgp7wsww-baq0eMRhJXTGOpczgV_NusSzLLzmvadZXbh9hlSmQEqOhZrc6I2R9JBhmJ1Z-TDtOxjEVio8sTalPuw=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0ZpbSupjZ0w3wCKUmuGcZV8SnsgEjVA-3z-y7wFZbZuLKcDFFz86_ZCFjzKTF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sGo49Qn31picUB_gp5tpRuYsVYYR3OjYxZS_9QYFHyI2ZvSZc32-u6_4ZF8Ta2mQNZPhw9QYwy-joqKVHI2a__8258bCSY0t6sNMxpa-xemo9CxNaDS-OAb0-a-poRCFP7hBldxpffHSkJVsYqksDMs7rge3O1DjQNSSG88AT"
+        },
+        {
+          "thumbnail": "https://lh3.googleusercontent.com/proxy/UYux7NdFXPfbgi7UgJa08lT80qD5O04df-gbcZEkezEeLaOh3_hm26xTv20qJ0x8txck0ZuX7Fdd1bgZmhkKNPvnbscOyuBs64kpjh0ON3Nwk3ZfuUWPnNyU6x4J6vPuGz10T7DU5ncs0LU2lMpAn4wn3pk5QXY=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0ZnsbyhXsV6CMWNTWlS4xosDvNm1_0LrC9lh-FCKLVkIPhFyh-q6jfOm_NBzF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sGo49Qn31picUB_gp5tpRuYsVYYR3OjYxZS_9QYFHyI2ZvSZc32-u6_4ZF8Ta2mQNZPhw9QYwy-joqKVHIEu__8258bCSY0t6ttNboe-bD3o8FANoDS-OAb0-a-poRCFP7hBldxpffHSkJVsYqktrmYL5nUasiiXYGFTZNIO7"
+        },
+        {
+          "thumbnail": "https://lh5.googleusercontent.com/proxy/gw_IQLLXD67S5EmNkJgbPPXgdEP4pfa0J0UL-g295VcqScSwyEPRxW1MzHezy8BBA4Bn4fAY20q2JaZL0EzE97LAgXPiV187MTupyZrQ8GvkoheiVgZxFkDL0dRH_soLxx04EagnOxnNM7fQHcqQC2SkBRl_WA=s287-w287-h192-n-k-no-v1",
+          "original_image": "https://p.fih.io/v2/nSr0o-3gbZN8o1xMecXCcG-BkDeQVo3k-wOeVogkTe7ajuFOX7O-WA8aRWhXz1jsToZif_TsA_xCWfhWRa0Zn761vxsj4V0_bCm1R71oyHKGqybbNJ-5hyHhJIX6_fGUFiJOyejCIVTnPTF4en3ketkYyx1j1dLbUfhlOgkNcIcn9PwNtk_AU2csbUk6dd9sGo49Qn31picUB_gp5tpRuYsVYYR3OjYxZS_9QYFHyI2ZvSZc32-u6_4ZF8Ta2mQNZPhw9QYwy-joqKVHIUuR_8258bCSY0t6sehEue-xD3VKCCx8DS-OAb0-a-poRCFP7hBldxpffHSkJVsYqkvE3erx0mbIBnemZqce7Q7M"
+        }
+      ],
+      "overall_rating": 4.5,
+      "reviews": 43,
+      "location_rating": 4.3,
+      "amenities": [
+        "Smoke-free",
+        "Free Wi-Fi"
+      ],
+      "excluded_amenities": [
+        "No air conditioning",
+        "No airport shuttle",
+        "No beach access",
+        "No elevator",
+        "No fireplace",
+        "No fitness center",
+        "No hot tub",
+        "No kitchen",
+        "No microwave",
+        "Not pet-friendly",
+        "No cable TV",
+        "Not wheelchair accessible"
+      ],
+      "health_and_safety": {
+        "groups": [
+          {
+            "title": "Enhanced cleaning",
+            "list": [
+              {
+                "title": "Disinfectant used to clean the property",
+                "available": true
+              }
+            ]
+          }
+        ]
+      },
+      "essential_info": [
+        "Entire apartment",
+        "Sleeps 10",
+        "6 bedrooms",
+        "2 bathrooms"
+      ],
+      "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkQueXkgvSChtpbGg0vZy8xMXhmcHIwOTVoEAI",
+      "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkQueXkgvSChtpbGg0vZy8xMXhmcHIwOTVoEAI"
+    }
+  ],
+  "serpapi_pagination": {
+    "current_from": 1,
+    "current_to": 20,
+    "next_page_token": "CBI=",
+    "next": "https://serpapi.com/search.json?adults=2&check_in_date=2026-04-19&check_out_date=2026-04-20&children=0&currency=CNY&engine=google_hotels&gl=us&hl=en&next_page_token=CBI%3D&q=hotels+in+Beijing"
+  }
+}
